@@ -2,12 +2,12 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3506-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3507-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-11-22
-_Top 3 per language · [view full day →](./2026/2026-11-22.md)_
+## 🔥 Today's Trending — 2026-11-23
+_Top 3 per language · [view full day →](./2026/2026-11-23.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-11-22.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-11-23](./2026/2026-11-23.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-22](./2026/2026-11-22.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-21](./2026/2026-11-21.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-20](./2026/2026-11-20.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-19](./2026/2026-11-19.md) | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [uv](https://github.com/astral-sh/uv) | [svelte](https://github.com/sveltejs/svelte) | [arcane](https://github.com/getarcaneapp/arcane) | [openhaystack](https://github.com/seemoo-lab/openhaystack) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-18](./2026/2026-11-18.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jiff](https://github.com/BurntSushi/jiff) | [svelte](https://github.com/sveltejs/svelte) | [open-code-review](https://github.com/alibaba/open-code-review) | [container](https://github.com/apple/container) | [univer](https://github.com/dream-num/univer) |
 | [2026-11-17](./2026/2026-11-17.md) | [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | [omnigraph](https://github.com/ModernRelay/omnigraph) | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | [arcane](https://github.com/getarcaneapp/arcane) | [Liter8](https://github.com/Xplo8E/Liter8) | [ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
-| [2026-11-16](./2026/2026-11-16.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [omnigraph](https://github.com/ModernRelay/omnigraph) | [uptime-kuma](https://github.com/louislam/uptime-kuma) | [open-code-review](https://github.com/alibaba/open-code-review) | [WrapPin](https://github.com/suversal/WrapPin) | [univer](https://github.com/dream-num/univer) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
