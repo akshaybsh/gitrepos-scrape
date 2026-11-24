@@ -2,16 +2,16 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3507-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3508-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-11-23
-_Top 3 per language · [view full day →](./2026/2026-11-23.md)_
+## 🔥 Today's Trending — 2026-11-24
+_Top 3 per language · [view full day →](./2026/2026-11-24.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 🐍 | A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 🐍 | A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 🐍 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🐍 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
 | [janhq/jan](https://github.com/janhq/jan) | 🦀 | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. |
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-11-23.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-11-24](./2026/2026-11-24.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-23](./2026/2026-11-23.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-22](./2026/2026-11-22.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-21](./2026/2026-11-21.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-20](./2026/2026-11-20.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-19](./2026/2026-11-19.md) | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [uv](https://github.com/astral-sh/uv) | [svelte](https://github.com/sveltejs/svelte) | [arcane](https://github.com/getarcaneapp/arcane) | [openhaystack](https://github.com/seemoo-lab/openhaystack) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-18](./2026/2026-11-18.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jiff](https://github.com/BurntSushi/jiff) | [svelte](https://github.com/sveltejs/svelte) | [open-code-review](https://github.com/alibaba/open-code-review) | [container](https://github.com/apple/container) | [univer](https://github.com/dream-num/univer) |
-| [2026-11-17](./2026/2026-11-17.md) | [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | [omnigraph](https://github.com/ModernRelay/omnigraph) | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | [arcane](https://github.com/getarcaneapp/arcane) | [Liter8](https://github.com/Xplo8E/Liter8) | [ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
