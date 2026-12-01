@@ -2,12 +2,12 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3514-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3515-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-11-30
-_Top 3 per language · [view full day →](./2026/2026-11-30.md)_
+## 🔥 Today's Trending — 2026-12-01
+_Top 3 per language · [view full day →](./2026/2026-12-01.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
@@ -15,8 +15,8 @@ _Top 3 per language · [view full day →](./2026/2026-11-30.md)_
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 🐍 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🐍 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
 | [janhq/jan](https://github.com/janhq/jan) | 🦀 | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. |
+| [oxc-project/tsrs](https://github.com/oxc-project/tsrs) | 🦀 | Rust port of the TypeScript 7 type checker |
 | [malisper/pgrust](https://github.com/malisper/pgrust) | 🦀 | Postgres rewritten in Rust, now faster than Postgres and Clickhouse |
-| [pola-rs/polars](https://github.com/pola-rs/polars) | 🦀 | Extremely fast Query Engine for DataFrames, written in Rust |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⚡ | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | ⚡ | web development for the rest of us |
 | [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | ⚡ | This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities |
@@ -27,7 +27,7 @@ _Top 3 per language · [view full day →](./2026/2026-11-30.md)_
 | [driceroland/Search](https://github.com/driceroland/Search) | 🍎 | A small, fast WebKit browser for macOS, by Office Commun. |
 | [suversal/WrapPin](https://github.com/suversal/WrapPin) | 🍎 | iOS 27+ 本机虚拟定位与步行路线测试工具 |
 | [cursor/plugins](https://github.com/cursor/plugins) | 🔷 | Cursor plugin specification and official plugins |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 🔷 | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 🔷 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 🔷 | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
 
 ---
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-11-30.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-01](./2026/2026-12-01.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-30](./2026/2026-11-30.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-29](./2026/2026-11-29.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-28](./2026/2026-11-28.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-27](./2026/2026-11-27.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-26](./2026/2026-11-26.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-25](./2026/2026-11-25.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
-| [2026-11-24](./2026/2026-11-24.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -70,6 +70,8 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
+| [oxc-project/tsrs](https://github.com/oxc-project/tsrs) | 🦀 | 2026-12-01 | Rust port of the TypeScript 7 type checker |
+| [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) | 🔷 | 2026-12-01 | 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server. |
 | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | 🔷 | 2026-11-28 | Open-source document signature platform. Not affiliated with DocuSign. |
 | [egoist/mygo](https://github.com/egoist/mygo) | 🐹 | 2026-11-27 | Develop desktop apps with native UI or web frontend in Go |
 | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | 🐍 | 2026-11-26 | MCP server integration for DaVinci Resolve Studio |
@@ -78,8 +80,6 @@ _Repos appearing on trending for the first time in the last 30 days_
 | [driceroland/Search](https://github.com/driceroland/Search) | 🍎 | 2026-11-21 | A small, fast WebKit browser for macOS, by Office Commun. |
 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | 🐍 | 2026-11-20 | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions |
 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | 🐍 | 2026-11-20 | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. |
-| [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | 🐍 | 2026-11-20 | let your agent control your phone |
-| [micromatch/picomatch](https://github.com/micromatch/picomatch) | ⚡ | 2026-11-20 | Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i… |
 
 ---
 
