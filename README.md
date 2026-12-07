@@ -2,32 +2,32 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3519-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3520-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-06
-_Top 3 per language · [view full day →](./2026/2026-12-06.md)_
+## 🔥 Today's Trending — 2026-12-07
+_Top 3 per language · [view full day →](./2026/2026-12-07.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 🐍 |  |
 | [jundot/omlx](https://github.com/jundot/omlx) | 🐍 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 🐍 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 🐍 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 🐍 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 🦀 | programmatic video rendering framework that is actually fast |
-| [google/comprehensive-rust](https://github.com/google/comprehensive-rust) | 🦀 | This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust. |
-| [rustls/rustls](https://github.com/rustls/rustls) | 🦀 | A modern TLS library in Rust |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | ⚡ | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| [CesiumGS/cesium](https://github.com/CesiumGS/cesium) | ⚡ | An open-source JavaScript library for world-class 3D globes and maps 🌎 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⚡ | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 🐹 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 🐹 | Release engineering, simplified |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 🐹 | ⚡️ Express inspired web framework written in Go |
-| [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | 🍎 | Free open-source iPhone location teleport (MIT) |
-| [swiftlang/swift](https://github.com/swiftlang/swift) | 🍎 | The Swift Programming Language |
+| [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | 🦀 | The Most Private Anti-Detect Browser 🍩 |
+| [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 🦀 | Truly independent web browser |
+| [eslint/eslint](https://github.com/eslint/eslint) | ⚡ | Find and fix problems in your JavaScript code. |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | ⚡ | Make Any Website into CLI & Use your logged-in browser by AI agent. |
+| [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | ⚡ | lxmusic(洛雪音乐)全网最新最全音源 |
+| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 🐹 | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. |
+| [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | 🐹 | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇 |
+| [ollama/ollama](https://github.com/ollama/ollama) | 🐹 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 🍎 | Telegram-iOS |
+| [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) | 🍎 | Community fork of PlayCover |
+| [seanpm2001/WacOS](https://github.com/seanpm2001/WacOS) | 🍎 | 🍏️🐧️🍎️ A Linux distribution that mimics MacOS (modern and classic) iOS, and other Apple operating systems, but is open, customizable, and free to use on non-apple hardware. |
 | [Infisical/infisical](https://github.com/Infisical/infisical) | 🔷 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| [cursor/plugins](https://github.com/cursor/plugins) | 🔷 | Cursor plugin specification and official plugins |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 🔷 | Chrome DevTools for coding agents |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | 🔷 | The Open Standard for Generative UI |
 
 ---
@@ -36,12 +36,12 @@ _Top 3 per language · [view full day →](./2026/2026-12-06.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-07](./2026/2026-12-07.md) | [openworker](https://github.com/andrewyng/openworker) | [fframes](https://github.com/dmtrKovalenko/fframes) | [eslint](https://github.com/eslint/eslint) | [gopeed](https://github.com/GopeedLab/gopeed) | [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | [infisical](https://github.com/Infisical/infisical) |
 | [2026-12-06](./2026/2026-12-06.md) | [omlx](https://github.com/jundot/omlx) | [fframes](https://github.com/dmtrKovalenko/fframes) | [context-mode](https://github.com/mksglu/context-mode) | [open-code-review](https://github.com/alibaba/open-code-review) | [Locus](https://github.com/ChrisMack32/Locus) | [infisical](https://github.com/Infisical/infisical) |
 | [2026-12-05](./2026/2026-12-05.md) | [openworker](https://github.com/andrewyng/openworker) | [harper](https://github.com/Automattic/harper) | [agent-skills](https://github.com/addyosmani/agent-skills) | [artex-global](https://github.com/jiwoochris/artex-global) | [MeloX](https://github.com/youshen2/MeloX) | [openui](https://github.com/thesysdev/openui) |
 | [2026-12-04](./2026/2026-12-04.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-12-02](./2026/2026-12-02.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-12-01](./2026/2026-12-01.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
-| [2026-11-30](./2026/2026-11-30.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -69,16 +69,16 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 🐍 | 2026-12-07 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| [nickrunning/wechat-selkies](https://github.com/nickrunning/wechat-selkies) | 🐍 | 2026-12-07 | 基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。 |
+| [seanpm2001/WacOS](https://github.com/seanpm2001/WacOS) | 🍎 | 2026-12-07 | 🍏️🐧️🍎️ A Linux distribution that mimics MacOS (modern and classic) iOS, and other Apple operating systems, but is open, customizable, and free to use on non-apple hardware. |
+| [brandomoore/Plozz](https://github.com/brandomoore/Plozz) | 🍎 | 2026-12-07 | Free, open-source native Apple TV, iOS, and iPadOS app for Jellyfin, Plex, Emby, Silo, and local shares (SMB, NFS, WebDAV, SFTP, FTP). Stream your movies, shows, and music on all devices with auto skip, full subtitle support, dark/light modes, customizable UI, multi-server sync, supports all trackers (Last.fm, AniList, MyAnimeList, Trakt, Simkl). |
+| [Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack) | 🔷 | 2026-12-07 | Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals. |
 | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | 🐍 | 2026-12-06 | Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. |
 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | 🦀 | 2026-12-06 | The Most Private Anti-Detect Browser 🍩 |
 | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | ⚡ | 2026-12-06 | Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps |
 | [grafana/agento11y](https://github.com/grafana/agento11y) | 🐹 | 2026-12-06 | Actually Useful Agent Observability |
 | [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) | 🐹 | 2026-12-06 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支 |
-| [linguo2625469/workbuddy2api-panel](https://github.com/linguo2625469/workbuddy2api-panel) | 🐹 | 2026-12-06 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支 |
-| [m14r41/PentestingEverything](https://github.com/m14r41/PentestingEverything) | 🔷 | 2026-12-06 | Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc... |
-| [GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp) | 🔷 | 2026-12-06 | Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension. |
-| [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | 🔷 | 2026-12-06 | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 🐍 | 2026-12-05 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
 
 ---
 
