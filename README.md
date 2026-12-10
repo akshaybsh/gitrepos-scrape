@@ -2,32 +2,32 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3522-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3523-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-09
-_Top 3 per language · [view full day →](./2026/2026-12-09.md)_
+## 🔥 Today's Trending — 2026-12-10
+_Top 3 per language · [view full day →](./2026/2026-12-10.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 🐍 | Autonomous Hacking Agent for Red Team |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 🐍 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 🐍 | Hindsight: Agent Memory That Learns |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 🐍 | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 🐍 | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 | The agent that grows with you |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 🦀 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | 🦀 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 🦀 | Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation |
-| [slint-ui/slint](https://github.com/slint-ui/slint) | 🦀 | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps. |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | ⚡ | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| [prettier/prettier](https://github.com/prettier/prettier) | ⚡ | Prettier is an opinionated code formatter. |
-| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | ⚡ | Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development |
-| [rancher/rancher](https://github.com/rancher/rancher) | 🐹 | Complete container management platform |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | ⚡ | Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。 |
+| [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) | ⚡ | A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet. |
 | [grafana/loki](https://github.com/grafana/loki) | 🐹 | Like Prometheus, but for logs. |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 🐹 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| [xtool-org/xtool](https://github.com/xtool-org/xtool) | 🍎 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
-| [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | 🍎 | Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed. |
-| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 🍎 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 🔷 | Chrome DevTools for coding agents |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🔷 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
+| [weave-os/router](https://github.com/weave-os/router) | 🐹 | Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change. |
+| [bex-co/bex](https://github.com/bex-co/bex) | 🐹 | The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. |
+| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 🍎 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. |
+| [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 🍎 | Telegram-iOS |
+| [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 🍎 | Firebase SDK for Apple App Development |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 🔷 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 🔷 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 🔷 | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. |
 
 ---
@@ -36,6 +36,7 @@ _Top 3 per language · [view full day →](./2026/2026-12-09.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-10](./2026/2026-12-10.md) | [LangBot](https://github.com/langbot-app/LangBot) | [magnitude](https://github.com/magnitudedev/magnitude) | [context-mode](https://github.com/mksglu/context-mode) | [loki](https://github.com/grafana/loki) | [cmux](https://github.com/manaflow-ai/cmux) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | [2026-12-09](./2026/2026-12-09.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [magnitude](https://github.com/magnitudedev/magnitude) | [context-mode](https://github.com/mksglu/context-mode) | [rancher](https://github.com/rancher/rancher) | [xtool](https://github.com/xtool-org/xtool) | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [2026-12-08](./2026/2026-12-08.md) | [icm-architect](https://github.com/RinDig/icm-architect) | [magnitude](https://github.com/magnitudedev/magnitude) | [prettier](https://github.com/prettier/prettier) | [helm](https://github.com/helm/helm) | [PureMac](https://github.com/momenbasel/PureMac) | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [2026-12-07](./2026/2026-12-07.md) | [openworker](https://github.com/andrewyng/openworker) | [fframes](https://github.com/dmtrKovalenko/fframes) | [eslint](https://github.com/eslint/eslint) | [gopeed](https://github.com/GopeedLab/gopeed) | [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | [infisical](https://github.com/Infisical/infisical) |
@@ -69,16 +70,16 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
+| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | 🐍 | 2026-12-10 | Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets. |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | 🦀 | 2026-12-10 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
+| [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) | ⚡ | 2026-12-10 | A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet. |
+| [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse) | ⚡ | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control. |
+| [bex-co/bex](https://github.com/bex-co/bex) | 🐹 | 2026-12-10 | The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. |
+| [alejandrobujan/tendedero](https://github.com/alejandrobujan/tendedero) | 🍎 | 2026-12-10 | Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it. |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 🔷 | 2026-12-10 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| [honojs/hono](https://github.com/honojs/hono) | 🔷 | 2026-12-10 | Web framework built on Web Standards |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 🐍 | 2026-12-09 | Hindsight: Agent Memory That Learns |
 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | 🦀 | 2026-12-09 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. |
-| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 🍎 | 2026-12-09 | Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2. |
-| [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 🍎 | 2026-12-09 | Firebase SDK for Apple App Development |
-| [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | 🔷 | 2026-12-09 | Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 |
-| [monid-ai/monid](https://github.com/monid-ai/monid) | 🔷 | 2026-12-09 | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 |
-| [AienTech/dossier](https://github.com/AienTech/dossier) | 🔷 | 2026-12-09 | A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile. |
-| [agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) | 🔷 | 2026-12-09 | A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents |
-| [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 🔷 | 2026-12-09 | The most customizable typing website with a minimalistic design and a ton of features. Test yourself in various modes, track your progress and improve your speed. |
-| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 🐍 | 2026-12-08 | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
 
 ---
 
