@@ -2,12 +2,12 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3529-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3530-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-16
-_Top 3 per language · [view full day →](./2026/2026-12-16.md)_
+## 🔥 Today's Trending — 2026-12-17
+_Top 3 per language · [view full day →](./2026/2026-12-17.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-12-16.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-17](./2026/2026-12-17.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-16](./2026/2026-12-16.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-15](./2026/2026-12-15.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [horizon](https://github.com/horizon-rust/horizon) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [stats](https://github.com/exelban/stats) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-14](./2026/2026-12-14.md) | [skills](https://github.com/openai/skills) | [horizon](https://github.com/horizon-rust/horizon) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [xtool](https://github.com/xtool-org/xtool) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-13](./2026/2026-12-13.md) | [hermes-agent](https://github.com/NousResearch/hermes-agent) | [llmfit](https://github.com/AlexsJones/llmfit) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [xtool](https://github.com/xtool-org/xtool) | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) |
 | [2026-12-12](./2026/2026-12-12.md) | [LangBot](https://github.com/langbot-app/LangBot) | [gpui](https://github.com/zed-industries/gpui) | [context-mode](https://github.com/mksglu/context-mode) | [ARTEX](https://github.com/BaaRai/ARTEX) | [xtool](https://github.com/xtool-org/xtool) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | [2026-12-11](./2026/2026-12-11.md) | [LangBot](https://github.com/langbot-app/LangBot) | [gpui](https://github.com/zed-industries/gpui) | [context-mode](https://github.com/mksglu/context-mode) | [router](https://github.com/weave-os/router) | [xtool](https://github.com/xtool-org/xtool) | [worldmonitor](https://github.com/koala73/worldmonitor) |
-| [2026-12-10](./2026/2026-12-10.md) | [LangBot](https://github.com/langbot-app/LangBot) | [magnitude](https://github.com/magnitudedev/magnitude) | [context-mode](https://github.com/mksglu/context-mode) | [loki](https://github.com/grafana/loki) | [cmux](https://github.com/manaflow-ai/cmux) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -60,7 +60,7 @@ _Most days on trending, all time_
 | [realm/SwiftLint](https://github.com/realm/SwiftLint) | 1367 |
 | [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) | 1355 |
 | [facebook/react](https://github.com/facebook/react) | 1314 |
-| [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) | 1278 |
+| [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) | 1279 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 1251 |
 
 ---
