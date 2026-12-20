@@ -2,33 +2,33 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3532-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3533-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-19
-_Top 3 per language · [view full day →](./2026/2026-12-19.md)_
+## 🔥 Today's Trending — 2026-12-20
+_Top 3 per language · [view full day →](./2026/2026-12-20.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 🐍 | Skills for the Gemini API, SDK and model/agent interactions |
+| [google/GNM](https://github.com/google/GNM) | 🐍 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 🐍 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | 🐍 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
-| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 🐍 | Community maintained hardware plugin for vLLM on Huawei Ascend |
 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 🦀 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 🦀 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 🦀 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
-| [openai/plugins](https://github.com/openai/plugins) | ⚡ | OpenAI Plugins |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 | The open source coding agent. |
+| [cube-js/cube](https://github.com/cube-js/cube) | 🦀 | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | ⚡ | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ⚡ | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
-| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | ⚡ | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
+| [openai/plugins](https://github.com/openai/plugins) | ⚡ | OpenAI Plugins |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 🐹 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 🐹 | ⚡️ Express inspired web framework written in Go |
-| [traefik/traefik](https://github.com/traefik/traefik) | 🐹 | The Cloud Native Application Proxy |
-| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 🍎 | Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. |
-| [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 🍎 | The Photoshop alternative for Mac |
-| [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 🍎 | Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 🐹 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. |
+| [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) | 🐹 | Find leaked secrets everywhere. |
+| [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 🍎 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
+| [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 🍎 | The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple |
+| [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | 🍎 | Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak. |
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 🔷 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) | 🔷 | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. |
-| [morluto/rea](https://github.com/morluto/rea) | 🔷 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
+| [immich-app/immich](https://github.com/immich-app/immich) | 🔷 | High performance self-hosted photo and video management solution. |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 🔷 | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. |
 
 ---
 
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-12-19.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-20](./2026/2026-12-20.md) | [GNM](https://github.com/google/GNM) | [anarlog](https://github.com/fastrepl/anarlog) | [knolo-core](https://github.com/HiveForensics-AI/knolo-core) | [trivy](https://github.com/aquasecurity/trivy) | [openhaystack](https://github.com/seemoo-lab/openhaystack) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-19](./2026/2026-12-19.md) | [gemini-skills](https://github.com/google-gemini/gemini-skills) | [anarlog](https://github.com/fastrepl/anarlog) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [cmux](https://github.com/manaflow-ai/cmux) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-18](./2026/2026-12-18.md) | [gemini-skills](https://github.com/google-gemini/gemini-skills) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [fiber](https://github.com/gofiber/fiber) | [clicky](https://github.com/farzaa/clicky) | [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) |
 | [2026-12-17](./2026/2026-12-17.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-16](./2026/2026-12-16.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-15](./2026/2026-12-15.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [horizon](https://github.com/horizon-rust/horizon) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [stats](https://github.com/exelban/stats) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-14](./2026/2026-12-14.md) | [skills](https://github.com/openai/skills) | [horizon](https://github.com/horizon-rust/horizon) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [xtool](https://github.com/xtool-org/xtool) | [hyperframes](https://github.com/heygen-com/hyperframes) |
-| [2026-12-13](./2026/2026-12-13.md) | [hermes-agent](https://github.com/NousResearch/hermes-agent) | [llmfit](https://github.com/AlexsJones/llmfit) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [xtool](https://github.com/xtool-org/xtool) | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -70,16 +70,16 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
-| [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | 🐍 | 2026-12-19 | Curated list of awesome Android apps making use of Shizuku |
-| [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | 🐍 | 2026-12-19 | Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
-| [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | 🦀 | 2026-12-19 | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. |
-| [longbridge/nsh](https://github.com/longbridge/nsh) | 🦀 | 2026-12-19 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
-| [skydive-project/skydive](https://github.com/skydive-project/skydive) | 🐹 | 2026-12-19 | An open source real-time network topology and protocols analyzer |
-| [getopenpost/openpost](https://github.com/getopenpost/openpost) | 🐹 | 2026-12-19 | Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. |
-| [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 🍎 | 2026-12-19 | The Photoshop alternative for Mac |
-| [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 🔷 | 2026-12-19 | Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. |
-| [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) | 🐍 | 2026-12-18 | Wan: Open and Advanced Large-Scale Video Generative Models |
-| [degenview/degenview](https://github.com/degenview/degenview) | 🦀 | 2026-12-18 | Open-source TradingView alternative with Pine script support |
+| [google/GNM](https://github.com/google/GNM) | 🐍 | 2026-12-20 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 🐍 | 2026-12-20 | Open Data Platform for analysts, quants and AI agents. |
+| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 🐍 | 2026-12-20 | Open-source voice-and-screen agent. Say it, your Mac does it. |
+| [helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) | ⚡ | 2026-12-20 | Extension to bypass age verification on some websites |
+| [krishnassh/gophertube](https://github.com/krishnassh/gophertube) | 🐹 | 2026-12-20 | A modern terminal user interface for searching and watching YouTube videos using mpv and chafa. |
+| [eugenioenko/ttt](https://github.com/eugenioenko/ttt) | 🐹 | 2026-12-20 | TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config. |
+| [chu0119/Pojun](https://github.com/chu0119/Pojun) | 🐹 | 2026-12-20 | AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版 |
+| [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | 🍎 | 2026-12-20 | Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak. |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 🔷 | 2026-12-20 | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia |
+| [tobi/qmd](https://github.com/tobi/qmd) | 🔷 | 2026-12-20 | mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local |
 
 ---
 
