@@ -2,7 +2,7 @@
   "title": "GitHub Verilog Languages Daily Trending",
   "description": "Daily Trending of Verilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 21 Dec 2026 08:04:31 GMT",
+  "pubDate": "Tue, 22 Dec 2026 08:11:54 GMT",
   "items": [
     {
       "title": "The-OpenROAD-Project / OpenROAD",
@@ -10,19 +10,9 @@
       "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 3421,
-      "forks": 1121,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "FeSens / openTPU",
-      "url": "https://github.com/FeSens/openTPU",
-      "description": "An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": 1103,
-      "forks": 120,
-      "added_stars": "3 stars today"
+      "stars": 3423,
+      "forks": 1123,
+      "added_stars": "2 stars today"
     },
     {
       "title": "steveicarus / iverilog",
@@ -30,8 +20,28 @@
       "description": "Icarus Verilog",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 3807,
-      "forks": 683,
+      "stars": 3810,
+      "forks": 688,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "FeSens / openTPU",
+      "url": "https://github.com/FeSens/openTPU",
+      "description": "An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": 1104,
+      "forks": 120,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "nvdla / hw",
+      "url": "https://github.com/nvdla/hw",
+      "description": "RTL, Cmodel, and testbench for NVDLA",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": 2231,
+      "forks": 666,
       "added_stars": "1 star today"
     }
   ]

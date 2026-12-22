@@ -2,33 +2,33 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3534-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3535-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-21
-_Top 3 per language · [view full day →](./2026/2026-12-21.md)_
+## 🔥 Today's Trending — 2026-12-22
+_Top 3 per language · [view full day →](./2026/2026-12-22.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 🐍 | 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
 | [google/GNM](https://github.com/google/GNM) | 🐍 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 🐍 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| [google-research/harness2](https://github.com/google-research/harness2) | 🐍 |  |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 🦀 | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 🐍 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 🦀 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 🦀 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 🦀 | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | 🦀 | Rune: Native UI framework |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⚡ | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | ⚡ | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
-| [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | ⚡ | An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail |
-| [Javis603/token-monitor](https://github.com/Javis603/token-monitor) | ⚡ | Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more. |
-| [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | 🐹 | An (experimental) CLI for the Gemini API |
-| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | 🐹 | Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) |
+| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | ⚡ | All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed. |
+| [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 🐹 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates. |
 | [meshery/meshery](https://github.com/meshery/meshery) | 🐹 | Meshery, the cloud native manager |
+| [ollama/ollama](https://github.com/ollama/ollama) | 🐹 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | 🍎 | Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. |
 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 🍎 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
-| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | 🍎 | Agent S: the state-of-the-art open source computer use agents |
-| [YangJiiii/3105](https://github.com/YangJiiii/3105) | 🍎 | Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab. |
+| [cristipufu/strata-files](https://github.com/cristipufu/strata-files) | 🍎 | Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. |
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 🔷 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 🔷 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| [immich-app/immich](https://github.com/immich-app/immich) | 🔷 | High performance self-hosted photo and video management solution. |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 🔷 | The #1 Open Source Pentest Harness |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 🔷 | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. |
 
 ---
 
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-12-21.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-22](./2026/2026-12-22.md) | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | [anarlog](https://github.com/fastrepl/anarlog) | [ECC](https://github.com/affaan-m/ECC) | [techo5](https://github.com/HuskerMinion/techo5) | [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-21](./2026/2026-12-21.md) | [GNM](https://github.com/google/GNM) | [jcode](https://github.com/1jehuang/jcode) | [knolo-core](https://github.com/HiveForensics-AI/knolo-core) | [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | [openhaystack](https://github.com/seemoo-lab/openhaystack) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-20](./2026/2026-12-20.md) | [GNM](https://github.com/google/GNM) | [anarlog](https://github.com/fastrepl/anarlog) | [knolo-core](https://github.com/HiveForensics-AI/knolo-core) | [trivy](https://github.com/aquasecurity/trivy) | [openhaystack](https://github.com/seemoo-lab/openhaystack) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-19](./2026/2026-12-19.md) | [gemini-skills](https://github.com/google-gemini/gemini-skills) | [anarlog](https://github.com/fastrepl/anarlog) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [cmux](https://github.com/manaflow-ai/cmux) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | [2026-12-18](./2026/2026-12-18.md) | [gemini-skills](https://github.com/google-gemini/gemini-skills) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [fiber](https://github.com/gofiber/fiber) | [clicky](https://github.com/farzaa/clicky) | [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) |
 | [2026-12-17](./2026/2026-12-17.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | [2026-12-16](./2026/2026-12-16.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [plugins](https://github.com/openai/plugins) | [trivy](https://github.com/aquasecurity/trivy) | [hidden](https://github.com/consolelabs/hidden) | [hyperframes](https://github.com/heygen-com/hyperframes) |
-| [2026-12-15](./2026/2026-12-15.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [horizon](https://github.com/horizon-rust/horizon) | [context-mode](https://github.com/mksglu/context-mode) | [libredesk](https://github.com/abhinavxd/libredesk) | [stats](https://github.com/exelban/stats) | [hyperframes](https://github.com/heygen-com/hyperframes) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -70,16 +70,16 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
+| [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | 🐍 | 2026-12-22 | Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI. |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 🐍 | 2026-12-22 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | 🦀 | 2026-12-22 | Rune: Native UI framework |
+| [henjicc/say-it](https://github.com/henjicc/say-it) | 🦀 | 2026-12-22 | 开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles |
+| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | ⚡ | 2026-12-22 | All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed. |
+| [qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub) | 🔷 | 2026-12-22 | All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理 |
+| [4gray/iptvnator](https://github.com/4gray/iptvnator) | 🔷 | 2026-12-22 | 📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more. |
+| [Pouzor/homelable](https://github.com/Pouzor/homelable) | 🔷 | 2026-12-22 | Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring |
 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 🐍 | 2026-12-21 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
 | [shadijhade/glint](https://github.com/shadijhade/glint) | 🦀 | 2026-12-21 | A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu. |
-| [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) | 🦀 | 2026-12-21 | A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable. |
-| [aston314/hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) | ⚡ | 2026-12-21 | 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas. |
-| [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) | 🐹 | 2026-12-21 | Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. |
-| [Azure/AgentBaker](https://github.com/Azure/AgentBaker) | 🐹 | 2026-12-21 | Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries. |
-| [cristipufu/strata-files](https://github.com/cristipufu/strata-files) | 🍎 | 2026-12-21 | Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 🔷 | 2026-12-21 | The #1 Open Source Pentest Harness |
-| [flowsint/flowsint](https://github.com/flowsint/flowsint) | 🔷 | 2026-12-21 | A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. |
-| [google/GNM](https://github.com/google/GNM) | 🐍 | 2026-12-20 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
 
 ---
 
