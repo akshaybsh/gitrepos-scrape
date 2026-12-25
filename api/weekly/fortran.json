@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:04:33 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:23:07 GMT",
   "items": [
     {
       "title": "E3SM-Project / E3SM",
@@ -12,7 +12,7 @@
       "languageColor": "#4d41b1",
       "stars": 455,
       "forks": 494,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
     },
     {
       "title": "cp2k / cp2k",
@@ -20,19 +20,9 @@
       "description": "Quantum chemistry and solid state physics software package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1264,
-      "forks": 537,
+      "stars": 1265,
+      "forks": 538,
       "added_stars": "4 stars this week"
-    },
-    {
-      "title": "NGEET / fates",
-      "url": "https://github.com/NGEET/fates",
-      "description": "repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES)",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 131,
-      "forks": 112,
-      "added_stars": "0 stars this week"
     },
     {
       "title": "MCSclimate / MCT",
@@ -45,33 +35,23 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "MetOffice / jules",
-      "url": "https://github.com/MetOffice/jules",
-      "description": "The Joint UK Land Environment Simulator",
+      "title": "NGEET / fates",
+      "url": "https://github.com/NGEET/fates",
+      "description": "repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES)",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 32,
-      "forks": 68,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "MetOffice / lfric_apps",
-      "url": "https://github.com/MetOffice/lfric_apps",
-      "description": "LFRic Applications",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 33,
-      "forks": 138,
+      "stars": 131,
+      "forks": 112,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "MetOffice / lfric_core",
-      "url": "https://github.com/MetOffice/lfric_core",
-      "description": "LFRic Infrastructure",
+      "title": "ESCOMP / CTSM",
+      "url": "https://github.com/ESCOMP/CTSM",
+      "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 30,
-      "forks": 86,
+      "stars": 362,
+      "forks": 375,
       "added_stars": "1 star this week"
     },
     {
@@ -82,7 +62,17 @@
       "languageColor": "#4d41b1",
       "stars": 1837,
       "forks": 919,
-      "added_stars": "5 stars this week"
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "MetOffice / jules",
+      "url": "https://github.com/MetOffice/jules",
+      "description": "The Joint UK Land Environment Simulator",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 32,
+      "forks": 68,
+      "added_stars": "1 star this week"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -95,14 +85,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "grimme-lab / xtb",
-      "url": "https://github.com/grimme-lab/xtb",
-      "description": "Semiempirical Extended Tight-Binding Program Package",
+      "title": "ElmerCSC / elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 903,
-      "forks": 224,
-      "added_stars": "4 stars this week"
+      "stars": 1839,
+      "forks": 427,
+      "added_stars": "12 stars this week"
+    },
+    {
+      "title": "MetOffice / lfric_core",
+      "url": "https://github.com/MetOffice/lfric_core",
+      "description": "LFRic Infrastructure",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 30,
+      "forks": 86,
+      "added_stars": "1 star this week"
     },
     {
       "title": "OpenFAST / openfast",
@@ -112,16 +112,26 @@
       "languageColor": "#4d41b1",
       "stars": 1007,
       "forks": 564,
-      "added_stars": "3 stars this week"
+      "added_stars": "2 stars this week"
     },
     {
-      "title": "ecmwf / fckit",
-      "url": "https://github.com/ecmwf/fckit",
-      "description": "A Fortran toolkit for interoperating Fortran with C/C++",
+      "title": "Dhondtguido / CalculiX",
+      "url": "https://github.com/Dhondtguido/CalculiX",
+      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 48,
-      "forks": 21,
+      "stars": 284,
+      "forks": 103,
+      "added_stars": "21 stars this week"
+    },
+    {
+      "title": "MetOffice / lfric_apps",
+      "url": "https://github.com/MetOffice/lfric_apps",
+      "description": "LFRic Applications",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 33,
+      "forks": 138,
       "added_stars": "0 stars this week"
     },
     {
@@ -131,7 +141,17 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 1933,
-      "forks": 527,
+      "forks": 529,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "grimme-lab / xtb",
+      "url": "https://github.com/grimme-lab/xtb",
+      "description": "Semiempirical Extended Tight-Binding Program Package",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 905,
+      "forks": 224,
       "added_stars": "4 stars this week"
     }
   ]
