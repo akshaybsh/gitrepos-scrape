@@ -4,7 +4,7 @@
   <title>GitHub Bitbake Languages Daily Trending</title>
   <description>Daily Trending of Bitbake Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 26 Dec 2026 08:02:59 GMT</pubDate>
+  <pubDate>Sun, 27 Dec 2026 08:03:33 GMT</pubDate>
   <item>
     <title>openembedded / meta-openembedded</title>
     <link>https://github.com/openembedded/meta-openembedded</link>
@@ -26,19 +26,19 @@
     <description>OpenBMC Distribution</description>
   </item>
   <item>
-    <title>OE4T / meta-tegra</title>
-    <link>https://github.com/OE4T/meta-tegra</link>
-    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
-  </item>
-  <item>
     <title>Freescale / meta-freescale</title>
     <link>https://github.com/Freescale/meta-freescale</link>
     <description>Layer containing NXP hardware support metadata</description>
   </item>
   <item>
-    <title>openembedded / openembedded-core</title>
-    <link>https://github.com/openembedded/openembedded-core</link>
-    <description>The official Git repository is at https://git.openembedded.org/openembedded-core/.</description>
+    <title>OE4T / meta-tegra</title>
+    <link>https://github.com/OE4T/meta-tegra</link>
+    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
+  </item>
+  <item>
+    <title>ros / meta-ros</title>
+    <link>https://github.com/ros/meta-ros</link>
+    <description>OpenEmbedded Layers for ROS 1 and ROS 2</description>
   </item>
 </channel>
 </rss>

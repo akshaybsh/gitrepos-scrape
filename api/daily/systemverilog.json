@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
       "title": "lowRISC / opentitan",
@@ -10,38 +10,8 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3879,
-      "forks": 1199,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "chipsalliance / caliptra-rtl",
-      "url": "https://github.com/chipsalliance/caliptra-rtl",
-      "description": "HW Design Collateral for Caliptra RoT IP",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 173,
-      "forks": 113,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "lowRISC / ibex",
-      "url": "https://github.com/lowRISC/ibex",
-      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 2238,
-      "forks": 859,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "verilator / verilator",
-      "url": "https://github.com/verilator/verilator",
-      "description": "Verilator open-source SystemVerilog simulator and lint system",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 4214,
-      "forks": 1040,
+      "stars": 3880,
+      "forks": 1200,
       "added_stars": "1 star today"
     },
     {
@@ -52,17 +22,47 @@
       "languageColor": "#DAE1C2",
       "stars": 829,
       "forks": 216,
-      "added_stars": "2 stars today"
+      "added_stars": "0 stars today"
     },
     {
-      "title": "chipsalliance / caliptra-ss",
-      "url": "https://github.com/chipsalliance/caliptra-ss",
-      "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
+      "title": "verilator / verilator",
+      "url": "https://github.com/verilator/verilator",
+      "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 59,
-      "forks": 71,
+      "stars": 4223,
+      "forks": 1045,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "lowRISC / ibex",
+      "url": "https://github.com/lowRISC/ibex",
+      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 2238,
+      "forks": 859,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "openhwfoundation / cvw",
+      "url": "https://github.com/openhwfoundation/cvw",
+      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 690,
+      "forks": 618,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "chipsalliance / caliptra-rtl",
+      "url": "https://github.com/chipsalliance/caliptra-rtl",
+      "description": "HW Design Collateral for Caliptra RoT IP",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 173,
+      "forks": 113,
+      "added_stars": "1 star today"
     }
   ]
 }

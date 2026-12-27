@@ -2,37 +2,77 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
-    {
-      "title": "vim / vim",
-      "url": "https://github.com/vim/vim",
-      "description": "The official Vim repository",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 41571,
-      "forks": 6268,
-      "added_stars": "19 stars today"
-    },
     {
       "title": "neovim / neovim",
       "url": "https://github.com/neovim/neovim",
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104541,
-      "forks": 7411,
-      "added_stars": "43 stars today"
+      "stars": 104598,
+      "forks": 7412,
+      "added_stars": "72 stars today"
     },
     {
-      "title": "vim-airline / vim-airline",
-      "url": "https://github.com/vim-airline/vim-airline",
-      "description": "lean & mean status/tabline for vim that's light as air",
+      "title": "vim / vim",
+      "url": "https://github.com/vim/vim",
+      "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 17952,
-      "forks": 1099,
+      "stars": 41610,
+      "forks": 6272,
+      "added_stars": "42 stars today"
+    },
+    {
+      "title": "dense-analysis / ale",
+      "url": "https://github.com/dense-analysis/ale",
+      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14027,
+      "forks": 1493,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "python-mode / python-mode",
+      "url": "https://github.com/python-mode/python-mode",
+      "description": "Vim python-mode. PyLint, Rope, Pydoc, breakpoints from box.",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 5460,
+      "forks": 754,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "github / copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 11735,
+      "forks": 857,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "fatih / vim-go",
+      "url": "https://github.com/fatih/vim-go",
+      "description": "Go development plugin for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 16220,
+      "forks": 1419,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "junegunn / vim-plug",
+      "url": "https://github.com/junegunn/vim-plug",
+      "description": "🌺 Minimalist Vim Plugin Manager",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 35786,
+      "forks": 1928,
+      "added_stars": "1 star today"
     },
     {
       "title": "wsdjeg / SpaceVim",
@@ -40,19 +80,9 @@
       "description": "A modular configuration of Vim and Neovim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 20133,
+      "stars": 20132,
       "forks": 1389,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "morhetz / gruvbox",
-      "url": "https://github.com/morhetz/gruvbox",
-      "description": "Retro groove color scheme for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 15877,
-      "forks": 1118,
-      "added_stars": "3 stars today"
     },
     {
       "title": "vim-test / vim-test",
@@ -65,73 +95,13 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "junegunn / fzf.vim",
-      "url": "https://github.com/junegunn/fzf.vim",
-      "description": "fzf ❤️ vim",
+      "title": "derekhe / msfs2020-map-enhancement",
+      "url": "https://github.com/derekhe/msfs2020-map-enhancement",
+      "description": "MSFS2020 Map Enhancement",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 10287,
-      "forks": 606,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "junegunn / vim-plug",
-      "url": "https://github.com/junegunn/vim-plug",
-      "description": "🌺 Minimalist Vim Plugin Manager",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 35789,
-      "forks": 1927,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "tpope / vim-fugitive",
-      "url": "https://github.com/tpope/vim-fugitive",
-      "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 21826,
-      "forks": 1090,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "github / copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11735,
-      "forks": 857,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "fatih / vim-go",
-      "url": "https://github.com/fatih/vim-go",
-      "description": "Go development plugin for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 16219,
-      "forks": 1419,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "preservim / nerdtree",
-      "url": "https://github.com/preservim/nerdtree",
-      "description": "A tree explorer plugin for vim.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 20089,
-      "forks": 1432,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "dense-analysis / ale",
-      "url": "https://github.com/dense-analysis/ale",
-      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 14027,
-      "forks": 1494,
+      "stars": 367,
+      "forks": 44,
       "added_stars": "0 stars today"
     }
   ]

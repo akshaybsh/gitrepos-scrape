@@ -4,7 +4,7 @@
   <title>GitHub Rust Languages Daily Trending</title>
   <description>Daily Trending of Rust Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 26 Dec 2026 08:02:59 GMT</pubDate>
+  <pubDate>Sun, 27 Dec 2026 08:03:33 GMT</pubDate>
   <item>
     <title>anomalyco / rune</title>
     <link>https://github.com/anomalyco/rune</link>
@@ -26,14 +26,9 @@
     <description>Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.</description>
   </item>
   <item>
-    <title>LadybirdBrowser / ladybird</title>
-    <link>https://github.com/LadybirdBrowser/ladybird</link>
-    <description>Truly independent web browser</description>
-  </item>
-  <item>
-    <title>Ray-lea / Argus</title>
-    <link>https://github.com/Ray-lea/Argus</link>
-    <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
+    <title>bevyengine / bevy</title>
+    <link>https://github.com/bevyengine/bevy</link>
+    <description>A refreshingly simple data-driven game engine built in Rust</description>
   </item>
   <item>
     <title>magnitudedev / magnitude</title>
@@ -41,14 +36,19 @@
     <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
   </item>
   <item>
-    <title>grapedjuice / ytm-rs</title>
-    <link>https://github.com/grapedjuice/ytm-rs</link>
-    <description>Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.</description>
+    <title>Ray-lea / Argus</title>
+    <link>https://github.com/Ray-lea/Argus</link>
+    <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
   </item>
   <item>
-    <title>bevyengine / bevy</title>
-    <link>https://github.com/bevyengine/bevy</link>
-    <description>A refreshingly simple data-driven game engine built in Rust</description>
+    <title>serde-rs / serde</title>
+    <link>https://github.com/serde-rs/serde</link>
+    <description>Serialization framework for Rust</description>
+  </item>
+  <item>
+    <title>grapedjuice / aeri</title>
+    <link>https://github.com/grapedjuice/aeri</link>
+    <description>Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.</description>
   </item>
   <item>
     <title>FortoGraphy / prism-download-manager</title>
@@ -61,9 +61,14 @@
     <description></description>
   </item>
   <item>
-    <title>CapSoftware / Cap</title>
-    <link>https://github.com/CapSoftware/Cap</link>
-    <description>Open source Loom alternative. Beautiful, shareable screen recordings.</description>
+    <title>LadybirdBrowser / ladybird</title>
+    <link>https://github.com/LadybirdBrowser/ladybird</link>
+    <description>Truly independent web browser</description>
+  </item>
+  <item>
+    <title>pydantic / monty</title>
+    <link>https://github.com/pydantic/monty</link>
+    <description>A secure Python sandbox, written in Rust, for code written by AI.</description>
   </item>
   <item>
     <title>fastrepl / anarlog</title>
@@ -76,24 +81,19 @@
     <description>programmatic video rendering framework that is actually fast</description>
   </item>
   <item>
-    <title>ardia-browser / ardia</title>
-    <link>https://github.com/ardia-browser/ardia</link>
-    <description>Free, open-source Chromium browser with Arc&#x27;s sidebar, Dia&#x27;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.</description>
-  </item>
-  <item>
-    <title>hyperium / hyper</title>
-    <link>https://github.com/hyperium/hyper</link>
-    <description>An HTTP library for Rust</description>
-  </item>
-  <item>
     <title>1jehuang / jcode</title>
     <link>https://github.com/1jehuang/jcode</link>
     <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
   </item>
   <item>
-    <title>pydantic / monty</title>
-    <link>https://github.com/pydantic/monty</link>
-    <description>A secure Python sandbox, written in Rust, for code written by AI.</description>
+    <title>CapSoftware / Cap</title>
+    <link>https://github.com/CapSoftware/Cap</link>
+    <description>Open source Loom alternative. Beautiful, shareable screen recordings.</description>
+  </item>
+  <item>
+    <title>ardia-browser / ardia</title>
+    <link>https://github.com/ardia-browser/ardia</link>
+    <description>Free, open-source Chromium browser with Arc&#x27;s sidebar, Dia&#x27;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.</description>
   </item>
 </channel>
 </rss>

@@ -2,8 +2,18 @@
   "title": "GitHub Julia Languages Daily Trending",
   "description": "Daily Trending of Julia Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
+    {
+      "title": "JuliaLang / julia",
+      "url": "https://github.com/JuliaLang/julia",
+      "description": "The Julia Programming Language",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 49351,
+      "forks": 5932,
+      "added_stars": "5 stars today"
+    },
     {
       "title": "JuliaRegistries / General",
       "url": "https://github.com/JuliaRegistries/General",
@@ -11,38 +21,18 @@
       "language": "Julia",
       "languageColor": "#a270ba",
       "stars": 746,
-      "forks": 645,
+      "forks": 647,
       "added_stars": "0 stars today"
     },
     {
-      "title": "JuliaLang / julia",
-      "url": "https://github.com/JuliaLang/julia",
-      "description": "The Julia Programming Language",
+      "title": "JuliaPlots / Plots.jl",
+      "url": "https://github.com/JuliaPlots/Plots.jl",
+      "description": "Powerful convenience for Julia visualizations and data analysis",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 49349,
-      "forks": 5931,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "CliMA / Oceananigans.jl",
-      "url": "https://github.com/CliMA/Oceananigans.jl",
-      "description": "🌊 Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": 1481,
-      "forks": 323,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "EnzymeAD / Enzyme.jl",
-      "url": "https://github.com/EnzymeAD/Enzyme.jl",
-      "description": "Julia bindings for the Enzyme automatic differentiator",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": 597,
-      "forks": 119,
-      "added_stars": "0 stars today"
+      "stars": 1968,
+      "forks": 397,
+      "added_stars": "1 star today"
     },
     {
       "title": "FluxML / Flux.jl",
@@ -55,23 +45,13 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "JuliaPlots / Plots.jl",
-      "url": "https://github.com/JuliaPlots/Plots.jl",
-      "description": "Powerful convenience for Julia visualizations and data analysis",
+      "title": "Sienna-Platform / PowerSimulations.jl",
+      "url": "https://github.com/Sienna-Platform/PowerSimulations.jl",
+      "description": "Julia for optimization simulation and modeling of PowerSystems.",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 1967,
-      "forks": 397,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "MakieOrg / Makie.jl",
-      "url": "https://github.com/MakieOrg/Makie.jl",
-      "description": "Interactive data visualizations and plotting in Julia",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": 2849,
-      "forks": 411,
+      "stars": 320,
+      "forks": 91,
       "added_stars": "0 stars today"
     },
     {
@@ -80,28 +60,58 @@
       "description": "An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 1714,
+      "stars": 1715,
       "forks": 288,
       "added_stars": "1 star today"
     },
     {
-      "title": "LuxDL / Lux.jl",
-      "url": "https://github.com/LuxDL/Lux.jl",
-      "description": "Elegant and Performant Deep Learning",
+      "title": "JuliaAI / MLJ.jl",
+      "url": "https://github.com/JuliaAI/MLJ.jl",
+      "description": "A Julia machine learning framework",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 748,
-      "forks": 100,
+      "stars": 1950,
+      "forks": 162,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "JuliaLang / Pkg.jl",
+      "url": "https://github.com/JuliaLang/Pkg.jl",
+      "description": "Pkg - Package manager for the Julia programming language",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 682,
+      "forks": 308,
       "added_stars": "0 stars today"
     },
     {
-      "title": "CliMA / ClimaAtmos.jl",
-      "url": "https://github.com/CliMA/ClimaAtmos.jl",
-      "description": "GPU-capable global atmosphere model of the CliMA Earth System Model, designed for calibration with data assimilation and machine learning",
+      "title": "CliMA / ClimaCore.jl",
+      "url": "https://github.com/CliMA/ClimaCore.jl",
+      "description": "GPU-capable dynamical core for the CliMA Earth System Model: spectral-element and finite-difference discretization tools",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 135,
-      "forks": 37,
+      "stars": 120,
+      "forks": 22,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "CliMA / Oceananigans.jl",
+      "url": "https://github.com/CliMA/Oceananigans.jl",
+      "description": "🌊 Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 1481,
+      "forks": 323,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "JuliaStats / Distributions.jl",
+      "url": "https://github.com/JuliaStats/Distributions.jl",
+      "description": "A Julia package for probability distributions and associated functions.",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 1207,
+      "forks": 459,
       "added_stars": "0 stars today"
     },
     {
@@ -110,8 +120,18 @@
       "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 707,
+      "stars": 708,
       "forks": 313,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "LuxDL / Lux.jl",
+      "url": "https://github.com/LuxDL/Lux.jl",
+      "description": "Elegant and Performant Deep Learning",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 748,
+      "forks": 101,
       "added_stars": "0 stars today"
     }
   ]

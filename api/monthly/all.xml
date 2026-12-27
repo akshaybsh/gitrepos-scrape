@@ -4,7 +4,7 @@
   <title>GitHub Daily Trending</title>
   <description>Daily Trending of All Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 26 Dec 2026 08:02:59 GMT</pubDate>
+  <pubDate>Sun, 27 Dec 2026 08:03:33 GMT</pubDate>
   <item>
     <title>BaaRai / ARTEX</title>
     <link>https://github.com/BaaRai/ARTEX</link>
@@ -21,6 +21,11 @@
     <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
   </item>
   <item>
+    <title>langbot-app / LangBot</title>
+    <link>https://github.com/langbot-app/LangBot</link>
+    <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+  </item>
+  <item>
     <title>openai / plugins</title>
     <link>https://github.com/openai/plugins</link>
     <description>OpenAI Plugins</description>
@@ -29,16 +34,6 @@
     <title>stablyai / orca</title>
     <link>https://github.com/stablyai/orca</link>
     <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-  </item>
-  <item>
-    <title>langbot-app / LangBot</title>
-    <link>https://github.com/langbot-app/LangBot</link>
-    <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-  </item>
-  <item>
-    <title>MengTo / Skills</title>
-    <link>https://github.com/MengTo/Skills</link>
-    <description>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
   </item>
   <item>
     <title>VoltAgent / awesome-design-md</title>
@@ -56,14 +51,14 @@
     <description>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
   </item>
   <item>
+    <title>MengTo / Skills</title>
+    <link>https://github.com/MengTo/Skills</link>
+    <description>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+  </item>
+  <item>
     <title>mvanhorn / last30days-skill</title>
     <link>https://github.com/mvanhorn/last30days-skill</link>
     <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-  </item>
-  <item>
-    <title>elementalsouls / Claude-BugHunter</title>
-    <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-    <description>A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
   </item>
   <item>
     <title>ccch1mneyyy / dsh-Go</title>
@@ -86,9 +81,9 @@
     <description>Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.</description>
   </item>
   <item>
-    <title>google-labs-code / stitch-skills</title>
-    <link>https://github.com/google-labs-code/stitch-skills</link>
-    <description>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+    <title>elementalsouls / Claude-BugHunter</title>
+    <link>https://github.com/elementalsouls/Claude-BugHunter</link>
+    <description>A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
   </item>
   <item>
     <title>unslothai / unsloth</title>
@@ -96,14 +91,19 @@
     <description>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
   </item>
   <item>
-    <title>pingdotgg / t3code</title>
-    <link>https://github.com/pingdotgg/t3code</link>
-    <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+    <title>zhouxiaoka / autoclip</title>
+    <link>https://github.com/zhouxiaoka/autoclip</link>
+    <description>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
   </item>
   <item>
     <title>jundot / omlx</title>
     <link>https://github.com/jundot/omlx</link>
     <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+  </item>
+  <item>
+    <title>shanraisshan / claude-code-best-practice</title>
+    <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+    <description>from vibe coding to agentic engineering - practice makes claude perfect</description>
   </item>
 </channel>
 </rss>

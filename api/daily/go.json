@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
       "title": "alibaba / open-code-review",
@@ -10,129 +10,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61392,
-      "forks": 4753,
-      "added_stars": "469 stars today"
-    },
-    {
-      "title": "armanlife / arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2627,
-      "forks": 166,
-      "added_stars": "340 stars today"
-    },
-    {
-      "title": "multica-ai / multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 61827,
-      "forks": 8126,
-      "added_stars": "140 stars today"
-    },
-    {
-      "title": "margbug01 / OpenBar",
-      "url": "https://github.com/margbug01/OpenBar",
-      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 920,
-      "forks": 172,
-      "added_stars": "80 stars today"
-    },
-    {
-      "title": "evanw / esbuild",
-      "url": "https://github.com/evanw/esbuild",
-      "description": "An extremely fast bundler for the web",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40398,
-      "forks": 1447,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "wailsapp / wails",
-      "url": "https://github.com/wailsapp/wails",
-      "description": "Create beautiful applications using Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 37443,
-      "forks": 1992,
-      "added_stars": "18 stars today"
-    },
-    {
-      "title": "gohugoio / hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "description": "The world’s fastest framework for building websites.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 91054,
-      "forks": 8494,
-      "added_stars": "14 stars today"
-    },
-    {
-      "title": "black-ant / Ant-Browser",
-      "url": "https://github.com/black-ant/Ant-Browser",
-      "description": "指纹浏览器",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2512,
-      "forks": 416,
-      "added_stars": "65 stars today"
-    },
-    {
-      "title": "strelov1 / freehire",
-      "url": "https://github.com/strelov1/freehire",
-      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4179,
-      "forks": 449,
-      "added_stars": "23 stars today"
-    },
-    {
-      "title": "Tencent / LoopForge",
-      "url": "https://github.com/Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7144,
-      "forks": 1029,
-      "added_stars": "42 stars today"
-    },
-    {
-      "title": "Tencent / WeKnora",
-      "url": "https://github.com/Tencent/WeKnora",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40051,
-      "forks": 5764,
-      "added_stars": "48 stars today"
-    },
-    {
-      "title": "bex-co / bex",
-      "url": "https://github.com/bex-co/bex",
-      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2434,
-      "forks": 218,
-      "added_stars": "138 stars today"
-    },
-    {
-      "title": "miniflux / v2",
-      "url": "https://github.com/miniflux/v2",
-      "description": "Minimalist and opinionated feed reader",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10078,
-      "forks": 1015,
-      "added_stars": "10 stars today"
+      "stars": 62021,
+      "forks": 4807,
+      "added_stars": "433 stars today"
     },
     {
       "title": "yetone / magpie",
@@ -140,49 +20,149 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 52393,
-      "forks": 5008,
-      "added_stars": "344 stars today"
+      "stars": 52636,
+      "forks": 5028,
+      "added_stars": "307 stars today"
     },
     {
-      "title": "router-for-me / CLIProxyAPI",
-      "url": "https://github.com/router-for-me/CLIProxyAPI",
-      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "title": "multica-ai / multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61319,
-      "forks": 9385,
-      "added_stars": "58 stars today"
+      "stars": 61900,
+      "forks": 8137,
+      "added_stars": "90 stars today"
     },
     {
-      "title": "danielmiessler / Fabric",
-      "url": "https://github.com/danielmiessler/Fabric",
-      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "title": "vshulcz / deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 45021,
-      "forks": 4446,
-      "added_stars": "11 stars today"
+      "stars": 2016,
+      "forks": 317,
+      "added_stars": "12 stars today"
     },
     {
-      "title": "cilium / cilium",
-      "url": "https://github.com/cilium/cilium",
-      "description": "eBPF-based Networking, Security, and Observability",
+      "title": "armanlife / arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26067,
-      "forks": 4333,
-      "added_stars": "5 stars today"
+      "stars": 2846,
+      "forks": 171,
+      "added_stars": "468 stars today"
     },
     {
-      "title": "Project-HAMi / HAMi",
-      "url": "https://github.com/Project-HAMi/HAMi",
-      "description": "Heterogeneous GPU Sharing on Kubernetes",
+      "title": "89luca89 / distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5583,
-      "forks": 963,
-      "added_stars": "64 stars today"
+      "stars": 13323,
+      "forks": 579,
+      "added_stars": "47 stars today"
+    },
+    {
+      "title": "strelov1 / freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4203,
+      "forks": 451,
+      "added_stars": "34 stars today"
+    },
+    {
+      "title": "egoist / mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8947,
+      "forks": 665,
+      "added_stars": "67 stars today"
+    },
+    {
+      "title": "miniflux / v2",
+      "url": "https://github.com/miniflux/v2",
+      "description": "Minimalist and opinionated feed reader",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10082,
+      "forks": 1016,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "xpzouying / xiaohongshu-mcp",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "description": "MCP for xiaohongshu.com",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18007,
+      "forks": 2638,
+      "added_stars": "50 stars today"
+    },
+    {
+      "title": "dexidp / dex",
+      "url": "https://github.com/dexidp/dex",
+      "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11349,
+      "forks": 2077,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "misakano7545 / workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2411,
+      "forks": 582,
+      "added_stars": "70 stars today"
+    },
+    {
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 54212,
+      "forks": 19443,
+      "added_stars": "1,148 stars today"
+    },
+    {
+      "title": "margbug01 / OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1030,
+      "forks": 194,
+      "added_stars": "108 stars today"
+    },
+    {
+      "title": "MHSanaei / 3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52274,
+      "forks": 13190,
+      "added_stars": "40 stars today"
+    },
+    {
+      "title": "Tencent / WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40080,
+      "forks": 5776,
+      "added_stars": "35 stars today"
     }
   ]
 }

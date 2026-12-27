@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
       "title": "pydantic / monty",
@@ -10,9 +10,49 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 10323,
-      "forks": 615,
-      "added_stars": "294 stars today"
+      "stars": 10409,
+      "forks": 626,
+      "added_stars": "277 stars today"
+    },
+    {
+      "title": "EasyTier / EasyTier",
+      "url": "https://github.com/EasyTier/EasyTier",
+      "description": "A simple, decentralized mesh VPN with WireGuard support.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 16005,
+      "forks": 1685,
+      "added_stars": "26 stars today"
+    },
+    {
+      "title": "stalwartlabs / stalwart",
+      "url": "https://github.com/stalwartlabs/stalwart",
+      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 17288,
+      "forks": 1171,
+      "added_stars": "45 stars today"
+    },
+    {
+      "title": "alphaXiv / OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9338,
+      "forks": 684,
+      "added_stars": "151 stars today"
+    },
+    {
+      "title": "max-sixty / worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 13158,
+      "forks": 545,
+      "added_stars": "19 stars today"
     },
     {
       "title": "uutils / coreutils",
@@ -20,59 +60,19 @@
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 24556,
-      "forks": 2329,
-      "added_stars": "9 stars today"
+      "stars": 24570,
+      "forks": 2339,
+      "added_stars": "11 stars today"
     },
     {
-      "title": "storytold / craft-libs",
-      "url": "https://github.com/storytold/craft-libs",
-      "description": "Rust libraries for the Craft Apps",
+      "title": "storytold / lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 695,
-      "forks": 1521,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "farion1231 / cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 164135,
-      "forks": 10629,
-      "added_stars": "298 stars today"
-    },
-    {
-      "title": "zalify / offdesk",
-      "url": "https://github.com/zalify/offdesk",
-      "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 304,
-      "forks": 82,
-      "added_stars": "71 stars today"
-    },
-    {
-      "title": "ZSeven-W / op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 8065,
-      "forks": 697,
-      "added_stars": "59 stars today"
-    },
-    {
-      "title": "zerodha / kite-cli",
-      "url": "https://github.com/zerodha/kite-cli",
-      "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 229,
-      "forks": 62,
-      "added_stars": "52 stars today"
+      "stars": 17304,
+      "forks": 6413,
+      "added_stars": "34 stars today"
     },
     {
       "title": "jazzenchen / agent-hud-open",
@@ -80,39 +80,9 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 1985,
-      "forks": 207,
-      "added_stars": "100 stars today"
-    },
-    {
-      "title": "SenseiIssei / Caruspex",
-      "url": "https://github.com/SenseiIssei/Caruspex",
-      "description": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 391,
-      "forks": 60,
-      "added_stars": "43 stars today"
-    },
-    {
-      "title": "thisnick / agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 752,
-      "forks": 310,
-      "added_stars": "44 stars today"
-    },
-    {
-      "title": "dmtrKovalenko / fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 7824,
-      "forks": 318,
-      "added_stars": "87 stars today"
+      "stars": 2065,
+      "forks": 215,
+      "added_stars": "70 stars today"
     }
   ]
 }

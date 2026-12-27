@@ -2,7 +2,7 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
     {
       "title": "triton-lang / triton",
@@ -10,9 +10,19 @@
       "description": "Development repository for the Triton language and compiler",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 20821,
-      "forks": 3555,
-      "added_stars": "44 stars this week"
+      "stars": 20824,
+      "forks": 3560,
+      "added_stars": "43 stars this week"
+    },
+    {
+      "title": "ROCm / rocMLIR",
+      "url": "https://github.com/ROCm/rocMLIR",
+      "description": "",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": 201,
+      "forks": 66,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "facebookexperimental / triton",
@@ -31,7 +41,7 @@
       "language": "MLIR",
       "languageColor": "#5EC8DB",
       "stars": 743,
-      "forks": 250,
+      "forks": 251,
       "added_stars": "3 stars this week"
     },
     {
@@ -45,14 +55,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "onnx / onnx-mlir",
-      "url": "https://github.com/onnx/onnx-mlir",
-      "description": "Representation and Reference Lowering of ONNX Models in MLIR Compiler Infrastructure",
+      "title": "triton-lang / triton-ascend",
+      "url": "https://github.com/triton-lang/triton-ascend",
+      "description": "Triton language and compiler for Huawei Ascend NPU",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 1087,
-      "forks": 461,
-      "added_stars": "3 stars this week"
+      "stars": 244,
+      "forks": 358,
+      "added_stars": "5 stars this week"
     }
   ]
 }

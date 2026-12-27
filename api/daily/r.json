@@ -2,26 +2,26 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
-      "title": "plotly / plotly.R",
-      "url": "https://github.com/plotly/plotly.R",
-      "description": "An interactive graphing library for R",
+      "title": "tidyverse / ggplot2",
+      "url": "https://github.com/tidyverse/ggplot2",
+      "description": "An implementation of the Grammar of Graphics in R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 2683,
-      "forks": 642,
+      "stars": 7040,
+      "forks": 2126,
       "added_stars": "0 stars today"
     },
     {
-      "title": "pharmaverse / admiral",
-      "url": "https://github.com/pharmaverse/admiral",
-      "description": "ADaM in R Asset Library",
+      "title": "tidyverse / dplyr",
+      "url": "https://github.com/tidyverse/dplyr",
+      "description": "dplyr: A grammar of data manipulation",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 331,
-      "forks": 120,
+      "stars": 5093,
+      "forks": 2109,
       "added_stars": "0 stars today"
     },
     {
@@ -35,23 +35,23 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "nmfs-ost / stockplotr",
-      "url": "https://github.com/nmfs-ost/stockplotr",
-      "description": "R package that contains general tables and figures such as standard objects in an assessment report, and other important visualizations to interpret results of stock assessment models.",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 24,
-      "forks": 11,
-      "added_stars": "0 stars today"
-    },
-    {
       "title": "satijalab / seurat",
       "url": "https://github.com/satijalab/seurat",
       "description": "R toolkit for single cell genomics",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 2831,
+      "stars": 2832,
       "forks": 1003,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "hadley / r4ds",
+      "url": "https://github.com/hadley/r4ds",
+      "description": "R for data science: a book",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 5225,
+      "forks": 4456,
       "added_stars": "0 stars today"
     },
     {
@@ -65,26 +65,6 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "Rdatatable / data.table",
-      "url": "https://github.com/Rdatatable/data.table",
-      "description": "R's data.table package extends data.frame:",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 3932,
-      "forks": 1066,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "tidyverse / dplyr",
-      "url": "https://github.com/tidyverse/dplyr",
-      "description": "dplyr: A grammar of data manipulation",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 5093,
-      "forks": 2110,
-      "added_stars": "2 stars today"
-    },
-    {
       "title": "sparklyr / sparklyr",
       "url": "https://github.com/sparklyr/sparklyr",
       "description": "R interface for Apache Spark",
@@ -95,13 +75,23 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "PecanProject / pecan",
-      "url": "https://github.com/PecanProject/pecan",
-      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
+      "title": "Rdatatable / data.table",
+      "url": "https://github.com/Rdatatable/data.table",
+      "description": "R's data.table package extends data.frame:",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 259,
-      "forks": 354,
+      "stars": 3932,
+      "forks": 1068,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "plotly / plotly.R",
+      "url": "https://github.com/plotly/plotly.R",
+      "description": "An interactive graphing library for R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 2683,
+      "forks": 642,
       "added_stars": "0 stars today"
     }
   ]

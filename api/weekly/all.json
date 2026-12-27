@@ -2,27 +2,27 @@
   "title": "GitHub Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
+    {
+      "title": "google / GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 10297,
+      "forks": 950,
+      "added_stars": "7,764 stars this week"
+    },
     {
       "title": "Leonxlnx / cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 13197,
-      "forks": 819,
-      "added_stars": "9,306 stars this week"
-    },
-    {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 12832,
-      "forks": 1345,
-      "added_stars": "2,137 stars this week"
+      "stars": 13909,
+      "forks": 876,
+      "added_stars": "8,807 stars this week"
     },
     {
       "title": "kalil0321 / reverse-api-engineer",
@@ -30,9 +30,19 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 11917,
-      "forks": 1098,
-      "added_stars": "4,978 stars this week"
+      "stars": 13322,
+      "forks": 1216,
+      "added_stars": "6,164 stars this week"
+    },
+    {
+      "title": "deepseek-ai / 3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 12913,
+      "forks": 1352,
+      "added_stars": "2,021 stars this week"
     },
     {
       "title": "fastrepl / anarlog",
@@ -40,19 +50,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 14537,
-      "forks": 1068,
-      "added_stars": "4,169 stars this week"
-    },
-    {
-      "title": "shanraisshan / claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 75967,
-      "forks": 7339,
-      "added_stars": "2,788 stars this week"
+      "stars": 14732,
+      "forks": 1079,
+      "added_stars": "3,827 stars this week"
     },
     {
       "title": "NVIDIA / garak",
@@ -60,9 +60,9 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 13282,
-      "forks": 1945,
-      "added_stars": "2,675 stars this week"
+      "stars": 13407,
+      "forks": 1963,
+      "added_stars": "2,811 stars this week"
     },
     {
       "title": "HKUDS / Vibe-Trading",
@@ -70,29 +70,29 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 43787,
-      "forks": 6876,
-      "added_stars": "3,482 stars this week"
+      "stars": 44061,
+      "forks": 6919,
+      "added_stars": "3,586 stars this week"
     },
     {
       "title": "sickn33 / agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 55104,
-      "forks": 7888,
-      "added_stars": "3,351 stars this week"
+      "stars": 55276,
+      "forks": 7916,
+      "added_stars": "3,392 stars this week"
     },
     {
-      "title": "Ray-lea / Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 37757,
-      "forks": 1232,
-      "added_stars": "11,506 stars this week"
+      "title": "Thysrael / Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 20044,
+      "forks": 2755,
+      "added_stars": "2,691 stars this week"
     },
     {
       "title": "immich-app / immich",
@@ -100,49 +100,49 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 124166,
-      "forks": 8095,
-      "added_stars": "2,295 stars this week"
+      "stars": 124355,
+      "forks": 8112,
+      "added_stars": "2,331 stars this week"
     },
     {
-      "title": "anomalyco / rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
+      "title": "shanraisshan / claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 76246,
+      "forks": 7360,
+      "added_stars": "2,180 stars this week"
+    },
+    {
+      "title": "Ray-lea / Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 14733,
-      "forks": 685,
-      "added_stars": "2,885 stars this week"
+      "stars": 39078,
+      "forks": 1266,
+      "added_stars": "11,333 stars this week"
     },
     {
-      "title": "google-gemini / gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "title": "hacksider / Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8247,
-      "forks": 813,
-      "added_stars": "1,810 stars this week"
+      "stars": 102522,
+      "forks": 14891,
+      "added_stars": "2,782 stars this week"
     },
     {
-      "title": "1jehuang / jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 24111,
-      "forks": 2814,
-      "added_stars": "1,435 stars this week"
-    },
-    {
-      "title": "0x4m4 / hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "title": "mlflow / mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 16903,
-      "forks": 3417,
-      "added_stars": "1,690 stars this week"
+      "stars": 30566,
+      "forks": 6863,
+      "added_stars": "1,207 stars this week"
     },
     {
       "title": "Jakubantalik / transitions.dev",
@@ -150,9 +150,9 @@
       "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": 8091,
-      "forks": 376,
-      "added_stars": "1,047 stars this week"
+      "stars": 8238,
+      "forks": 385,
+      "added_stars": "1,165 stars this week"
     }
   ]
 }

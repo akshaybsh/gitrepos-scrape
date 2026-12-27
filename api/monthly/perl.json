@@ -2,47 +2,37 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
-    {
-      "title": "holzschu / a-shell",
-      "url": "https://github.com/holzschu/a-shell",
-      "description": "A terminal for iOS, with multiple windows",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 4113,
-      "forks": 247,
-      "added_stars": "77 stars this month"
-    },
     {
       "title": "exiftool / exiftool",
       "url": "https://github.com/exiftool/exiftool",
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 5476,
-      "forks": 526,
-      "added_stars": "170 stars this month"
+      "stars": 5486,
+      "forks": 527,
+      "added_stars": "172 stars this month"
     },
     {
-      "title": "AlDanial / cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "title": "holzschu / a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 23736,
-      "forks": 1132,
-      "added_stars": "78 stars this month"
+      "stars": 4114,
+      "forks": 248,
+      "added_stars": "75 stars this month"
     },
     {
-      "title": "inverse-inc / packetfence",
-      "url": "https://github.com/inverse-inc/packetfence",
-      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
+      "title": "LMS-Community / slimserver",
+      "url": "https://github.com/LMS-Community/slimserver",
+      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 1761,
-      "forks": 349,
-      "added_stars": "49 stars this month"
+      "stars": 1849,
+      "forks": 399,
+      "added_stars": "19 stars this month"
     },
     {
       "title": "os-autoinst / os-autoinst-distri-opensuse",
@@ -55,24 +45,34 @@
       "added_stars": "0 stars this month"
     },
     {
+      "title": "inverse-inc / packetfence",
+      "url": "https://github.com/inverse-inc/packetfence",
+      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 1761,
+      "forks": 349,
+      "added_stars": "48 stars this month"
+    },
+    {
+      "title": "AlDanial / cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 23737,
+      "forks": 1133,
+      "added_stars": "76 stars this month"
+    },
+    {
       "title": "OpenKore / openkore",
       "url": "https://github.com/OpenKore/openkore",
       "description": "A free/open source client and automation tool for Ragnarok Online",
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": 1571,
-      "forks": 1235,
-      "added_stars": "19 stars this month"
-    },
-    {
-      "title": "brendangregg / FlameGraph",
-      "url": "https://github.com/brendangregg/FlameGraph",
-      "description": "Stack trace visualizer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 19886,
-      "forks": 2108,
-      "added_stars": "50 stars this month"
+      "forks": 1234,
+      "added_stars": "18 stars this month"
     },
     {
       "title": "xcat2 / xcat-core",
@@ -83,6 +83,26 @@
       "stars": 403,
       "forks": 184,
       "added_stars": "1 star this month"
+    },
+    {
+      "title": "brendangregg / FlameGraph",
+      "url": "https://github.com/brendangregg/FlameGraph",
+      "description": "Stack trace visualizer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 19886,
+      "forks": 2108,
+      "added_stars": "49 stars this month"
+    },
+    {
+      "title": "yaml / yaml-test-suite",
+      "url": "https://github.com/yaml/yaml-test-suite",
+      "description": "Comprehensive, language independent Test Suite for YAML",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 281,
+      "forks": 111,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "RotherOSS / otobo",
@@ -100,9 +120,9 @@
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 3179,
+      "stars": 3181,
       "forks": 240,
-      "added_stars": "32 stars this month"
+      "added_stars": "34 stars this month"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -10,9 +10,9 @@
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 27402,
-      "forks": 12438,
-      "added_stars": "9 stars this week"
+      "stars": 27401,
+      "forks": 12435,
+      "added_stars": "11 stars this week"
     },
     {
       "title": "ethereum / ERCs",
@@ -21,8 +21,28 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 786,
-      "forks": 1158,
+      "forks": 1157,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "foundry-rs / forge-std",
+      "url": "https://github.com/foundry-rs/forge-std",
+      "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 1066,
+      "forks": 562,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "celo-org / celo-monorepo",
+      "url": "https://github.com/celo-org/celo-monorepo",
+      "description": "Official repository for core projects comprising the Celo platform",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 826,
+      "forks": 481,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "dapphub / ds-test",
@@ -35,34 +55,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "celo-org / celo-monorepo",
-      "url": "https://github.com/celo-org/celo-monorepo",
-      "description": "Official repository for core projects comprising the Celo platform",
+      "title": "Arachnid / solidity-stringutils",
+      "url": "https://github.com/Arachnid/solidity-stringutils",
+      "description": "Basic string utilities for Solidity",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 825,
-      "forks": 481,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "foundry-rs / forge-std",
-      "url": "https://github.com/foundry-rs/forge-std",
-      "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 1066,
-      "forks": 562,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "Uniswap / v4-core",
-      "url": "https://github.com/Uniswap/v4-core",
-      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 2563,
-      "forks": 1359,
-      "added_stars": "1 star this week"
+      "stars": 1155,
+      "forks": 372,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "a16z / erc4626-tests",
@@ -75,14 +75,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "PaulRBerg / prb-math",
-      "url": "https://github.com/PaulRBerg/prb-math",
-      "description": "Solidity library for advanced fixed-point math",
+      "title": "Uniswap / v4-core",
+      "url": "https://github.com/Uniswap/v4-core",
+      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 1007,
-      "forks": 153,
-      "added_stars": "0 stars this week"
+      "stars": 2563,
+      "forks": 1359,
+      "added_stars": "1 star this week"
     },
     {
       "title": "transmissions11 / solmate",
@@ -91,7 +91,17 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 4290,
-      "forks": 702,
+      "forks": 701,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "PaulRBerg / prb-math",
+      "url": "https://github.com/PaulRBerg/prb-math",
+      "description": "Solidity library for advanced fixed-point math",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 1007,
+      "forks": 154,
       "added_stars": "0 stars this week"
     },
     {
@@ -101,17 +111,37 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 6898,
-      "forks": 1501,
-      "added_stars": "35 stars this week"
+      "forks": 1500,
+      "added_stars": "39 stars this week"
     },
     {
-      "title": "Uniswap / universal-router",
-      "url": "https://github.com/Uniswap/universal-router",
-      "description": "Uniswap's Universal Router for NFT and ERC20 swapping",
+      "title": "Uniswap / permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 508,
-      "forks": 291,
+      "stars": 959,
+      "forks": 312,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "Uniswap / v4-periphery",
+      "url": "https://github.com/Uniswap/v4-periphery",
+      "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 914,
+      "forks": 681,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "GNSPS / solidity-bytes-utils",
+      "url": "https://github.com/GNSPS/solidity-bytes-utils",
+      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 561,
+      "forks": 112,
       "added_stars": "0 stars this week"
     },
     {
@@ -125,34 +155,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "Uniswap / permit2",
-      "url": "https://github.com/Uniswap/permit2",
-      "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "title": "Uniswap / universal-router",
+      "url": "https://github.com/Uniswap/universal-router",
+      "description": "Uniswap's Universal Router for NFT and ERC20 swapping",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 959,
-      "forks": 312,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "GNSPS / solidity-bytes-utils",
-      "url": "https://github.com/GNSPS/solidity-bytes-utils",
-      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 561,
-      "forks": 112,
+      "stars": 508,
+      "forks": 291,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "Uniswap / v4-periphery",
-      "url": "https://github.com/Uniswap/v4-periphery",
-      "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 913,
-      "forks": 681,
-      "added_stars": "1 star this week"
     },
     {
       "title": "Vectorized / solady",
@@ -161,8 +171,18 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 3401,
-      "forks": 508,
+      "forks": 507,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "aave-dao / aave-v3-origin",
+      "url": "https://github.com/aave-dao/aave-v3-origin",
+      "description": "Aave V3 Protocol",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 295,
+      "forks": 236,
+      "added_stars": "1 star this week"
     }
   ]
 }

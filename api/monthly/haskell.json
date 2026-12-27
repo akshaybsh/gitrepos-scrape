@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "simplex-chat / simplex-chat",
@@ -10,19 +10,9 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 19958,
-      "forks": 1288,
-      "added_stars": "255 stars this month"
-    },
-    {
-      "title": "hadolint / hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 12606,
-      "forks": 525,
-      "added_stars": "74 stars this month"
+      "stars": 19963,
+      "forks": 1289,
+      "added_stars": "250 stars this month"
     },
     {
       "title": "koalaman / shellcheck",
@@ -30,9 +20,19 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 40589,
-      "forks": 2003,
-      "added_stars": "247 stars this month"
+      "stars": 40600,
+      "forks": 2008,
+      "added_stars": "254 stars this month"
+    },
+    {
+      "title": "hadolint / hadolint",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 12607,
+      "forks": 527,
+      "added_stars": "73 stars this month"
     },
     {
       "title": "PostgREST / postgrest",
@@ -40,9 +40,9 @@
       "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 27804,
+      "stars": 27805,
       "forks": 1251,
-      "added_stars": "58 stars this month"
+      "added_stars": "59 stars this month"
     },
     {
       "title": "IntersectMBO / cardano-node",
@@ -52,7 +52,7 @@
       "languageColor": "#5e5086",
       "stars": 3173,
       "forks": 759,
-      "added_stars": "3 stars this month"
+      "added_stars": "2 stars this month"
     },
     {
       "title": "reanimate / reanimate",
@@ -60,9 +60,19 @@
       "description": "Haskell library for building declarative animations based on SVG graphics",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 1544,
-      "forks": 105,
-      "added_stars": "115 stars this month"
+      "stars": 1545,
+      "forks": 106,
+      "added_stars": "110 stars this month"
+    },
+    {
+      "title": "monoscope-tech / monoscope",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 2297,
+      "forks": 97,
+      "added_stars": "159 stars this month"
     },
     {
       "title": "jgm / pandoc",
@@ -70,9 +80,9 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47384,
-      "forks": 4087,
-      "added_stars": "501 stars this month"
+      "stars": 47403,
+      "forks": 4089,
+      "added_stars": "496 stars this month"
     },
     {
       "title": "mtolly / onyx",
@@ -90,9 +100,9 @@
       "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 4880,
-      "forks": 437,
-      "added_stars": "55 stars this month"
+      "stars": 4882,
+      "forks": 436,
+      "added_stars": "56 stars this month"
     },
     {
       "title": "unisonweb / unison",
@@ -100,19 +110,9 @@
       "description": "A friendly programming language from the future",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 6850,
-      "forks": 315,
-      "added_stars": "52 stars this month"
-    },
-    {
-      "title": "monoscope-tech / monoscope",
-      "url": "https://github.com/monoscope-tech/monoscope",
-      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 2295,
-      "forks": 98,
-      "added_stars": "159 stars this month"
+      "stars": 6853,
+      "forks": 316,
+      "added_stars": "53 stars this month"
     }
   ]
 }

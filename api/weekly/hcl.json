@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -13,6 +13,36 @@
       "stars": 3291,
       "forks": 4622,
       "added_stars": "4 stars this week"
+    },
+    {
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 322,
+      "forks": 117,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 350,
+      "forks": 237,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
+      "description": "Deploy Cloud Armor security policy",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 56,
+      "forks": 48,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "GoogleCloudPlatform / cloud-foundation-fabric",
@@ -30,69 +60,69 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5025,
-      "forks": 4420,
+      "stars": 5026,
+      "forks": 4421,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-vpc",
+      "url": "https://github.com/cloudposse/terraform-aws-vpc",
+      "description": "Terraform Module that defines a VPC with public/private subnets across multiple AZs with Internet Gateways",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 243,
+      "forks": 192,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-network",
+      "url": "https://github.com/terraform-google-modules/terraform-google-network",
+      "description": "Sets up a new VPC network on Google Cloud",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 500,
+      "forks": 1277,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "ministryofjustice / modernisation-platform-environments",
+      "url": "https://github.com/ministryofjustice/modernisation-platform-environments",
+      "description": "Modernisation platform environments • This repository is defined and managed in Terraform",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 52,
+      "forks": 25,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-lb-http",
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb-http",
+      "description": "Creates a global HTTP load balancer for Compute Engine by using forwarding rules",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 353,
+      "forks": 395,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "mysticaltech / terraform-hcloud-kube-hetzner",
+      "url": "https://github.com/mysticaltech/terraform-hcloud-kube-hetzner",
+      "description": "Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 3949,
+      "forks": 553,
       "added_stars": "4 stars this week"
     },
     {
-      "title": "cloudposse / terraform-aws-ecs-container-definition",
-      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
-      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "title": "RaJiska / terraform-aws-fck-nat",
+      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
+      "description": "Terraform module for fck-nat",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 350,
-      "forks": 237,
+      "stars": 177,
+      "forks": 82,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bridgecrewio / checkov-action",
-      "url": "https://github.com/bridgecrewio/checkov-action",
-      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 322,
-      "forks": 117,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-alb",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-alb",
-      "description": "Terraform module to create AWS Application/Network Load Balancer (ALB/NLB) resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 468,
-      "forks": 712,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
-      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
-      "description": "Deploy Cloud Armor security policy",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 56,
-      "forks": 48,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-project-factory",
-      "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
-      "description": "Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 970,
-      "forks": 588,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "ministryofjustice / modernisation-platform",
-      "url": "https://github.com/ministryofjustice/modernisation-platform",
-      "description": "A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 726,
-      "forks": 281,
-      "added_stars": "1 star this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "terraform-google-modules / terraform-google-kubernetes-engine",
@@ -12,7 +12,7 @@
       "languageColor": "#844FBA",
       "stars": 1287,
       "forks": 1298,
-      "added_stars": "3 stars this month"
+      "added_stars": "2 stars this month"
     },
     {
       "title": "GoogleCloudPlatform / cloud-foundation-fabric",
@@ -25,16 +25,6 @@
       "added_stars": "26 stars this month"
     },
     {
-      "title": "semgrep / semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 1343,
-      "forks": 657,
-      "added_stars": "36 stars this month"
-    },
-    {
       "title": "terraform-aws-modules / terraform-aws-vpc",
       "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
       "description": "Terraform module to create AWS VPC resources 🇺🇦",
@@ -45,13 +35,23 @@
       "added_stars": "9 stars this month"
     },
     {
+      "title": "semgrep / semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1344,
+      "forks": 658,
+      "added_stars": "36 stars this month"
+    },
+    {
       "title": "terraform-aws-modules / terraform-aws-eks",
       "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5025,
-      "forks": 4420,
+      "stars": 5026,
+      "forks": 4421,
       "added_stars": "19 stars this month"
     },
     {
@@ -82,16 +82,6 @@
       "languageColor": "#844FBA",
       "stars": 970,
       "forks": 588,
-      "added_stars": "2 stars this month"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-dynamodb-table",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-dynamodb-table",
-      "description": "Terraform module to create AWS DynamoDB resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 119,
-      "forks": 204,
       "added_stars": "2 stars this month"
     }
   ]

@@ -2,7 +2,7 @@
   "title": "GitHub Vala Languages Daily Trending",
   "description": "Daily Trending of Vala Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "kem-a / AppManager",
@@ -10,9 +10,9 @@
       "description": "MacOS style AppImage installer and management application for Linux",
       "language": "Vala",
       "languageColor": "#a56de2",
-      "stars": 1710,
-      "forks": 52,
-      "added_stars": "107 stars this month"
+      "stars": 1716,
+      "forks": 53,
+      "added_stars": "111 stars this month"
     },
     {
       "title": "alainm23 / planify",
@@ -20,9 +20,29 @@
       "description": "Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME",
       "language": "Vala",
       "languageColor": "#a56de2",
-      "stars": 5869,
+      "stars": 5870,
       "forks": 358,
-      "added_stars": "66 stars this month"
+      "added_stars": "65 stars this month"
+    },
+    {
+      "title": "linuxmint / timeshift",
+      "url": "https://github.com/linuxmint/timeshift",
+      "description": "System restore tool for Linux. Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots. Supports scheduled snapshots, multiple backup levels, and exclude filters. Snapshots can be restored while system is running or from Live CD/USB.",
+      "language": "Vala",
+      "languageColor": "#a56de2",
+      "stars": 4387,
+      "forks": 173,
+      "added_stars": "39 stars this month"
+    },
+    {
+      "title": "tkashkin / GameHub",
+      "url": "https://github.com/tkashkin/GameHub",
+      "description": "All your games in one place",
+      "language": "Vala",
+      "languageColor": "#a56de2",
+      "stars": 2912,
+      "forks": 229,
+      "added_stars": "20 stars this month"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Daily Trending",
   "description": "Daily Trending of Clojure Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "logseq / logseq",
@@ -10,9 +10,9 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 46070,
-      "forks": 2934,
-      "added_stars": "479 stars this month"
+      "stars": 46090,
+      "forks": 2935,
+      "added_stars": "487 stars this month"
     },
     {
       "title": "metabase / metabase",
@@ -20,9 +20,9 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 51126,
+      "stars": 51141,
       "forks": 7180,
-      "added_stars": "673 stars this month"
+      "added_stars": "631 stars this month"
     },
     {
       "title": "penpot / penpot",
@@ -30,9 +30,9 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 63775,
-      "forks": 4599,
-      "added_stars": "1,160 stars this month"
+      "stars": 63810,
+      "forks": 4604,
+      "added_stars": "1,146 stars this month"
     },
     {
       "title": "status-im / status-legacy",
@@ -40,9 +40,9 @@
       "description": "a free (libre) open source, mobile OS for Ethereum",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 4018,
-      "forks": 984,
-      "added_stars": "4 stars this month"
+      "stars": 4019,
+      "forks": 983,
+      "added_stars": "3 stars this month"
     },
     {
       "title": "babashka / babashka",
@@ -50,8 +50,8 @@
       "description": "Native, fast starting Clojure interpreter for scripting",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 4667,
-      "forks": 290,
+      "stars": 4669,
+      "forks": 291,
       "added_stars": "23 stars this month"
     },
     {
@@ -60,9 +60,19 @@
       "description": "Static analyzer and linter for Clojure code that sparks joy",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 1877,
+      "stars": 1878,
       "forks": 312,
       "added_stars": "10 stars this month"
+    },
+    {
+      "title": "xtdb / xtdb",
+      "url": "https://github.com/xtdb/xtdb",
+      "description": "An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": 3128,
+      "forks": 203,
+      "added_stars": "24 stars this month"
     },
     {
       "title": "tonsky / FiraCode",
@@ -71,18 +81,8 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": 82258,
-      "forks": 3191,
-      "added_stars": "140 stars this month"
-    },
-    {
-      "title": "xtdb / xtdb",
-      "url": "https://github.com/xtdb/xtdb",
-      "description": "An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",
-      "language": "Clojure",
-      "languageColor": "#db5855",
-      "stars": 3127,
-      "forks": 203,
-      "added_stars": "25 stars this month"
+      "forks": 3190,
+      "added_stars": "138 stars this month"
     }
   ]
 }

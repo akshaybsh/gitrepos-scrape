@@ -2,37 +2,27 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
-    {
-      "title": "E3SM-Project / E3SM",
-      "url": "https://github.com/E3SM-Project/E3SM",
-      "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 455,
-      "forks": 494,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "geoschem / geos-chem",
-      "url": "https://github.com/geoschem/geos-chem",
-      "description": "GEOS-Chem \"Science Codebase\" repository. Contains GEOS-Chem science routines, run directory generation scripts, and interface code. This repository is used as a submodule within the GCClassic and GCHP wrappers, as well as in other modeling contexts (external ESMs).",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 244,
-      "forks": 204,
-      "added_stars": "0 stars today"
-    },
     {
       "title": "Dhondtguido / CalculiX",
       "url": "https://github.com/Dhondtguido/CalculiX",
       "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 290,
-      "forks": 104,
-      "added_stars": "7 stars today"
+      "stars": 296,
+      "forks": 106,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "MITgcm / MITgcm",
+      "url": "https://github.com/MITgcm/MITgcm",
+      "description": "M.I.T General Circulation Model master code and documentation repository",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 416,
+      "forks": 301,
+      "added_stars": "0 stars today"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -40,29 +30,9 @@
       "description": "Collection of builder repositories for BinaryBuilder.jl",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 410,
+      "stars": 411,
       "forks": 826,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "wrf-model / WRF",
-      "url": "https://github.com/wrf-model/WRF",
-      "description": "The official repository for the Weather Research and Forecasting (WRF) model",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1838,
-      "forks": 919,
       "added_stars": "1 star today"
-    },
-    {
-      "title": "GEOS-ESM / MAPL",
-      "url": "https://github.com/GEOS-ESM/MAPL",
-      "description": "MAPL is a foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework (ESMF)",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 45,
-      "forks": 26,
-      "added_stars": "0 stars today"
     },
     {
       "title": "firemodels / fds",
@@ -72,26 +42,6 @@
       "languageColor": "#4d41b1",
       "stars": 934,
       "forks": 702,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "OpenFAST / openfast",
-      "url": "https://github.com/OpenFAST/openfast",
-      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1007,
-      "forks": 564,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "ESCOMP / CTSM",
-      "url": "https://github.com/ESCOMP/CTSM",
-      "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 362,
-      "forks": 375,
       "added_stars": "0 stars today"
     }
   ]

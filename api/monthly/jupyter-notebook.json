@@ -2,27 +2,27 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
-    {
-      "title": "anthropics / courses",
-      "url": "https://github.com/anthropics/courses",
-      "description": "Anthropic's educational courses",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 23908,
-      "forks": 2828,
-      "added_stars": "744 stars this month"
-    },
     {
       "title": "microsoft / ai-agents-for-beginners",
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 84130,
-      "forks": 27559,
-      "added_stars": "3,315 stars this month"
+      "stars": 84178,
+      "forks": 27577,
+      "added_stars": "3,313 stars this month"
+    },
+    {
+      "title": "anthropics / courses",
+      "url": "https://github.com/anthropics/courses",
+      "description": "Anthropic's educational courses",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 23919,
+      "forks": 2831,
+      "added_stars": "754 stars this month"
     },
     {
       "title": "NVIDIA-NeMo / Nemotron",
@@ -30,19 +30,9 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 2789,
+      "stars": 2801,
       "forks": 590,
-      "added_stars": "406 stars this month"
-    },
-    {
-      "title": "anthropics / claude-cookbooks",
-      "url": "https://github.com/anthropics/claude-cookbooks",
-      "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 56822,
-      "forks": 6993,
-      "added_stars": "1,685 stars this month"
+      "added_stars": "411 stars this month"
     },
     {
       "title": "anthropics / prompt-eng-interactive-tutorial",
@@ -50,19 +40,19 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 40986,
-      "forks": 4614,
-      "added_stars": "1,286 stars this month"
+      "stars": 40999,
+      "forks": 4615,
+      "added_stars": "1,232 stars this month"
     },
     {
-      "title": "rasbt / reasoning-from-scratch",
-      "url": "https://github.com/rasbt/reasoning-from-scratch",
-      "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+      "title": "anthropics / claude-cookbooks",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 6286,
-      "forks": 1060,
-      "added_stars": "401 stars this month"
+      "stars": 56863,
+      "forks": 6999,
+      "added_stars": "1,668 stars this month"
     },
     {
       "title": "google-gemini / cookbook",
@@ -70,9 +60,9 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18321,
+      "stars": 18335,
       "forks": 2877,
-      "added_stars": "361 stars this month"
+      "added_stars": "357 stars this month"
     },
     {
       "title": "ed-donner / llm_engineering",
@@ -80,9 +70,19 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 8360,
-      "forks": 8017,
-      "added_stars": "304 stars this month"
+      "stars": 8369,
+      "forks": 8030,
+      "added_stars": "306 stars this month"
+    },
+    {
+      "title": "rasbt / reasoning-from-scratch",
+      "url": "https://github.com/rasbt/reasoning-from-scratch",
+      "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 6292,
+      "forks": 1062,
+      "added_stars": "398 stars this month"
     },
     {
       "title": "ed-donner / undercover",
@@ -90,9 +90,9 @@
       "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 197,
-      "forks": 544,
-      "added_stars": "68 stars this month"
+      "stars": 203,
+      "forks": 552,
+      "added_stars": "72 stars this month"
     },
     {
       "title": "GoogleCloudPlatform / generative-ai",
@@ -100,9 +100,9 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18173,
-      "forks": 4566,
-      "added_stars": "198 stars this month"
+      "stars": 18180,
+      "forks": 4570,
+      "added_stars": "199 stars this month"
     },
     {
       "title": "DataTalksClub / llm-zoomcamp",
@@ -110,29 +110,9 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 8000,
-      "forks": 1481,
-      "added_stars": "258 stars this month"
-    },
-    {
-      "title": "microsoft / AI-For-Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "description": "12 Weeks, 24 Lessons, AI for All!",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 72218,
-      "forks": 14172,
-      "added_stars": "1,099 stars this month"
-    },
-    {
-      "title": "gepa-ai / gepa",
-      "url": "https://github.com/gepa-ai/gepa",
-      "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 8002,
-      "forks": 683,
-      "added_stars": "426 stars this month"
+      "stars": 8004,
+      "forks": 1484,
+      "added_stars": "246 stars this month"
     },
     {
       "title": "facebookresearch / segment-anything",
@@ -140,9 +120,9 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 55324,
-      "forks": 6432,
-      "added_stars": "233 stars this month"
+      "stars": 55331,
+      "forks": 6435,
+      "added_stars": "241 stars this month"
     },
     {
       "title": "chiphuyen / aie-book",
@@ -150,9 +130,19 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18804,
-      "forks": 2764,
-      "added_stars": "416 stars this month"
+      "stars": 18813,
+      "forks": 2765,
+      "added_stars": "412 stars this month"
+    },
+    {
+      "title": "gepa-ai / gepa",
+      "url": "https://github.com/gepa-ai/gepa",
+      "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 8015,
+      "forks": 684,
+      "added_stars": "423 stars this month"
     },
     {
       "title": "GoogleCloudPlatform / python-docs-samples",
@@ -161,28 +151,18 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": 8176,
-      "forks": 6746,
+      "forks": 6744,
       "added_stars": "19 stars this month"
     },
     {
-      "title": "facebookresearch / sam2",
-      "url": "https://github.com/facebookresearch/sam2",
-      "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+      "title": "microsoft / AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 20428,
-      "forks": 2636,
-      "added_stars": "215 stars this month"
-    },
-    {
-      "title": "GokuMohandas / Made-With-ML",
-      "url": "https://github.com/GokuMohandas/Made-With-ML",
-      "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 50494,
-      "forks": 7867,
-      "added_stars": "371 stars this month"
+      "stars": 72236,
+      "forks": 14175,
+      "added_stars": "1,105 stars this month"
     },
     {
       "title": "rasbt / LLMs-from-scratch",
@@ -190,9 +170,39 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 110529,
-      "forks": 17103,
-      "added_stars": "1,678 stars this month"
+      "stars": 110566,
+      "forks": 17106,
+      "added_stars": "1,673 stars this month"
+    },
+    {
+      "title": "facebookresearch / sam2",
+      "url": "https://github.com/facebookresearch/sam2",
+      "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 20433,
+      "forks": 2637,
+      "added_stars": "211 stars this month"
+    },
+    {
+      "title": "DataExpert-io / data-engineer-handbook",
+      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
+      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 45645,
+      "forks": 9526,
+      "added_stars": "416 stars this month"
+    },
+    {
+      "title": "DataTalksClub / data-engineering-zoomcamp",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 47623,
+      "forks": 9178,
+      "added_stars": "617 stars this month"
     },
     {
       "title": "evidentlyai / evidently",
@@ -201,18 +211,8 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": 8177,
-      "forks": 1013,
-      "added_stars": "102 stars this month"
-    },
-    {
-      "title": "DataExpert-io / data-engineer-handbook",
-      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
-      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 45628,
-      "forks": 9518,
-      "added_stars": "413 stars this month"
+      "forks": 1015,
+      "added_stars": "100 stars this month"
     }
   ]
 }

@@ -2,17 +2,27 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
-      "title": "Homebrew / homebrew-cask",
-      "url": "https://github.com/Homebrew/homebrew-cask",
-      "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
+      "title": "mastodon / mastodon",
+      "url": "https://github.com/mastodon/mastodon",
+      "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 22363,
-      "forks": 12324,
-      "added_stars": "1 star today"
+      "stars": 50942,
+      "forks": 7591,
+      "added_stars": "45 stars today"
+    },
+    {
+      "title": "ruby / ruby",
+      "url": "https://github.com/ruby/ruby",
+      "description": "The Ruby Programming Language",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 23949,
+      "forks": 5751,
+      "added_stars": "9 stars today"
     },
     {
       "title": "rails / rails",
@@ -20,49 +30,9 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 59233,
-      "forks": 22387,
-      "added_stars": "20 stars today"
-    },
-    {
-      "title": "ruby / rubygems",
-      "url": "https://github.com/ruby/rubygems",
-      "description": "Library packaging and distribution for Ruby.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 4003,
-      "forks": 1996,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "github-linguist / linguist",
-      "url": "https://github.com/github-linguist/linguist",
-      "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 13912,
-      "forks": 5586,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "mastodon / mastodon",
-      "url": "https://github.com/mastodon/mastodon",
-      "description": "Your self-hosted, globally interconnected microblogging community",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 50902,
-      "forks": 7586,
-      "added_stars": "23 stars today"
-    },
-    {
-      "title": "sidekiq / sidekiq",
-      "url": "https://github.com/sidekiq/sidekiq",
-      "description": "Simple, efficient background processing for Ruby",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 13575,
-      "forks": 2478,
-      "added_stars": "0 stars today"
+      "stars": 59277,
+      "forks": 22390,
+      "added_stars": "46 stars today"
     },
     {
       "title": "rubocop / rubocop",
@@ -70,59 +40,19 @@
       "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 12935,
-      "forks": 3189,
+      "stars": 12934,
+      "forks": 3193,
       "added_stars": "1 star today"
     },
     {
-      "title": "fastlane / fastlane",
-      "url": "https://github.com/fastlane/fastlane",
-      "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
+      "title": "we-promise / sure",
+      "url": "https://github.com/we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 42706,
-      "forks": 6090,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "rapid7 / metasploit-framework",
-      "url": "https://github.com/rapid7/metasploit-framework",
-      "description": "Metasploit Framework",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 39893,
-      "forks": 15128,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "spree / spree",
-      "url": "https://github.com/spree/spree",
-      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 15904,
-      "forks": 5340,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "solidusio / solidus",
-      "url": "https://github.com/solidusio/solidus",
-      "description": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 5353,
-      "forks": 1407,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "dependabot / dependabot-core",
-      "url": "https://github.com/dependabot/dependabot-core",
-      "description": "🤖 Dependabot's core logic for creating update PRs.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 5925,
-      "forks": 1653,
-      "added_stars": "4 stars today"
+      "stars": 19763,
+      "forks": 1764,
+      "added_stars": "22 stars today"
     },
     {
       "title": "Homebrew / homebrew-core",
@@ -130,9 +60,39 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 15741,
-      "forks": 14030,
+      "stars": 15744,
+      "forks": 14031,
       "added_stars": "2 stars today"
+    },
+    {
+      "title": "community / community",
+      "url": "https://github.com/community/community",
+      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 9050,
+      "forks": 4959,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "Homebrew / brew",
+      "url": "https://github.com/Homebrew/brew",
+      "description": "🍺 The Package Manager for Everywhere",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 50648,
+      "forks": 11477,
+      "added_stars": "9 stars today"
+    },
+    {
+      "title": "openstreetmap / openstreetmap-website",
+      "url": "https://github.com/openstreetmap/openstreetmap-website",
+      "description": "The Rails application that powers OpenStreetMap",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 2934,
+      "forks": 1153,
+      "added_stars": "3 stars today"
     },
     {
       "title": "fluent / fluentd",
@@ -141,37 +101,77 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 13652,
-      "forks": 1437,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ruby / ruby",
-      "url": "https://github.com/ruby/ruby",
-      "description": "The Ruby Programming Language",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 23940,
-      "forks": 5746,
+      "forks": 1439,
       "added_stars": "0 stars today"
     },
     {
-      "title": "github / explore",
-      "url": "https://github.com/github/explore",
-      "description": "Community-curated topic and collection pages on GitHub",
+      "title": "discourse / discourse",
+      "url": "https://github.com/discourse/discourse",
+      "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 5002,
-      "forks": 14835,
-      "added_stars": "1 star today"
+      "stars": 48233,
+      "forks": 9068,
+      "added_stars": "7 stars today"
     },
     {
-      "title": "rubyzip / rubyzip",
-      "url": "https://github.com/rubyzip/rubyzip",
-      "description": "Official Rubyzip repository",
+      "title": "antiwork / gumroad",
+      "url": "https://github.com/antiwork/gumroad",
+      "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 1433,
-      "forks": 356,
+      "stars": 10342,
+      "forks": 2156,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "spree / spree",
+      "url": "https://github.com/spree/spree",
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 15908,
+      "forks": 5342,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "rspec / rspec-rails",
+      "url": "https://github.com/rspec/rspec-rails",
+      "description": "RSpec for Rails 7+",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 5273,
+      "forks": 1047,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "endoflife-date / endoflife.date",
+      "url": "https://github.com/endoflife-date/endoflife.date",
+      "description": "Informative site with EoL dates of everything",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 3492,
+      "forks": 1394,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "rapid7 / metasploit-framework",
+      "url": "https://github.com/rapid7/metasploit-framework",
+      "description": "Metasploit Framework",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 39900,
+      "forks": 15133,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "yob / pdf-reader",
+      "url": "https://github.com/yob/pdf-reader",
+      "description": "The PDF::Reader library implements a PDF parser conforming as much as possible to the PDF specification from Adobe.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 1933,
+      "forks": 300,
       "added_stars": "0 stars today"
     },
     {
@@ -185,54 +185,44 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "alexreisner / geocoder",
-      "url": "https://github.com/alexreisner/geocoder",
-      "description": "Complete Ruby geocoding solution.",
+      "title": "envygeeks / jekyll-assets",
+      "url": "https://github.com/envygeeks/jekyll-assets",
+      "description": "🎨 Asset pipelines for Jekyll.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 6451,
-      "forks": 1207,
+      "stars": 1120,
+      "forks": 167,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Shopify / liquid",
+      "url": "https://github.com/Shopify/liquid",
+      "description": "Liquid markup language. Safe, customer facing template language for flexible web apps.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 11987,
+      "forks": 1564,
+      "added_stars": "29 stars today"
+    },
+    {
+      "title": "hackclub / hcb",
+      "url": "https://github.com/hackclub/hcb",
+      "description": "🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 888,
+      "forks": 157,
       "added_stars": "1 star today"
     },
     {
-      "title": "DataDog / dd-trace-rb",
-      "url": "https://github.com/DataDog/dd-trace-rb",
-      "description": "Datadog's client library for Ruby",
+      "title": "demarche-numerique / demarche.numerique.gouv.fr",
+      "url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+      "description": "Dématérialiser et simplifier les démarches administratives",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 419,
-      "forks": 433,
+      "stars": 291,
+      "forks": 108,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "basecamp / kamal",
-      "url": "https://github.com/basecamp/kamal",
-      "description": "Deploy web apps anywhere.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 14829,
-      "forks": 784,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "Freika / dawarich",
-      "url": "https://github.com/Freika/dawarich",
-      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 11241,
-      "forks": 450,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "discourse / discourse",
-      "url": "https://github.com/discourse/discourse",
-      "description": "A platform for community discussion. Free, open, simple.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 48229,
-      "forks": 9067,
-      "added_stars": "3 stars today"
     }
   ]
 }

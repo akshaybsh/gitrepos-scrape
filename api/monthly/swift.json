@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "swiftlang / swift",
@@ -10,9 +10,9 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 70757,
+      "stars": 70767,
       "forks": 10969,
-      "added_stars": "266 stars this month"
+      "added_stars": "267 stars this month"
     },
     {
       "title": "jaywcjlove / awesome-mac",
@@ -20,9 +20,9 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 121762,
-      "forks": 11843,
-      "added_stars": "2,625 stars this month"
+      "stars": 121849,
+      "forks": 11906,
+      "added_stars": "2,630 stars this month"
     },
     {
       "title": "TelegramMessenger / telegram-macos",
@@ -30,19 +30,19 @@
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 289,
-      "forks": 384,
-      "added_stars": "161 stars this month"
+      "stars": 296,
+      "forks": 392,
+      "added_stars": "170 stars this month"
     },
     {
       "title": "FrizzleM / SideInstaller",
       "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "description": "An an app similar to iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 3216,
-      "forks": 254,
-      "added_stars": "1,444 stars this month"
+      "stars": 3255,
+      "forks": 259,
+      "added_stars": "1,194 stars this month"
     },
     {
       "title": "seemoo-lab / openhaystack",
@@ -50,9 +50,9 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 15340,
-      "forks": 802,
-      "added_stars": "1,099 stars this month"
+      "stars": 15368,
+      "forks": 808,
+      "added_stars": "1,113 stars this month"
     },
     {
       "title": "TelegramMessenger / Telegram-iOS",
@@ -60,8 +60,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 9754,
-      "forks": 3648,
+      "stars": 9765,
+      "forks": 3658,
       "added_stars": "301 stars this month"
     },
     {
@@ -70,69 +70,9 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 52816,
+      "stars": 52824,
       "forks": 1821,
-      "added_stars": "862 stars this month"
-    },
-    {
-      "title": "exelban / stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 44244,
-      "forks": 1725,
-      "added_stars": "689 stars this month"
-    },
-    {
-      "title": "osaurus-ai / osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 8343,
-      "forks": 514,
-      "added_stars": "167 stars this month"
-    },
-    {
-      "title": "LiveContainer / LiveContainer",
-      "url": "https://github.com/LiveContainer/LiveContainer",
-      "description": "Run iOS apps without actually installing them!",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 15931,
-      "forks": 1513,
-      "added_stars": "1,347 stars this month"
-    },
-    {
-      "title": "FluidInference / FluidAudio",
-      "url": "https://github.com/FluidInference/FluidAudio",
-      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 3468,
-      "forks": 587,
-      "added_stars": "139 stars this month"
-    },
-    {
-      "title": "rxhanson / Rectangle",
-      "url": "https://github.com/rxhanson/Rectangle",
-      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 30568,
-      "forks": 1082,
-      "added_stars": "269 stars this month"
-    },
-    {
-      "title": "yonaskolb / XcodeGen",
-      "url": "https://github.com/yonaskolb/XcodeGen",
-      "description": "A Swift command line tool for generating your Xcode project",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 9065,
-      "forks": 928,
-      "added_stars": "97 stars this month"
+      "added_stars": "864 stars this month"
     },
     {
       "title": "momenbasel / PureMac",
@@ -140,9 +80,89 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 8920,
-      "forks": 511,
-      "added_stars": "989 stars this month"
+      "stars": 8943,
+      "forks": 512,
+      "added_stars": "1,005 stars this month"
+    },
+    {
+      "title": "FluidInference / FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 3471,
+      "forks": 587,
+      "added_stars": "140 stars this month"
+    },
+    {
+      "title": "LiveContainer / LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 15982,
+      "forks": 1518,
+      "added_stars": "1,352 stars this month"
+    },
+    {
+      "title": "yonaskolb / XcodeGen",
+      "url": "https://github.com/yonaskolb/XcodeGen",
+      "description": "A Swift command line tool for generating your Xcode project",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 9066,
+      "forks": 931,
+      "added_stars": "95 stars this month"
+    },
+    {
+      "title": "exelban / stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 44264,
+      "forks": 1730,
+      "added_stars": "674 stars this month"
+    },
+    {
+      "title": "rxhanson / Rectangle",
+      "url": "https://github.com/rxhanson/Rectangle",
+      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 30569,
+      "forks": 1083,
+      "added_stars": "263 stars this month"
+    },
+    {
+      "title": "osaurus-ai / osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 8344,
+      "forks": 514,
+      "added_stars": "168 stars this month"
+    },
+    {
+      "title": "vsouza / awesome-ios",
+      "url": "https://github.com/vsouza/awesome-ios",
+      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 54443,
+      "forks": 7032,
+      "added_stars": "384 stars this month"
+    },
+    {
+      "title": "apple / swift-nio",
+      "url": "https://github.com/apple/swift-nio",
+      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 8574,
+      "forks": 855,
+      "added_stars": "23 stars this month"
     },
     {
       "title": "kaishi00 / hermes-conduit",
@@ -150,19 +170,9 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 937,
-      "forks": 145,
-      "added_stars": "245 stars this month"
-    },
-    {
-      "title": "ob-f / OpenBot",
-      "url": "https://github.com/ob-f/OpenBot",
-      "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 3993,
-      "forks": 724,
-      "added_stars": "306 stars this month"
+      "stars": 943,
+      "forks": 147,
+      "added_stars": "240 stars this month"
     }
   ]
 }

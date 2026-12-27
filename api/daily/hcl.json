@@ -2,27 +2,27 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
-    {
-      "title": "terraform-aws-modules / terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 3291,
-      "forks": 4622,
-      "added_stars": "0 stars today"
-    },
     {
       "title": "semgrep / semgrep-rules",
       "url": "https://github.com/semgrep/semgrep-rules",
       "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1343,
-      "forks": 657,
-      "added_stars": "2 stars today"
+      "stars": 1344,
+      "forks": 658,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 322,
+      "forks": 117,
+      "added_stars": "0 stars today"
     },
     {
       "title": "chainguard-images / images",
@@ -32,26 +32,6 @@
       "languageColor": "#844FBA",
       "stars": 709,
       "forks": 176,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-vm",
-      "url": "https://github.com/terraform-google-modules/terraform-google-vm",
-      "description": "Provisions VMs in Google Cloud",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 272,
-      "forks": 411,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "cloudposse / terraform-aws-ecs-container-definition",
-      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
-      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 350,
-      "forks": 237,
       "added_stars": "0 stars today"
     },
     {
@@ -75,113 +55,43 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "terraform-google-modules / terraform-google-pubsub",
-      "url": "https://github.com/terraform-google-modules/terraform-google-pubsub",
-      "description": "Creates Pub/Sub topic and subscriptions associated with the topic",
+      "title": "hashicorp / agent-skills",
+      "url": "https://github.com/hashicorp/agent-skills",
+      "description": "A collection of Agent skills and Claude Code plugins for HashiCorp products.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 119,
-      "forks": 147,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-alb",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-alb",
-      "description": "Terraform module to create AWS Application/Network Load Balancer (ALB/NLB) resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 468,
-      "forks": 712,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
-      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
-      "description": "",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 624,
-      "forks": 962,
+      "stars": 963,
+      "forks": 139,
       "added_stars": "1 star today"
     },
     {
-      "title": "cloudposse / terraform-aws-elasticache-redis",
-      "url": "https://github.com/cloudposse/terraform-aws-elasticache-redis",
-      "description": "Terraform module to provision an ElastiCache Redis Cluster",
+      "title": "cloudposse / terraform-aws-s3-log-storage",
+      "url": "https://github.com/cloudposse/terraform-aws-s3-log-storage",
+      "description": "This module creates an S3 bucket suitable for receiving logs from other AWS services such as S3, CloudFront, and CloudTrail",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 144,
-      "forks": 252,
+      "stars": 121,
+      "forks": 109,
       "added_stars": "0 stars today"
     },
     {
-      "title": "terraform-aws-modules / terraform-aws-eks",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
-      "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
+      "title": "terraform-google-modules / terraform-google-cloud-router",
+      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-router",
+      "description": "Manages a Cloud Router on Google Cloud",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5025,
-      "forks": 4420,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "cloudposse / terraform-aws-s3-bucket",
-      "url": "https://github.com/cloudposse/terraform-aws-s3-bucket",
-      "description": "Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 178,
-      "forks": 858,
+      "stars": 66,
+      "forks": 59,
       "added_stars": "0 stars today"
     },
     {
-      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
-      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
-      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 2172,
-      "forks": 1304,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "bridgecrewio / checkov-action",
-      "url": "https://github.com/bridgecrewio/checkov-action",
-      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 322,
-      "forks": 117,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-service-accounts",
-      "url": "https://github.com/terraform-google-modules/terraform-google-service-accounts",
-      "description": "Creates one or more service accounts and grants them basic roles",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 156,
-      "forks": 120,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-cloud-storage",
-      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-storage",
-      "description": "Creates one or more Cloud Storage buckets and assigns basic permissions on them to arbitrary users",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 207,
-      "forks": 606,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-lb-http",
-      "url": "https://github.com/terraform-google-modules/terraform-google-lb-http",
-      "description": "Creates a global HTTP load balancer for Compute Engine by using forwarding rules",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 353,
-      "forks": 395,
+      "stars": 350,
+      "forks": 237,
       "added_stars": "0 stars today"
     }
   ]

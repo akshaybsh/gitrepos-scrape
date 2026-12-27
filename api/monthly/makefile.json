@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
     {
       "title": "LibreELEC / LibreELEC.tv",
@@ -11,8 +11,18 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 2914,
-      "forks": 1237,
-      "added_stars": "52 stars this month"
+      "forks": 1238,
+      "added_stars": "49 stars this month"
+    },
+    {
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4699,
+      "forks": 4090,
+      "added_stars": "24 stars this month"
     },
     {
       "title": "freebsd / freebsd-ports",
@@ -21,7 +31,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 1247,
-      "forks": 919,
+      "forks": 920,
       "added_stars": "17 stars this month"
     },
     {
@@ -35,6 +45,16 @@
       "added_stars": "3 stars this month"
     },
     {
+      "title": "ashishb / android-security-awesome",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "description": "A collection of android security related resources",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 9935,
+      "forks": 1611,
+      "added_stars": "85 stars this month"
+    },
+    {
       "title": "open-telemetry / opentelemetry-proto",
       "url": "https://github.com/open-telemetry/opentelemetry-proto",
       "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
@@ -45,24 +65,24 @@
       "added_stars": "8 stars this month"
     },
     {
+      "title": "dbt-labs / dbt-utils",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "description": "Utility functions for dbt projects.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1850,
+      "forks": 652,
+      "added_stars": "17 stars this month"
+    },
+    {
       "title": "adriannovegil / awesome-observability",
       "url": "https://github.com/adriannovegil/awesome-observability",
       "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 757,
-      "forks": 317,
+      "forks": 319,
       "added_stars": "4 stars this month"
-    },
-    {
-      "title": "dbt-labs / dbt-utils",
-      "url": "https://github.com/dbt-labs/dbt-utils",
-      "description": "Utility functions for dbt projects.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1848,
-      "forks": 652,
-      "added_stars": "15 stars this month"
     },
     {
       "title": "awesome-selfhosted / awesome-selfhosted-data",
@@ -70,9 +90,9 @@
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1291,
-      "forks": 1623,
-      "added_stars": "50 stars this month"
+      "stars": 1293,
+      "forks": 1626,
+      "added_stars": "49 stars this month"
     },
     {
       "title": "deepseek-ai / DeepSeek-LLM",
@@ -85,34 +105,14 @@
       "added_stars": "43 stars this month"
     },
     {
-      "title": "ashishb / android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 9934,
-      "forks": 1611,
-      "added_stars": "87 stars this month"
-    },
-    {
       "title": "ROCKNIX / distribution",
       "url": "https://github.com/ROCKNIX/distribution",
       "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1716,
-      "forks": 449,
-      "added_stars": "48 stars this month"
-    },
-    {
-      "title": "SynoCommunity / spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 3241,
-      "forks": 1302,
-      "added_stars": "19 stars this month"
+      "stars": 1717,
+      "forks": 450,
+      "added_stars": "47 stars this month"
     },
     {
       "title": "shaaravraghu / ClipWallet",
@@ -120,19 +120,9 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 276,
+      "stars": 279,
       "forks": 26,
       "added_stars": "75 stars this month"
-    },
-    {
-      "title": "thenullastris / Zenith-Launcher",
-      "url": "https://github.com/thenullastris/Zenith-Launcher",
-      "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 21,
-      "forks": 31,
-      "added_stars": "6 stars this month"
     },
     {
       "title": "duhow / xiaoai-patch",
@@ -142,7 +132,47 @@
       "languageColor": "#427819",
       "stars": 819,
       "forks": 88,
-      "added_stars": "26 stars this month"
+      "added_stars": "25 stars this month"
+    },
+    {
+      "title": "SynoCommunity / spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 3243,
+      "forks": 1301,
+      "added_stars": "20 stars this month"
+    },
+    {
+      "title": "motioneye-project / motioneyeos",
+      "url": "https://github.com/motioneye-project/motioneyeos",
+      "description": "A Video Surveillance OS For Single-board Computers",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 8214,
+      "forks": 911,
+      "added_stars": "8 stars this month"
+    },
+    {
+      "title": "thenullastris / Zenith-Launcher",
+      "url": "https://github.com/thenullastris/Zenith-Launcher",
+      "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 21,
+      "forks": 32,
+      "added_stars": "6 stars this month"
+    },
+    {
+      "title": "Ysurac / openmptcprouter",
+      "url": "https://github.com/Ysurac/openmptcprouter",
+      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 2600,
+      "forks": 362,
+      "added_stars": "47 stars this month"
     },
     {
       "title": "liberationfonts / liberation-fonts",
@@ -155,36 +185,6 @@
       "added_stars": "17 stars this month"
     },
     {
-      "title": "Ysurac / openmptcprouter",
-      "url": "https://github.com/Ysurac/openmptcprouter",
-      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 2601,
-      "forks": 362,
-      "added_stars": "48 stars this month"
-    },
-    {
-      "title": "motioneye-project / motioneyeos",
-      "url": "https://github.com/motioneye-project/motioneyeos",
-      "description": "A Video Surveillance OS For Single-board Computers",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 8214,
-      "forks": 912,
-      "added_stars": "7 stars this month"
-    },
-    {
-      "title": "openwrt / packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4699,
-      "forks": 4088,
-      "added_stars": "25 stars this month"
-    },
-    {
       "title": "open-telemetry / opentelemetry-specification",
       "url": "https://github.com/open-telemetry/opentelemetry-specification",
       "description": "Specifications for OpenTelemetry",
@@ -192,7 +192,7 @@
       "languageColor": "#427819",
       "stars": 4418,
       "forks": 1018,
-      "added_stars": "23 stars this month"
+      "added_stars": "22 stars this month"
     }
   ]
 }

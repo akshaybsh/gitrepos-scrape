@@ -2,27 +2,37 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
+    {
+      "title": "tr4m0ryp / tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 2004,
+      "forks": 503,
+      "added_stars": "69 stars today"
+    },
     {
       "title": "Gamer92000 / echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 3861,
-      "forks": 349,
-      "added_stars": "281 stars today"
+      "stars": 4103,
+      "forks": 364,
+      "added_stars": "394 stars today"
     },
     {
-      "title": "semgrep / semgrep",
-      "url": "https://github.com/semgrep/semgrep",
-      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
+      "title": "libuv / libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 18516,
-      "forks": 1269,
-      "added_stars": "22 stars today"
+      "stars": 27414,
+      "forks": 4059,
+      "added_stars": "8 stars today"
     },
     {
       "title": "FareedKhan-dev / kimi-k3-in-c",
@@ -30,109 +40,69 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 13696,
-      "forks": 2129,
-      "added_stars": "88 stars today"
+      "stars": 13733,
+      "forks": 2130,
+      "added_stars": "54 stars today"
     },
     {
-      "title": "iNavFlight / inav",
-      "url": "https://github.com/iNavFlight/inav",
-      "description": "INAV: Navigation-enabled flight control software",
+      "title": "drakmor / nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4380,
-      "forks": 1997,
+      "stars": 869,
+      "forks": 43,
+      "added_stars": "38 stars today"
+    },
+    {
+      "title": "lz4 / lz4",
+      "url": "https://github.com/lz4/lz4",
+      "description": "Extremely Fast Compression algorithm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 13003,
+      "forks": 1722,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "NVIDIA / open-gpu-kernel-modules",
+      "url": "https://github.com/NVIDIA/open-gpu-kernel-modules",
+      "description": "NVIDIA Linux open GPU kernel module source",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 17792,
+      "forks": 2086,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "itsPLK / ps5-payload-manager",
+      "url": "https://github.com/itsPLK/ps5-payload-manager",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 1135,
+      "forks": 105,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "mamcjr / BOTWRecompAndroid",
+      "url": "https://github.com/mamcjr/BOTWRecompAndroid",
+      "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 1474,
+      "forks": 112,
       "added_stars": "10 stars today"
     },
     {
-      "title": "betaflight / betaflight",
-      "url": "https://github.com/betaflight/betaflight",
-      "description": "Open Source Flight Controller Firmware",
+      "title": "mgba-emu / mgba",
+      "url": "https://github.com/mgba-emu/mgba",
+      "description": "mGBA Game Boy Advance Emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 11965,
-      "forks": 4246,
+      "stars": 7742,
+      "forks": 1235,
       "added_stars": "5 stars today"
-    },
-    {
-      "title": "c-ares / c-ares",
-      "url": "https://github.com/c-ares/c-ares",
-      "description": "A C library for asynchronous DNS requests",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2229,
-      "forks": 803,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ImageMagick / ImageMagick",
-      "url": "https://github.com/ImageMagick/ImageMagick",
-      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 18158,
-      "forks": 1757,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "systemd / systemd",
-      "url": "https://github.com/systemd/systemd",
-      "description": "The systemd System and Service Manager",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 17177,
-      "forks": 4969,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "DeusData / codebase-memory-mcp",
-      "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 50383,
-      "forks": 4193,
-      "added_stars": "30 stars today"
-    },
-    {
-      "title": "coredevices / PebbleOS",
-      "url": "https://github.com/coredevices/PebbleOS",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1596,
-      "forks": 379,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "portapack-mayhem / mayhem-firmware",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware",
-      "description": "The firmware for the HackRF+PortaPack H1/H2/H4/H4M",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 5619,
-      "forks": 983,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "OSGeo / grass",
-      "url": "https://github.com/OSGeo/grass",
-      "description": "GRASS - free and open-source geospatial processing engine",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1217,
-      "forks": 505,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "confluentinc / librdkafka",
-      "url": "https://github.com/confluentinc/librdkafka",
-      "description": "The Apache Kafka C/C++ library",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1100,
-      "forks": 3292,
-      "added_stars": "1 star today"
     }
   ]
 }

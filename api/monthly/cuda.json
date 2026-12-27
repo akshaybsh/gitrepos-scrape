@@ -2,27 +2,17 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:02:59 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
   "items": [
-    {
-      "title": "flashinfer-ai / flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 7180,
-      "forks": 2033,
-      "added_stars": "181 stars this month"
-    },
     {
       "title": "HenryNdubuaku / intelligent-systems-compendium",
       "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
       "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7885,
-      "forks": 983,
-      "added_stars": "157 stars this month"
+      "stars": 7886,
+      "forks": 984,
+      "added_stars": "158 stars this month"
     },
     {
       "title": "karpathy / llm.c",
@@ -30,9 +20,19 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31783,
-      "forks": 3863,
-      "added_stars": "271 stars this month"
+      "stars": 31787,
+      "forks": 3865,
+      "added_stars": "265 stars this month"
+    },
+    {
+      "title": "flashinfer-ai / flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7183,
+      "forks": 2042,
+      "added_stars": "181 stars this month"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -42,7 +42,7 @@
       "languageColor": "#3A4E3A",
       "stars": 923,
       "forks": 286,
-      "added_stars": "18 stars this month"
+      "added_stars": "17 stars this month"
     },
     {
       "title": "deepseek-ai / DeepEP",
@@ -50,9 +50,9 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 10556,
+      "stars": 10557,
       "forks": 1594,
-      "added_stars": "92 stars this month"
+      "added_stars": "93 stars this month"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -61,8 +61,18 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 1171,
-      "forks": 281,
-      "added_stars": "43 stars this month"
+      "forks": 282,
+      "added_stars": "39 stars this month"
+    },
+    {
+      "title": "NVlabs / instant-ngp",
+      "url": "https://github.com/NVlabs/instant-ngp",
+      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 17647,
+      "forks": 2066,
+      "added_stars": "55 stars this month"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -71,18 +81,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 9300,
-      "forks": 1626,
-      "added_stars": "85 stars this month"
-    },
-    {
-      "title": "NVlabs / instant-ngp",
-      "url": "https://github.com/NVlabs/instant-ngp",
-      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 17646,
-      "forks": 2066,
-      "added_stars": "55 stars this month"
+      "forks": 1629,
+      "added_stars": "83 stars this month"
     },
     {
       "title": "NVIDIA / nccl-tests",
@@ -90,9 +90,9 @@
       "description": "NCCL Tests",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1724,
-      "forks": 415,
-      "added_stars": "14 stars this month"
+      "stars": 1727,
+      "forks": 416,
+      "added_stars": "15 stars this month"
     }
   ]
 }

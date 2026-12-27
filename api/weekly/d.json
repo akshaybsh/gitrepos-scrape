@@ -2,8 +2,18 @@
   "title": "GitHub D Languages Daily Trending",
   "description": "Daily Trending of D Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
+    {
+      "title": "Dadoum / anisette-v3-server",
+      "url": "https://github.com/Dadoum/anisette-v3-server",
+      "description": "sidestore's anisette-v3 compatible server",
+      "language": "D",
+      "languageColor": "#ba595e",
+      "stars": 693,
+      "forks": 3020,
+      "added_stars": "14 stars this week"
+    },
     {
       "title": "dlang / phobos",
       "url": "https://github.com/dlang/phobos",
@@ -11,28 +21,8 @@
       "language": "D",
       "languageColor": "#ba595e",
       "stars": 1271,
-      "forks": 778,
+      "forks": 779,
       "added_stars": "2 stars this week"
-    },
-    {
-      "title": "Dadoum / anisette-v3-server",
-      "url": "https://github.com/Dadoum/anisette-v3-server",
-      "description": "sidestore's anisette-v3 compatible server",
-      "language": "D",
-      "languageColor": "#ba595e",
-      "stars": 692,
-      "forks": 3005,
-      "added_stars": "12 stars this week"
-    },
-    {
-      "title": "abraunegg / onedrive",
-      "url": "https://github.com/abraunegg/onedrive",
-      "description": "OneDrive Client for Linux",
-      "language": "D",
-      "languageColor": "#ba595e",
-      "stars": 13115,
-      "forks": 922,
-      "added_stars": "24 stars this week"
     },
     {
       "title": "dlang / dmd",
@@ -41,8 +31,18 @@
       "language": "D",
       "languageColor": "#ba595e",
       "stars": 3360,
-      "forks": 734,
+      "forks": 735,
       "added_stars": "4 stars this week"
+    },
+    {
+      "title": "abraunegg / onedrive",
+      "url": "https://github.com/abraunegg/onedrive",
+      "description": "OneDrive Client for Linux",
+      "language": "D",
+      "languageColor": "#ba595e",
+      "stars": 13116,
+      "forks": 922,
+      "added_stars": "23 stars this week"
     }
   ]
 }

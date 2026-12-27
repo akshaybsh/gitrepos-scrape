@@ -2,27 +2,17 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
-    {
-      "title": "hadolint / hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 12606,
-      "forks": 525,
-      "added_stars": "5 stars today"
-    },
     {
       "title": "jgm / pandoc",
       "url": "https://github.com/jgm/pandoc",
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47384,
-      "forks": 4087,
-      "added_stars": "12 stars today"
+      "stars": 47403,
+      "forks": 4089,
+      "added_stars": "11 stars today"
     },
     {
       "title": "koalaman / shellcheck",
@@ -30,29 +20,39 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 40589,
-      "forks": 2003,
-      "added_stars": "23 stars today"
+      "stars": 40600,
+      "forks": 2008,
+      "added_stars": "11 stars today"
     },
     {
-      "title": "hledgerorg / hledger",
-      "url": "https://github.com/hledgerorg/hledger",
-      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+      "title": "monoscope-tech / monoscope",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 4880,
-      "forks": 437,
-      "added_stars": "3 stars today"
+      "stars": 2297,
+      "forks": 97,
+      "added_stars": "6 stars today"
     },
     {
-      "title": "IntersectMBO / ouroboros-network",
-      "url": "https://github.com/IntersectMBO/ouroboros-network",
-      "description": "Specifications of network protocols and implementations of components running these protocols which support a family of Ouroboros Consesus protocols; the diffusion layer of the Cardano Node.",
+      "title": "commercialhaskell / stack",
+      "url": "https://github.com/commercialhaskell/stack",
+      "description": "The Haskell Tool Stack",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 294,
-      "forks": 108,
+      "stars": 4090,
+      "forks": 857,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "simplex-chat / simplex-chat",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 19963,
+      "forks": 1289,
+      "added_stars": "6 stars today"
     },
     {
       "title": "IntersectMBO / cardano-ledger",
@@ -65,23 +65,33 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "simplex-chat / simplex-chat",
-      "url": "https://github.com/simplex-chat/simplex-chat",
-      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "title": "agda / agda",
+      "url": "https://github.com/agda/agda",
+      "description": "Agda is a dependently typed programming language / interactive theorem prover.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 19958,
-      "forks": 1288,
-      "added_stars": "9 stars today"
+      "stars": 3014,
+      "forks": 443,
+      "added_stars": "1 star today"
     },
     {
-      "title": "IntersectMBO / plutus",
-      "url": "https://github.com/IntersectMBO/plutus",
-      "description": "The Plutus language implementation and tools",
+      "title": "unisonweb / unison",
+      "url": "https://github.com/unisonweb/unison",
+      "description": "A friendly programming language from the future",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 1636,
-      "forks": 503,
+      "stars": 6853,
+      "forks": 316,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "GaloisInc / daedalus",
+      "url": "https://github.com/GaloisInc/daedalus",
+      "description": "The Daedalus data description language",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 99,
+      "forks": 15,
       "added_stars": "0 stars today"
     },
     {
@@ -91,28 +101,8 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": 1759,
-      "forks": 779,
+      "forks": 780,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "IntersectMBO / cardano-node",
-      "url": "https://github.com/IntersectMBO/cardano-node",
-      "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 3173,
-      "forks": 759,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 27804,
-      "forks": 1251,
-      "added_stars": "2 stars today"
     },
     {
       "title": "purescript / purescript",
@@ -125,14 +115,84 @@
       "added_stars": "1 star today"
     },
     {
-      "title": "unisonweb / unison",
-      "url": "https://github.com/unisonweb/unison",
-      "description": "A friendly programming language from the future",
+      "title": "IntersectMBO / plutus",
+      "url": "https://github.com/IntersectMBO/plutus",
+      "description": "The Plutus language implementation and tools",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 6850,
-      "forks": 315,
+      "stars": 1636,
+      "forks": 503,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "PostgREST / postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 27805,
+      "forks": 1251,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "IntersectMBO / cardano-node",
+      "url": "https://github.com/IntersectMBO/cardano-node",
+      "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 3173,
+      "forks": 759,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "IntersectMBO / ouroboros-network",
+      "url": "https://github.com/IntersectMBO/ouroboros-network",
+      "description": "Specifications of network protocols and implementations of components running these protocols which support a family of Ouroboros Consesus protocols; the diffusion layer of the Cardano Node.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 295,
+      "forks": 108,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "hadolint / hadolint",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 12607,
+      "forks": 527,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "reanimate / reanimate",
+      "url": "https://github.com/reanimate/reanimate",
+      "description": "Haskell library for building declarative animations based on SVG graphics",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 1545,
+      "forks": 106,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "hledgerorg / hledger",
+      "url": "https://github.com/hledgerorg/hledger",
+      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 4882,
+      "forks": 436,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "nammayatri / nammayatri",
+      "url": "https://github.com/nammayatri/nammayatri",
+      "description": "A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 2607,
+      "forks": 420,
+      "added_stars": "1 star today"
     },
     {
       "title": "cardano-foundation / cardano-wallet",
@@ -141,27 +201,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": 823,
-      "forks": 234,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "agda / agda",
-      "url": "https://github.com/agda/agda",
-      "description": "Agda is a dependently typed programming language / interactive theorem prover.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 3014,
-      "forks": 442,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "simplex-chat / simplexmq",
-      "url": "https://github.com/simplex-chat/simplexmq",
-      "description": "⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 882,
-      "forks": 136,
+      "forks": 235,
       "added_stars": "0 stars today"
     }
   ]

@@ -4,7 +4,7 @@
   <title>GitHub Scala Languages Daily Trending</title>
   <description>Daily Trending of Scala Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 26 Dec 2026 08:01:00 GMT</pubDate>
+  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
   <item>
     <title>apache / spark</title>
     <link>https://github.com/apache/spark</link>
@@ -26,39 +26,14 @@
     <description>♞ lichess.org: the forever free, adless and open source chess server ♞</description>
   </item>
   <item>
-    <title>scala / scala3</title>
-    <link>https://github.com/scala/scala3</link>
-    <description>The Scala 3 compiler, also known as Dotty.</description>
-  </item>
-  <item>
     <title>apache / gluten</title>
     <link>https://github.com/apache/gluten</link>
     <description>Gluten is a middle layer responsible for offloading JVM-based SQL engines&#x27; execution to native engines.</description>
   </item>
   <item>
-    <title>chipsalliance / chisel</title>
-    <link>https://github.com/chipsalliance/chisel</link>
-    <description>Chisel: A Modern Hardware Design Language</description>
-  </item>
-  <item>
-    <title>scala-native / scala-native</title>
-    <link>https://github.com/scala-native/scala-native</link>
-    <description>Your favorite language gets closer to bare metal.</description>
-  </item>
-  <item>
-    <title>microsoft / SynapseML</title>
-    <link>https://github.com/microsoft/SynapseML</link>
-    <description>Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark</description>
-  </item>
-  <item>
-    <title>orbeon / orbeon-forms</title>
-    <link>https://github.com/orbeon/orbeon-forms</link>
-    <description>Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.</description>
-  </item>
-  <item>
-    <title>TheHive-Project / TheHive</title>
-    <link>https://github.com/TheHive-Project/TheHive</link>
-    <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
+    <title>scala / scala3</title>
+    <link>https://github.com/scala/scala3</link>
+    <description>The Scala 3 compiler, also known as Dotty.</description>
   </item>
   <item>
     <title>apache / texera</title>
@@ -71,9 +46,14 @@
     <description>Apache DataFusion Comet Spark Accelerator</description>
   </item>
   <item>
-    <title>delta-io / delta</title>
-    <link>https://github.com/delta-io/delta</link>
-    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+    <title>chipsalliance / chisel</title>
+    <link>https://github.com/chipsalliance/chisel</link>
+    <description>Chisel: A Modern Hardware Design Language</description>
+  </item>
+  <item>
+    <title>scala-native / scala-native</title>
+    <link>https://github.com/scala-native/scala-native</link>
+    <description>Your favorite language gets closer to bare metal.</description>
   </item>
   <item>
     <title>apache / kyuubi</title>
@@ -81,19 +61,9 @@
     <description>Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.</description>
   </item>
   <item>
-    <title>twitter / the-algorithm</title>
-    <link>https://github.com/twitter/the-algorithm</link>
-    <description>Source code for the X Recommendation Algorithm</description>
-  </item>
-  <item>
-    <title>gatling / gatling</title>
-    <link>https://github.com/gatling/gatling</link>
-    <description>Modern Load Testing as Code</description>
-  </item>
-  <item>
-    <title>chipsalliance / rocket-chip</title>
-    <link>https://github.com/chipsalliance/rocket-chip</link>
-    <description>Rocket Chip Generator</description>
+    <title>wvlet / wvlet</title>
+    <link>https://github.com/wvlet/wvlet</link>
+    <description>Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.</description>
   </item>
   <item>
     <title>llm4s / llm4s</title>
@@ -101,24 +71,54 @@
     <description>Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP</description>
   </item>
   <item>
-    <title>raymondchins / Bridgeplay</title>
-    <link>https://github.com/raymondchins/Bridgeplay</link>
-    <description>Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#x27; Wine and Apple&#x27;s Game Porting Toolkit</description>
+    <title>chipsalliance / rocket-chip</title>
+    <link>https://github.com/chipsalliance/rocket-chip</link>
+    <description>Rocket Chip Generator</description>
   </item>
   <item>
-    <title>wvlet / wvlet</title>
-    <link>https://github.com/wvlet/wvlet</link>
-    <description>Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.</description>
+    <title>orbeon / orbeon-forms</title>
+    <link>https://github.com/orbeon/orbeon-forms</link>
+    <description>Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.</description>
+  </item>
+  <item>
+    <title>delta-io / delta</title>
+    <link>https://github.com/delta-io/delta</link>
+    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+  </item>
+  <item>
+    <title>twitter / the-algorithm</title>
+    <link>https://github.com/twitter/the-algorithm</link>
+    <description>Source code for the X Recommendation Algorithm</description>
+  </item>
+  <item>
+    <title>TheHive-Project / TheHive</title>
+    <link>https://github.com/TheHive-Project/TheHive</link>
+    <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
+  </item>
+  <item>
+    <title>microsoft / SynapseML</title>
+    <link>https://github.com/microsoft/SynapseML</link>
+    <description>Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark</description>
+  </item>
+  <item>
+    <title>gatling / gatling</title>
+    <link>https://github.com/gatling/gatling</link>
+    <description>Modern Load Testing as Code</description>
+  </item>
+  <item>
+    <title>NeverBlink-OSS / ohi</title>
+    <link>https://github.com/NeverBlink-OSS/ohi</link>
+    <description>Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS and Windows, with libraries for Python, JS, the JVM and native code.</description>
   </item>
   <item>
     <title>starlake-ai / qod</title>
     <link>https://github.com/starlake-ai/qod</link>
-    <description>Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, pluggable auth (DB/JWT/OIDC), table-level ACLs, role-aware routing, and a live admin console</description>
+    <description>The open-source, agent-safe data plane for DuckDB and DuckLake.</description>
   </item>
   <item>
-    <title>softwaremill / tapir</title>
-    <link>https://github.com/softwaremill/tapir</link>
-    <description>Rapid development of self-documenting APIs</description>
+    <title>guardian / grid</title>
+    <link>https://github.com/guardian/grid</link>
+    <description>The Guardian’s image management system</description>
   </item>
 </channel>
 </rss>

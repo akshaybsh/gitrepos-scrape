@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 07:57:47 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
   "items": [
     {
       "title": "leanprover-community / mathlib4",
@@ -10,9 +10,9 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 4924,
-      "forks": 2131,
-      "added_stars": "10 stars today"
+      "stars": 4933,
+      "forks": 2140,
+      "added_stars": "8 stars today"
     },
     {
       "title": "cslib-community / cslib-frontier",
@@ -21,38 +21,28 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": 113,
-      "forks": 87,
+      "forks": 92,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "the-omega-institute / trureturing",
+      "url": "https://github.com/the-omega-institute/trureturing",
+      "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 28,
+      "forks": 12,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "google-deepmind / formal-conjectures",
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "description": "A collection of formalized statements of conjectures in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1580,
+      "forks": 986,
       "added_stars": "4 stars today"
-    },
-    {
-      "title": "leanprover-community / mathlib3",
-      "url": "https://github.com/leanprover-community/mathlib3",
-      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 1666,
-      "forks": 293,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "anthropics / formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 2601,
-      "forks": 307,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "ethereum / EthLib",
-      "url": "https://github.com/ethereum/EthLib",
-      "description": "Formally verified Ethereum primitives, written in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 150,
-      "forks": 62,
-      "added_stars": "0 stars today"
     }
   ]
 }

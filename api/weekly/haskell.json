@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 26 Dec 2026 08:01:00 GMT",
+  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
   "items": [
     {
       "title": "monoscope-tech / monoscope",
@@ -10,29 +10,9 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2295,
-      "forks": 98,
-      "added_stars": "44 stars this week"
-    },
-    {
-      "title": "jgm / pandoc",
-      "url": "https://github.com/jgm/pandoc",
-      "description": "Universal markup converter",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 47384,
-      "forks": 4087,
-      "added_stars": "89 stars this week"
-    },
-    {
-      "title": "koalaman / shellcheck",
-      "url": "https://github.com/koalaman/shellcheck",
-      "description": "ShellCheck, a static analysis tool for shell scripts",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 40589,
-      "forks": 2003,
-      "added_stars": "112 stars this week"
+      "stars": 2297,
+      "forks": 97,
+      "added_stars": "46 stars this week"
     },
     {
       "title": "hadolint / hadolint",
@@ -40,9 +20,19 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 12606,
-      "forks": 525,
-      "added_stars": "20 stars this week"
+      "stars": 12607,
+      "forks": 527,
+      "added_stars": "19 stars this week"
+    },
+    {
+      "title": "koalaman / shellcheck",
+      "url": "https://github.com/koalaman/shellcheck",
+      "description": "ShellCheck, a static analysis tool for shell scripts",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 40600,
+      "forks": 2008,
+      "added_stars": "106 stars this week"
     },
     {
       "title": "IntersectMBO / cardano-node",
@@ -55,6 +45,26 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "jgm / pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "description": "Universal markup converter",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 47403,
+      "forks": 4089,
+      "added_stars": "90 stars this week"
+    },
+    {
+      "title": "simplex-chat / simplex-chat",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 19963,
+      "forks": 1289,
+      "added_stars": "53 stars this week"
+    },
+    {
       "title": "mtolly / onyx",
       "url": "https://github.com/mtolly/onyx",
       "description": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
@@ -63,16 +73,6 @@
       "stars": 321,
       "forks": 26,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 27804,
-      "forks": 1251,
-      "added_stars": "9 stars this week"
     },
     {
       "title": "nammayatri / nammayatri",
@@ -85,26 +85,6 @@
       "added_stars": "6 stars this week"
     },
     {
-      "title": "simplex-chat / simplex-chat",
-      "url": "https://github.com/simplex-chat/simplex-chat",
-      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 19958,
-      "forks": 1288,
-      "added_stars": "55 stars this week"
-    },
-    {
-      "title": "simplex-chat / simplexmq",
-      "url": "https://github.com/simplex-chat/simplexmq",
-      "description": "⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 882,
-      "forks": 136,
-      "added_stars": "3 stars this week"
-    },
-    {
       "title": "commercialhaskell / stack",
       "url": "https://github.com/commercialhaskell/stack",
       "description": "The Haskell Tool Stack",
@@ -115,14 +95,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "diku-dk / futhark",
-      "url": "https://github.com/diku-dk/futhark",
-      "description": "💥💻💥 A data-parallel functional programming language",
+      "title": "PostgREST / postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2840,
-      "forks": 220,
-      "added_stars": "13 stars this week"
+      "stars": 27805,
+      "forks": 1251,
+      "added_stars": "9 stars this week"
     },
     {
       "title": "hledgerorg / hledger",
@@ -130,9 +110,49 @@
       "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 4880,
-      "forks": 437,
+      "stars": 4882,
+      "forks": 436,
       "added_stars": "17 stars this week"
+    },
+    {
+      "title": "wireapp / wire-server",
+      "url": "https://github.com/wireapp/wire-server",
+      "description": "🇪🇺 Wire back-end services",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 2786,
+      "forks": 335,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "simplex-chat / simplexmq",
+      "url": "https://github.com/simplex-chat/simplexmq",
+      "description": "⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 881,
+      "forks": 136,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "haskell / cabal",
+      "url": "https://github.com/haskell/cabal",
+      "description": "Official upstream development repository for Cabal and cabal-install",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 1759,
+      "forks": 780,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "IntersectMBO / cardano-ledger",
+      "url": "https://github.com/IntersectMBO/cardano-ledger",
+      "description": "The ledger implementation and specifications of the Cardano blockchain.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 297,
+      "forks": 184,
+      "added_stars": "0 stars this week"
     }
   ]
 }
