@@ -4,7 +4,7 @@
   <title>GitHub Vim-script Languages Daily Trending</title>
   <description>Daily Trending of Vim-script Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:03:33 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:06:00 GMT</pubDate>
   <item>
     <title>neovim / neovim</title>
     <link>https://github.com/neovim/neovim</link>
@@ -31,6 +31,11 @@
     <description>fugitive.vim: A Git wrapper so awesome, it should be illegal</description>
   </item>
   <item>
+    <title>vim-test / vim-test</title>
+    <link>https://github.com/vim-test/vim-test</link>
+    <description>Run your tests at the speed of thought</description>
+  </item>
+  <item>
     <title>fatih / vim-go</title>
     <link>https://github.com/fatih/vim-go</link>
     <description>Go development plugin for Vim</description>
@@ -41,9 +46,9 @@
     <description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
   </item>
   <item>
-    <title>github / copilot.vim</title>
-    <link>https://github.com/github/copilot.vim</link>
-    <description>Neovim plugin for GitHub Copilot</description>
+    <title>junegunn / fzf.vim</title>
+    <link>https://github.com/junegunn/fzf.vim</link>
+    <description>fzf ❤️ vim</description>
   </item>
   <item>
     <title>vim-airline / vim-airline</title>
@@ -51,14 +56,14 @@
     <description>lean &amp; mean status/tabline for vim that&#x27;s light as air</description>
   </item>
   <item>
-    <title>junegunn / fzf.vim</title>
-    <link>https://github.com/junegunn/fzf.vim</link>
-    <description>fzf ❤️ vim</description>
-  </item>
-  <item>
     <title>tpope / vim-surround</title>
     <link>https://github.com/tpope/vim-surround</link>
     <description>surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease</description>
+  </item>
+  <item>
+    <title>tpope / vim-repeat</title>
+    <link>https://github.com/tpope/vim-repeat</link>
+    <description>repeat.vim: enable repeating supported plugin maps with &quot;.&quot;</description>
   </item>
   <item>
     <title>preservim / nerdtree</title>
@@ -66,9 +71,9 @@
     <description>A tree explorer plugin for vim.</description>
   </item>
   <item>
-    <title>morhetz / gruvbox</title>
-    <link>https://github.com/morhetz/gruvbox</link>
-    <description>Retro groove color scheme for Vim</description>
+    <title>github / copilot.vim</title>
+    <link>https://github.com/github/copilot.vim</link>
+    <description>Neovim plugin for GitHub Copilot</description>
   </item>
   <item>
     <title>mbbill / undotree</title>
@@ -81,14 +86,14 @@
     <description>dadbod.vim: Modern database interface for Vim</description>
   </item>
   <item>
+    <title>morhetz / gruvbox</title>
+    <link>https://github.com/morhetz/gruvbox</link>
+    <description>Retro groove color scheme for Vim</description>
+  </item>
+  <item>
     <title>jbranchaud / til</title>
     <link>https://github.com/jbranchaud/til</link>
     <description>📝 Today I Learned</description>
-  </item>
-  <item>
-    <title>mhinz / vim-galore</title>
-    <link>https://github.com/mhinz/vim-galore</link>
-    <description>🎓 All things Vim!</description>
   </item>
   <item>
     <title>kristijanhusak / vim-dadbod-completion</title>

@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
     {
       "title": "plausible / analytics",
@@ -10,9 +10,9 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30244,
+      "stars": 30249,
       "forks": 1991,
-      "added_stars": "374 stars this month"
+      "added_stars": "370 stars this month"
     },
     {
       "title": "elixir-lang / elixir",
@@ -20,9 +20,9 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 26838,
+      "stars": 26841,
       "forks": 3573,
-      "added_stars": "251 stars this month"
+      "added_stars": "235 stars this month"
     },
     {
       "title": "teslamate-org / teslamate",
@@ -30,9 +30,9 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9454,
-      "forks": 1061,
-      "added_stars": "153 stars this month"
+      "stars": 9459,
+      "forks": 1064,
+      "added_stars": "150 stars this month"
     },
     {
       "title": "livebook-dev / livebook",
@@ -40,9 +40,9 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6116,
-      "forks": 550,
-      "added_stars": "147 stars this month"
+      "stars": 6124,
+      "forks": 551,
+      "added_stars": "154 stars this month"
     },
     {
       "title": "blockscout / blockscout",
@@ -51,7 +51,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 4802,
-      "forks": 3252,
+      "forks": 3253,
       "added_stars": "31 stars this month"
     },
     {
@@ -60,7 +60,7 @@
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5895,
+      "stars": 5897,
       "forks": 792,
       "added_stars": "40 stars this month"
     },
@@ -71,8 +71,18 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 7713,
-      "forks": 504,
-      "added_stars": "28 stars this month"
+      "forks": 503,
+      "added_stars": "26 stars this month"
+    },
+    {
+      "title": "phoenixframework / phoenix_live_view",
+      "url": "https://github.com/phoenixframework/phoenix_live_view",
+      "description": "Rich, real-time user experiences with server-rendered HTML",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 6844,
+      "forks": 1080,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "elixir-lsp / elixir-ls",
@@ -83,16 +93,6 @@
       "stars": 1792,
       "forks": 234,
       "added_stars": "9 stars this month"
-    },
-    {
-      "title": "phoenixframework / phoenix_live_view",
-      "url": "https://github.com/phoenixframework/phoenix_live_view",
-      "description": "Rich, real-time user experiences with server-rendered HTML",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6844,
-      "forks": 1080,
-      "added_stars": "15 stars this month"
     },
     {
       "title": "elixir-lsp / elixir_sense",
@@ -110,19 +110,9 @@
       "description": "Your next YouTube media manager",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5521,
-      "forks": 185,
+      "stars": 5522,
+      "forks": 186,
       "added_stars": "59 stars this month"
-    },
-    {
-      "title": "ash-project / ash",
-      "url": "https://github.com/ash-project/ash",
-      "description": "A declarative, extensible framework for building Elixir applications.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 2584,
-      "forks": 482,
-      "added_stars": "13 stars this month"
     },
     {
       "title": "elixir-ecto / ecto",
@@ -131,8 +121,18 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 6516,
-      "forks": 1495,
+      "forks": 1494,
       "added_stars": "14 stars this month"
+    },
+    {
+      "title": "ash-project / ash",
+      "url": "https://github.com/ash-project/ash",
+      "description": "A declarative, extensible framework for building Elixir applications.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 2585,
+      "forks": 483,
+      "added_stars": "15 stars this month"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
   <item>
     <title>terraform-aws-modules / terraform-aws-vpc</title>
     <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
@@ -16,14 +16,19 @@
     <description>This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.</description>
   </item>
   <item>
+    <title>GoogleCloudPlatform / terraform-google-cloud-armor</title>
+    <link>https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor</link>
+    <description>Deploy Cloud Armor security policy</description>
+  </item>
+  <item>
     <title>cloudposse / terraform-aws-ecs-container-definition</title>
     <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
     <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>GoogleCloudPlatform / terraform-google-cloud-armor</title>
-    <link>https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor</link>
-    <description>Deploy Cloud Armor security policy</description>
+    <title>semgrep / semgrep-rules</title>
+    <link>https://github.com/semgrep/semgrep-rules</link>
+    <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
   </item>
   <item>
     <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
@@ -31,9 +36,14 @@
     <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
-    <title>terraform-aws-modules / terraform-aws-eks</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
-    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
+    <title>RaJiska / terraform-aws-fck-nat</title>
+    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+    <description>Terraform module for fck-nat</description>
+  </item>
+  <item>
+    <title>piyushsachdeva / Terraform-Full-Course-Aws</title>
+    <link>https://github.com/piyushsachdeva/Terraform-Full-Course-Aws</link>
+    <description></description>
   </item>
   <item>
     <title>cloudposse / terraform-aws-vpc</title>
@@ -46,24 +56,14 @@
     <description>Sets up a new VPC network on Google Cloud</description>
   </item>
   <item>
-    <title>ministryofjustice / modernisation-platform-environments</title>
-    <link>https://github.com/ministryofjustice/modernisation-platform-environments</link>
-    <description>Modernisation platform environments • This repository is defined and managed in Terraform</description>
+    <title>terraform-aws-modules / terraform-aws-eks</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-lb-http</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-lb-http</link>
-    <description>Creates a global HTTP load balancer for Compute Engine by using forwarding rules</description>
-  </item>
-  <item>
-    <title>mysticaltech / terraform-hcloud-kube-hetzner</title>
-    <link>https://github.com/mysticaltech/terraform-hcloud-kube-hetzner</link>
-    <description>Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!</description>
-  </item>
-  <item>
-    <title>RaJiska / terraform-aws-fck-nat</title>
-    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
-    <description>Terraform module for fck-nat</description>
+    <title>cloudposse / terraform-aws-iam-s3-user</title>
+    <link>https://github.com/cloudposse/terraform-aws-iam-s3-user</link>
+    <description>Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket</description>
   </item>
 </channel>
 </rss>

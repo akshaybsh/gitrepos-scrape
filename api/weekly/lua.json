@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
     {
       "title": "koreader / koreader",
@@ -10,19 +10,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 32083,
-      "forks": 2144,
-      "added_stars": "180 stars this week"
-    },
-    {
-      "title": "nvim-treesitter / nvim-treesitter",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "description": "Nvim Treesitter configurations and abstraction layer",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 14726,
-      "forks": 1459,
-      "added_stars": "47 stars this week"
+      "stars": 32110,
+      "forks": 2148,
+      "added_stars": "176 stars this week"
     },
     {
       "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
@@ -30,9 +20,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2445,
-      "forks": 708,
-      "added_stars": "82 stars this week"
+      "stars": 2461,
+      "forks": 713,
+      "added_stars": "76 stars this week"
     },
     {
       "title": "folke / lazy.nvim",
@@ -40,29 +30,39 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 21925,
+      "stars": 21927,
       "forks": 684,
-      "added_stars": "53 stars this week"
+      "added_stars": "56 stars this week"
     },
     {
-      "title": "neovim / nvim-lspconfig",
-      "url": "https://github.com/neovim/nvim-lspconfig",
-      "description": "Quickstart configs for Nvim LSP",
+      "title": "nvim-treesitter / nvim-treesitter",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter",
+      "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 14047,
-      "forks": 2523,
-      "added_stars": "17 stars this week"
+      "stars": 14730,
+      "forks": 1458,
+      "added_stars": "45 stars this week"
     },
     {
-      "title": "iDvel / rime-ice",
-      "url": "https://github.com/iDvel/rime-ice",
-      "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
+      "title": "apache / apisix",
+      "url": "https://github.com/apache/apisix",
+      "description": "The Cloud-Native API Gateway and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 20953,
-      "forks": 1232,
-      "added_stars": "184 stars this week"
+      "stars": 17483,
+      "forks": 3051,
+      "added_stars": "35 stars this week"
+    },
+    {
+      "title": "Kong / kong",
+      "url": "https://github.com/Kong/kong",
+      "description": "🦍 The API and AI Gateway",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 44566,
+      "forks": 5263,
+      "added_stars": "57 stars this week"
     },
     {
       "title": "rittermod / FS25_RealisticLivestockRM",
@@ -72,17 +72,7 @@
       "languageColor": "#000080",
       "stars": 254,
       "forks": 25,
-      "added_stars": "12 stars this week"
-    },
-    {
-      "title": "Flowseal / zapret-discord-youtube",
-      "url": "https://github.com/Flowseal/zapret-discord-youtube",
-      "description": "",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 38297,
-      "forks": 2812,
-      "added_stars": "307 stars this week"
+      "added_stars": "8 stars this week"
     },
     {
       "title": "xmake-io / xmake",
@@ -90,39 +80,29 @@
       "description": "🔥 A cross-platform build utility based on Lua",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 12401,
-      "forks": 976,
-      "added_stars": "40 stars this week"
+      "stars": 12411,
+      "forks": 977,
+      "added_stars": "42 stars this week"
     },
     {
-      "title": "Kong / kong",
-      "url": "https://github.com/Kong/kong",
-      "description": "🦍 The API and AI Gateway",
+      "title": "Flowseal / zapret-discord-youtube",
+      "url": "https://github.com/Flowseal/zapret-discord-youtube",
+      "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 44558,
-      "forks": 5262,
-      "added_stars": "53 stars this week"
+      "stars": 38363,
+      "forks": 2814,
+      "added_stars": "308 stars this week"
     },
     {
-      "title": "folke / snacks.nvim",
-      "url": "https://github.com/folke/snacks.nvim",
-      "description": "🍿 A collection of QoL plugins for Neovim",
+      "title": "beyond-all-reason / Beyond-All-Reason",
+      "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
+      "description": "Main game repository for Beyond All Reason.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 8288,
-      "forks": 544,
-      "added_stars": "14 stars this week"
-    },
-    {
-      "title": "apache / apisix",
-      "url": "https://github.com/apache/apisix",
-      "description": "The Cloud-Native API Gateway and AI Gateway",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 17477,
-      "forks": 3049,
-      "added_stars": "32 stars this week"
+      "stars": 4396,
+      "forks": 725,
+      "added_stars": "10 stars this week"
     },
     {
       "title": "catppuccin / nvim",
@@ -135,14 +115,14 @@
       "added_stars": "8 stars this week"
     },
     {
-      "title": "nvim-treesitter / nvim-treesitter-textobjects",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
-      "description": "",
+      "title": "neovim / nvim-lspconfig",
+      "url": "https://github.com/neovim/nvim-lspconfig",
+      "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2831,
-      "forks": 273,
-      "added_stars": "1 star this week"
+      "stars": 14046,
+      "forks": 2528,
+      "added_stars": "15 stars this week"
     },
     {
       "title": "folke / lazydev.nvim",
@@ -155,14 +135,34 @@
       "added_stars": "2 stars this week"
     },
     {
+      "title": "nvim-treesitter / nvim-treesitter-textobjects",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
+      "description": "",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 2831,
+      "forks": 273,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "saecki / crates.nvim",
       "url": "https://github.com/saecki/crates.nvim",
       "description": "A neovim plugin that helps managing crates.io dependencies",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 1135,
-      "forks": 44,
-      "added_stars": "2 stars this week"
+      "stars": 1136,
+      "forks": 45,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "iDvel / rime-ice",
+      "url": "https://github.com/iDvel/rime-ice",
+      "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 20963,
+      "forks": 1232,
+      "added_stars": "186 stars this week"
     },
     {
       "title": "windwp / nvim-autopairs",
@@ -170,29 +170,39 @@
       "description": "autopairs for neovim written in lua",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 4118,
+      "stars": 4117,
       "forks": 152,
       "added_stars": "6 stars this week"
     },
     {
-      "title": "amzxyz / rime-wanxiang",
-      "url": "https://github.com/amzxyz/rime-wanxiang",
-      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
+      "title": "folke / snacks.nvim",
+      "url": "https://github.com/folke/snacks.nvim",
+      "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 5481,
-      "forks": 190,
-      "added_stars": "81 stars this week"
+      "stars": 8288,
+      "forks": 546,
+      "added_stars": "11 stars this week"
     },
     {
-      "title": "beyond-all-reason / Beyond-All-Reason",
-      "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
-      "description": "Main game repository for Beyond All Reason.",
+      "title": "ntop / ntopng",
+      "url": "https://github.com/ntop/ntopng",
+      "description": "Web-based Traffic and Cybersecurity Network Traffic Monitoring",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 4395,
-      "forks": 725,
-      "added_stars": "11 stars this week"
+      "stars": 8438,
+      "forks": 784,
+      "added_stars": "20 stars this week"
+    },
+    {
+      "title": "id577 / FS25_AdvancedDamageSystem",
+      "url": "https://github.com/id577/FS25_AdvancedDamageSystem",
+      "description": "Advanced Damage System mod for Farming Simulator 25",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 385,
+      "forks": 39,
+      "added_stars": "12 stars this week"
     },
     {
       "title": "pd2-stuff / DLC-Unlocker-PD2",
@@ -200,19 +210,9 @@
       "description": "Unlocks all existing DLCS in payday 2",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 294,
+      "stars": 296,
       "forks": 74,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "RLS-Modding / rls_career_overhaul",
-      "url": "https://github.com/RLS-Modding/rls_career_overhaul",
-      "description": "A Career Overhaul mod for BeamNG.drive! Enhances various aspects of the game, including freeroam events, police interactions, the economy, deliveries, insurance, garage space, and dealerships. Dive into a more immersive and challenging career mode enriched with new features and improvements.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 311,
-      "forks": 40,
-      "added_stars": "3 stars this week"
+      "added_stars": "4 stars this week"
     }
   ]
 }

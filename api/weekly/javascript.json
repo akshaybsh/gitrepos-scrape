@@ -2,17 +2,27 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
+    {
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 1426,
+      "forks": 474,
+      "added_stars": "765 stars this week"
+    },
     {
       "title": "mrdoob / three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 122876,
-      "forks": 37547,
-      "added_stars": "1,123 stars this week"
+      "stars": 123132,
+      "forks": 37573,
+      "added_stars": "1,218 stars this week"
     },
     {
       "title": "sveltejs / svelte",
@@ -20,9 +30,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 90458,
-      "forks": 5463,
-      "added_stars": "371 stars this week"
+      "stars": 90492,
+      "forks": 5467,
+      "added_stars": "390 stars this week"
     },
     {
       "title": "mui / material-ui",
@@ -30,9 +40,9 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 99592,
-      "forks": 32458,
-      "added_stars": "91 stars this week"
+      "stars": 99602,
+      "forks": 32463,
+      "added_stars": "105 stars this week"
     },
     {
       "title": "webpack / webpack",
@@ -40,29 +50,9 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 66027,
-      "forks": 9506,
-      "added_stars": "45 stars this week"
-    },
-    {
-      "title": "chartjs / Chart.js",
-      "url": "https://github.com/chartjs/Chart.js",
-      "description": "Simple HTML5 Charts using the <canvas> tag",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 67924,
-      "forks": 12061,
-      "added_stars": "60 stars this week"
-    },
-    {
-      "title": "HiveForensics-AI / knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 1422,
-      "forks": 455,
-      "added_stars": "1,086 stars this week"
+      "stars": 66024,
+      "forks": 9508,
+      "added_stars": "52 stars this week"
     },
     {
       "title": "twbs / bootstrap",
@@ -70,19 +60,19 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 175689,
-      "forks": 78572,
-      "added_stars": "538 stars this week"
+      "stars": 175690,
+      "forks": 78569,
+      "added_stars": "540 stars this week"
     },
     {
-      "title": "InukaAsith / TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "title": "chartjs / Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 7964,
-      "forks": 686,
-      "added_stars": "1,180 stars this week"
+      "stars": 67927,
+      "forks": 12071,
+      "added_stars": "71 stars this week"
     },
     {
       "title": "greensock / GSAP",
@@ -90,29 +80,49 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 33129,
-      "forks": 2701,
-      "added_stars": "543 stars this week"
+      "stars": 33227,
+      "forks": 2711,
+      "added_stars": "566 stars this week"
     },
     {
-      "title": "maboloshi / github-chinese",
-      "url": "https://github.com/maboloshi/github-chinese",
-      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 42647,
-      "forks": 2309,
-      "added_stars": "1,083 stars this week"
+      "stars": 11522,
+      "forks": 711,
+      "added_stars": "3,060 stars this week"
     },
     {
-      "title": "openai / plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
+      "title": "InukaAsith / TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 13294,
-      "forks": 1543,
-      "added_stars": "1,039 stars this week"
+      "stars": 8139,
+      "forks": 694,
+      "added_stars": "873 stars this week"
+    },
+    {
+      "title": "playcanvas / engine",
+      "url": "https://github.com/playcanvas/engine",
+      "description": "Open-source web graphics engine built on WebGPU and WebGL2",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 17633,
+      "forks": 2124,
+      "added_stars": "87 stars this week"
+    },
+    {
+      "title": "vercel / next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description": "The React Framework",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 144136,
+      "forks": 32187,
+      "added_stars": "291 stars this week"
     },
     {
       "title": "eslint / eslint",
@@ -120,19 +130,19 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 27826,
+      "stars": 27835,
       "forks": 5250,
-      "added_stars": "122 stars this week"
+      "added_stars": "129 stars this week"
     },
     {
-      "title": "nodejs / node",
-      "url": "https://github.com/nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "title": "fastify / fastify",
+      "url": "https://github.com/fastify/fastify",
+      "description": "Fast and low overhead web framework, for Node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 122708,
-      "forks": 37571,
-      "added_stars": "293 stars this week"
+      "stars": 37577,
+      "forks": 3132,
+      "added_stars": "65 stars this week"
     },
     {
       "title": "react / react",
@@ -140,29 +150,19 @@
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 251663,
-      "forks": 51929,
-      "added_stars": "411 stars this week"
+      "stars": 251678,
+      "forks": 51928,
+      "added_stars": "438 stars this week"
     },
     {
-      "title": "axios / axios",
-      "url": "https://github.com/axios/axios",
-      "description": "Promise based HTTP client for the browser and node.js",
+      "title": "maboloshi / github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 109617,
-      "forks": 12150,
-      "added_stars": "169 stars this week"
-    },
-    {
-      "title": "lodash / lodash",
-      "url": "https://github.com/lodash/lodash",
-      "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 61536,
-      "forks": 7271,
-      "added_stars": "164 stars this week"
+      "stars": 42798,
+      "forks": 2312,
+      "added_stars": "1,107 stars this week"
     }
   ]
 }

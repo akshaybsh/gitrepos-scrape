@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
     {
       "title": "googleapis / googleapis",
@@ -10,9 +10,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8879,
-      "forks": 2641,
-      "added_stars": "49 stars this month"
+      "stars": 8882,
+      "forks": 2642,
+      "added_stars": "48 stars this month"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -21,7 +21,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 406,
-      "forks": 97,
+      "forks": 96,
       "added_stars": "1 star this month"
     },
     {
@@ -31,7 +31,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 864,
-      "forks": 710,
+      "forks": 709,
       "added_stars": "9 stars this month"
     },
     {
@@ -52,7 +52,7 @@
       "languageColor": "#76d275",
       "stars": 406,
       "forks": 1027,
-      "added_stars": "2 stars this month"
+      "added_stars": "3 stars this month"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -85,16 +85,6 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "bazel-contrib / rules_perl",
-      "url": "https://github.com/bazel-contrib/rules_perl",
-      "description": "Perl rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 31,
-      "forks": 52,
-      "added_stars": "0 stars this month"
-    },
-    {
       "title": "bazel-contrib / rules_python",
       "url": "https://github.com/bazel-contrib/rules_python",
       "description": "Bazel Python Rules",
@@ -103,6 +93,16 @@
       "stars": 696,
       "forks": 755,
       "added_stars": "4 stars this month"
+    },
+    {
+      "title": "bazel-contrib / rules_perl",
+      "url": "https://github.com/bazel-contrib/rules_perl",
+      "description": "Perl rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 31,
+      "forks": 52,
+      "added_stars": "0 stars this month"
     }
   ]
 }

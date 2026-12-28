@@ -2,17 +2,17 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
   "items": [
     {
-      "title": "livebook-dev / livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "title": "plausible / analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6116,
-      "forks": 550,
-      "added_stars": "5 stars today"
+      "stars": 30249,
+      "forks": 1991,
+      "added_stars": "14 stars today"
     },
     {
       "title": "elixir-lang / elixir",
@@ -20,19 +20,29 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 26838,
+      "stars": 26841,
       "forks": 3573,
       "added_stars": "7 stars today"
     },
     {
-      "title": "tuist / tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "title": "teslamate-org / teslamate",
+      "url": "https://github.com/teslamate-org/teslamate",
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5895,
-      "forks": 792,
-      "added_stars": "2 stars today"
+      "stars": 9459,
+      "forks": 1064,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "semaphoreio / semaphore",
+      "url": "https://github.com/semaphoreio/semaphore",
+      "description": "All-in-one delivery platform for AI-driven development.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 1668,
+      "forks": 114,
+      "added_stars": "0 stars today"
     },
     {
       "title": "blockscout / blockscout",
@@ -41,7 +51,17 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 4802,
-      "forks": 3252,
+      "forks": 3253,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "tuist / tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 5897,
+      "forks": 792,
       "added_stars": "1 star today"
     },
     {
@@ -51,48 +71,18 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 23244,
-      "forks": 3155,
+      "forks": 3154,
       "added_stars": "0 stars today"
     },
     {
-      "title": "elixir-ecto / ecto",
-      "url": "https://github.com/elixir-ecto/ecto",
-      "description": "A toolkit for data mapping and language integrated query.",
+      "title": "supabase / realtime",
+      "url": "https://github.com/supabase/realtime",
+      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6516,
-      "forks": 1495,
+      "stars": 7713,
+      "forks": 503,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "plausible / analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 30244,
-      "forks": 1991,
-      "added_stars": "20 stars today"
-    },
-    {
-      "title": "teslamate-org / teslamate",
-      "url": "https://github.com/teslamate-org/teslamate",
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 9454,
-      "forks": 1061,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "AFK-surf / Comma",
-      "url": "https://github.com/AFK-surf/Comma",
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 862,
-      "forks": 77,
-      "added_stars": "4 stars today"
     },
     {
       "title": "firezone / firezone",
@@ -102,6 +92,16 @@
       "languageColor": "#8847B9",
       "stars": 9232,
       "forks": 473,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "elixir-ecto / ecto",
+      "url": "https://github.com/elixir-ecto/ecto",
+      "description": "A toolkit for data mapping and language integrated query.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 6516,
+      "forks": 1494,
       "added_stars": "0 stars today"
     },
     {
@@ -110,18 +110,8 @@
       "description": "Your next YouTube media manager",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5521,
-      "forks": 185,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "supabase / supavisor",
-      "url": "https://github.com/supabase/supavisor",
-      "description": "A cloud-native, multi-tenant Postgres connection pooler.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 2305,
-      "forks": 137,
+      "stars": 5522,
+      "forks": 186,
       "added_stars": "1 star today"
     }
   ]

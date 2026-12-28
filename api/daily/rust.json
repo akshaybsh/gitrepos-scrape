@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
   "items": [
     {
       "title": "pydantic / monty",
@@ -10,49 +10,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 10409,
-      "forks": 626,
-      "added_stars": "277 stars today"
-    },
-    {
-      "title": "EasyTier / EasyTier",
-      "url": "https://github.com/EasyTier/EasyTier",
-      "description": "A simple, decentralized mesh VPN with WireGuard support.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 16005,
-      "forks": 1685,
-      "added_stars": "26 stars today"
-    },
-    {
-      "title": "stalwartlabs / stalwart",
-      "url": "https://github.com/stalwartlabs/stalwart",
-      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 17288,
-      "forks": 1171,
-      "added_stars": "45 stars today"
-    },
-    {
-      "title": "alphaXiv / OpenResearch",
-      "url": "https://github.com/alphaXiv/OpenResearch",
-      "description": "Turn your coding agents into research agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 9338,
-      "forks": 684,
-      "added_stars": "151 stars today"
-    },
-    {
-      "title": "max-sixty / worktrunk",
-      "url": "https://github.com/max-sixty/worktrunk",
-      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 13158,
-      "forks": 545,
-      "added_stars": "19 stars today"
+      "stars": 10476,
+      "forks": 630,
+      "added_stars": "64 stars today"
     },
     {
       "title": "uutils / coreutils",
@@ -60,9 +20,59 @@
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 24570,
-      "forks": 2339,
-      "added_stars": "11 stars today"
+      "stars": 24579,
+      "forks": 2346,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "thisnick / agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 2715,
+      "forks": 1285,
+      "added_stars": "1,183 stars today"
+    },
+    {
+      "title": "huggingface / funes",
+      "url": "https://github.com/huggingface/funes",
+      "description": "Durable, searchable memory of your past agent sessions.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1726,
+      "forks": 121,
+      "added_stars": "287 stars today"
+    },
+    {
+      "title": "DerpcatMusic / KONTRA",
+      "url": "https://github.com/DerpcatMusic/KONTRA",
+      "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 270,
+      "forks": 31,
+      "added_stars": "60 stars today"
+    },
+    {
+      "title": "influxdata / influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31922,
+      "forks": 3783,
+      "added_stars": "8 stars today"
+    },
+    {
+      "title": "flectar / mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5728,
+      "forks": 364,
+      "added_stars": "120 stars today"
     },
     {
       "title": "storytold / lightcraft",
@@ -70,19 +80,19 @@
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 17304,
-      "forks": 6413,
-      "added_stars": "34 stars today"
+      "stars": 17366,
+      "forks": 6421,
+      "added_stars": "55 stars today"
     },
     {
-      "title": "jazzenchen / agent-hud-open",
-      "url": "https://github.com/jazzenchen/agent-hud-open",
-      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "title": "servo / servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 2065,
-      "forks": 215,
-      "added_stars": "70 stars today"
+      "stars": 39225,
+      "forks": 4017,
+      "added_stars": "16 stars today"
     }
   ]
 }

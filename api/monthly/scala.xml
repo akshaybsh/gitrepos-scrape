@@ -4,7 +4,7 @@
   <title>GitHub Scala Languages Daily Trending</title>
   <description>Daily Trending of Scala Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:03:33 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:06:00 GMT</pubDate>
   <item>
     <title>apache / spark</title>
     <link>https://github.com/apache/spark</link>
@@ -21,14 +21,14 @@
     <description>Open-source high-performance RISC-V processor</description>
   </item>
   <item>
-    <title>JohnSnowLabs / spark-nlp</title>
-    <link>https://github.com/JohnSnowLabs/spark-nlp</link>
-    <description>State of the Art Natural Language Processing</description>
-  </item>
-  <item>
     <title>apache / gluten</title>
     <link>https://github.com/apache/gluten</link>
     <description>Gluten is a middle layer responsible for offloading JVM-based SQL engines&#x27; execution to native engines.</description>
+  </item>
+  <item>
+    <title>JohnSnowLabs / spark-nlp</title>
+    <link>https://github.com/JohnSnowLabs/spark-nlp</link>
+    <description>State of the Art Natural Language Processing</description>
   </item>
   <item>
     <title>llm4s / llm4s</title>
@@ -46,19 +46,9 @@
     <description>High performance data store solution</description>
   </item>
   <item>
-    <title>zio / zio</title>
-    <link>https://github.com/zio/zio</link>
-    <description>ZIO — A type-safe, composable library for async and concurrent programming in Scala</description>
-  </item>
-  <item>
-    <title>delta-io / delta</title>
-    <link>https://github.com/delta-io/delta</link>
-    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
-  </item>
-  <item>
-    <title>twitter / the-algorithm</title>
-    <link>https://github.com/twitter/the-algorithm</link>
-    <description>Source code for the X Recommendation Algorithm</description>
+    <title>joernio / joern</title>
+    <link>https://github.com/joernio/joern</link>
+    <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
   </item>
   <item>
     <title>apache / kyuubi</title>
@@ -66,9 +56,19 @@
     <description>Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.</description>
   </item>
   <item>
-    <title>joernio / joern</title>
-    <link>https://github.com/joernio/joern</link>
-    <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
+    <title>zio / zio</title>
+    <link>https://github.com/zio/zio</link>
+    <description>ZIO — A type-safe, composable library for async and concurrent programming in Scala</description>
+  </item>
+  <item>
+    <title>twitter / the-algorithm</title>
+    <link>https://github.com/twitter/the-algorithm</link>
+    <description>Source code for the X Recommendation Algorithm</description>
+  </item>
+  <item>
+    <title>delta-io / delta</title>
+    <link>https://github.com/delta-io/delta</link>
+    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
   </item>
   <item>
     <title>TheHive-Project / TheHive</title>
@@ -96,9 +96,24 @@
     <description>Scala.js, the Scala to JavaScript compiler</description>
   </item>
   <item>
-    <title>ucb-bar / chipyard</title>
-    <link>https://github.com/ucb-bar/chipyard</link>
-    <description>An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more</description>
+    <title>apache / openwhisk</title>
+    <link>https://github.com/apache/openwhisk</link>
+    <description>Apache OpenWhisk is an open source serverless cloud platform</description>
+  </item>
+  <item>
+    <title>NVIDIA / cudf-spark</title>
+    <link>https://github.com/NVIDIA/cudf-spark</link>
+    <description>NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs</description>
+  </item>
+  <item>
+    <title>orbeon / orbeon-forms</title>
+    <link>https://github.com/orbeon/orbeon-forms</link>
+    <description>Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.</description>
+  </item>
+  <item>
+    <title>apache / texera</title>
+    <link>https://github.com/apache/texera</link>
+    <description>Human-AI Collaborative Data Science Using Visual Workflows</description>
   </item>
 </channel>
 </rss>

@@ -4,16 +4,16 @@
   <title>GitHub Ruby Languages Daily Trending</title>
   <description>Daily Trending of Ruby Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
-  <item>
-    <title>ruby / ruby</title>
-    <link>https://github.com/ruby/ruby</link>
-    <description>The Ruby Programming Language</description>
-  </item>
+  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
   <item>
     <title>rails / rails</title>
     <link>https://github.com/rails/rails</link>
     <description>Ruby on Rails</description>
+  </item>
+  <item>
+    <title>ruby / ruby</title>
+    <link>https://github.com/ruby/ruby</link>
+    <description>The Ruby Programming Language</description>
   </item>
   <item>
     <title>mastodon / mastodon</title>
@@ -21,19 +21,19 @@
     <description>Your self-hosted, globally interconnected microblogging community</description>
   </item>
   <item>
-    <title>jekyll / jekyll</title>
-    <link>https://github.com/jekyll/jekyll</link>
-    <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
+    <title>huginn / huginn</title>
+    <link>https://github.com/huginn/huginn</link>
+    <description>Create agents that monitor and act on your behalf. Your agents are standing by!</description>
+  </item>
+  <item>
+    <title>Freika / dawarich</title>
+    <link>https://github.com/Freika/dawarich</link>
+    <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
   </item>
   <item>
     <title>spree / spree</title>
     <link>https://github.com/spree/spree</link>
     <description>Open Source Platform for DTC, B2B Commerce, Marketplaces &amp; Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.</description>
-  </item>
-  <item>
-    <title>huginn / huginn</title>
-    <link>https://github.com/huginn/huginn</link>
-    <description>Create agents that monitor and act on your behalf. Your agents are standing by!</description>
   </item>
   <item>
     <title>github-linguist / linguist</title>
@@ -46,14 +46,9 @@
     <description>A platform for community discussion. Free, open, simple.</description>
   </item>
   <item>
-    <title>Freika / dawarich</title>
-    <link>https://github.com/Freika/dawarich</link>
-    <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
-  </item>
-  <item>
-    <title>fastlane / fastlane</title>
-    <link>https://github.com/fastlane/fastlane</link>
-    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
+    <title>jekyll / jekyll</title>
+    <link>https://github.com/jekyll/jekyll</link>
+    <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
   </item>
   <item>
     <title>GSA-TTS / identity-idp</title>
@@ -61,9 +56,14 @@
     <description>Login.gov Core App: Identity Provider (IdP)</description>
   </item>
   <item>
-    <title>ruby / rubygems</title>
-    <link>https://github.com/ruby/rubygems</link>
-    <description>Library packaging and distribution for Ruby.</description>
+    <title>fastlane / fastlane</title>
+    <link>https://github.com/fastlane/fastlane</link>
+    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
+  </item>
+  <item>
+    <title>github / explore</title>
+    <link>https://github.com/github/explore</link>
+    <description>Community-curated topic and collection pages on GitHub</description>
   </item>
   <item>
     <title>Homebrew / homebrew-cask</title>
@@ -71,9 +71,9 @@
     <description>🍻 Default casks (upstream binary packages) for the package manager for everywhere</description>
   </item>
   <item>
-    <title>rapid7 / metasploit-framework</title>
-    <link>https://github.com/rapid7/metasploit-framework</link>
-    <description>Metasploit Framework</description>
+    <title>ruby / rubygems</title>
+    <link>https://github.com/ruby/rubygems</link>
+    <description>Library packaging and distribution for Ruby.</description>
   </item>
   <item>
     <title>solidusio / solidus</title>
@@ -81,14 +81,14 @@
     <description>🛒 Solidus, the open-source eCommerce framework for industry trailblazers.</description>
   </item>
   <item>
-    <title>DataDog / dd-trace-rb</title>
-    <link>https://github.com/DataDog/dd-trace-rb</link>
-    <description>Datadog&#x27;s client library for Ruby</description>
-  </item>
-  <item>
     <title>shakacode / react_on_rails</title>
     <link>https://github.com/shakacode/react_on_rails</link>
     <description>Integration of React + Webpack + Rails including server-side rendering of React, enabling a better developer experience and faster client performance.</description>
+  </item>
+  <item>
+    <title>rapid7 / metasploit-framework</title>
+    <link>https://github.com/rapid7/metasploit-framework</link>
+    <description>Metasploit Framework</description>
   </item>
   <item>
     <title>Homebrew / homebrew-core</title>
@@ -96,14 +96,19 @@
     <description>🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere</description>
   </item>
   <item>
-    <title>zammad / zammad</title>
-    <link>https://github.com/zammad/zammad</link>
-    <description>Zammad is a web based open source helpdesk/customer support system.</description>
+    <title>rubocop / rubocop</title>
+    <link>https://github.com/rubocop/rubocop</link>
+    <description>A Ruby static code analyzer and formatter, based on the community Ruby style guide.</description>
   </item>
   <item>
-    <title>basecamp / kamal</title>
-    <link>https://github.com/basecamp/kamal</link>
-    <description>Deploy web apps anywhere.</description>
+    <title>Homebrew / brew</title>
+    <link>https://github.com/Homebrew/brew</link>
+    <description>🍺 The Package Manager for Everywhere</description>
+  </item>
+  <item>
+    <title>openstreetmap / openstreetmap-website</title>
+    <link>https://github.com/openstreetmap/openstreetmap-website</link>
+    <description>The Rails application that powers OpenStreetMap</description>
   </item>
   <item>
     <title>forem / forem</title>
@@ -111,24 +116,19 @@
     <description>For empowering community 🌱</description>
   </item>
   <item>
-    <title>opf / openproject</title>
-    <link>https://github.com/opf/openproject</link>
-    <description>OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub</description>
+    <title>DataDog / dd-trace-rb</title>
+    <link>https://github.com/DataDog/dd-trace-rb</link>
+    <description>Datadog&#x27;s client library for Ruby</description>
   </item>
   <item>
-    <title>sidekiq / sidekiq</title>
-    <link>https://github.com/sidekiq/sidekiq</link>
-    <description>Simple, efficient background processing for Ruby</description>
+    <title>danbooru / danbooru</title>
+    <link>https://github.com/danbooru/danbooru</link>
+    <description>A taggable image board written in Rails.</description>
   </item>
   <item>
-    <title>antiwork / gumroad</title>
-    <link>https://github.com/antiwork/gumroad</link>
-    <description>See what sticks</description>
-  </item>
-  <item>
-    <title>rubocop / rubocop</title>
-    <link>https://github.com/rubocop/rubocop</link>
-    <description>A Ruby static code analyzer and formatter, based on the community Ruby style guide.</description>
+    <title>freeCodeCamp / devdocs</title>
+    <link>https://github.com/freeCodeCamp/devdocs</link>
+    <description>API Documentation Browser</description>
   </item>
 </channel>
 </rss>

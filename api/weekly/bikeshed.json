@@ -2,8 +2,18 @@
   "title": "GitHub Bikeshed Languages Daily Trending",
   "description": "Daily Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
+    {
+      "title": "w3c / webappsec-permissions-policy",
+      "url": "https://github.com/w3c/webappsec-permissions-policy",
+      "description": "A mechanism to selectively enable and disable browser features and APIs",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 432,
+      "forks": 183,
+      "added_stars": "0 stars this week"
+    },
     {
       "title": "gpuweb / gpuweb",
       "url": "https://github.com/gpuweb/gpuweb",
@@ -20,9 +30,9 @@
       "description": "Bluetooth support for the Web.",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": 1445,
+      "stars": 1446,
       "forks": 195,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "WebAudio / web-audio-api",
@@ -32,27 +42,17 @@
       "languageColor": "#5562ac",
       "stars": 1142,
       "forks": 182,
-      "added_stars": "3 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "w3c / webappsec-permissions-policy",
-      "url": "https://github.com/w3c/webappsec-permissions-policy",
-      "description": "A mechanism to selectively enable and disable browser features and APIs",
+      "title": "webmachinelearning / webmcp",
+      "url": "https://github.com/webmachinelearning/webmcp",
+      "description": "🤖 WebMCP",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": 432,
-      "forks": 183,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "immersive-web / webxr",
-      "url": "https://github.com/immersive-web/webxr",
-      "description": "Repository for the WebXR Device API Specification.",
-      "language": "Bikeshed",
-      "languageColor": "#5562ac",
-      "stars": 3171,
-      "forks": 430,
-      "added_stars": "4 stars this week"
+      "stars": 5204,
+      "forks": 365,
+      "added_stars": "28 stars this week"
     }
   ]
 }

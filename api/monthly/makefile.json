@@ -2,18 +2,8 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
-    {
-      "title": "LibreELEC / LibreELEC.tv",
-      "url": "https://github.com/LibreELEC/LibreELEC.tv",
-      "description": "Just enough OS for KODI",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 2914,
-      "forks": 1238,
-      "added_stars": "49 stars this month"
-    },
     {
       "title": "openwrt / packages",
       "url": "https://github.com/openwrt/packages",
@@ -21,8 +11,18 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 4699,
-      "forks": 4090,
-      "added_stars": "24 stars this month"
+      "forks": 4089,
+      "added_stars": "22 stars this month"
+    },
+    {
+      "title": "LibreELEC / LibreELEC.tv",
+      "url": "https://github.com/LibreELEC/LibreELEC.tv",
+      "description": "Just enough OS for KODI",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 2916,
+      "forks": 1238,
+      "added_stars": "52 stars this month"
     },
     {
       "title": "freebsd / freebsd-ports",
@@ -30,9 +30,9 @@
       "description": "FreeBSD ports tree (read-only mirror)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1247,
-      "forks": 920,
-      "added_stars": "17 stars this month"
+      "stars": 1248,
+      "forks": 921,
+      "added_stars": "16 stars this month"
     },
     {
       "title": "geneontology / go-ontology",
@@ -40,9 +40,9 @@
       "description": "Source ontology files for the Gene Ontology",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 258,
+      "stars": 259,
       "forks": 48,
-      "added_stars": "3 stars this month"
+      "added_stars": "4 stars this month"
     },
     {
       "title": "ashishb / android-security-awesome",
@@ -50,9 +50,9 @@
       "description": "A collection of android security related resources",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 9935,
-      "forks": 1611,
-      "added_stars": "85 stars this month"
+      "stars": 9939,
+      "forks": 1612,
+      "added_stars": "89 stars this month"
     },
     {
       "title": "open-telemetry / opentelemetry-proto",
@@ -62,7 +62,7 @@
       "languageColor": "#427819",
       "stars": 837,
       "forks": 332,
-      "added_stars": "8 stars this month"
+      "added_stars": "7 stars this month"
     },
     {
       "title": "dbt-labs / dbt-utils",
@@ -71,8 +71,8 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 1850,
-      "forks": 652,
-      "added_stars": "17 stars this month"
+      "forks": 654,
+      "added_stars": "16 stars this month"
     },
     {
       "title": "adriannovegil / awesome-observability",
@@ -81,7 +81,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 757,
-      "forks": 319,
+      "forks": 322,
       "added_stars": "4 stars this month"
     },
     {
@@ -90,49 +90,9 @@
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1293,
-      "forks": 1626,
-      "added_stars": "49 stars this month"
-    },
-    {
-      "title": "deepseek-ai / DeepSeek-LLM",
-      "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
-      "description": "DeepSeek LLM: Let there be answers",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 7279,
-      "forks": 1152,
-      "added_stars": "43 stars this month"
-    },
-    {
-      "title": "ROCKNIX / distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1717,
-      "forks": 450,
-      "added_stars": "47 stars this month"
-    },
-    {
-      "title": "shaaravraghu / ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 279,
-      "forks": 26,
-      "added_stars": "75 stars this month"
-    },
-    {
-      "title": "duhow / xiaoai-patch",
-      "url": "https://github.com/duhow/xiaoai-patch",
-      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 819,
-      "forks": 88,
-      "added_stars": "25 stars this month"
+      "stars": 1296,
+      "forks": 1628,
+      "added_stars": "48 stars this month"
     },
     {
       "title": "SynoCommunity / spksrc",
@@ -140,9 +100,19 @@
       "description": "Cross compilation framework to create native packages for the Synology's NAS",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 3243,
-      "forks": 1301,
+      "stars": 3242,
+      "forks": 1300,
       "added_stars": "20 stars this month"
+    },
+    {
+      "title": "ROCKNIX / distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1718,
+      "forks": 451,
+      "added_stars": "46 stars this month"
     },
     {
       "title": "motioneye-project / motioneyeos",
@@ -152,17 +122,47 @@
       "languageColor": "#427819",
       "stars": 8214,
       "forks": 911,
-      "added_stars": "8 stars this month"
+      "added_stars": "7 stars this month"
     },
     {
-      "title": "thenullastris / Zenith-Launcher",
-      "url": "https://github.com/thenullastris/Zenith-Launcher",
-      "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
+      "title": "duhow / xiaoai-patch",
+      "url": "https://github.com/duhow/xiaoai-patch",
+      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 21,
-      "forks": 32,
-      "added_stars": "6 stars this month"
+      "stars": 820,
+      "forks": 89,
+      "added_stars": "25 stars this month"
+    },
+    {
+      "title": "shaaravraghu / ClipWallet",
+      "url": "https://github.com/shaaravraghu/ClipWallet",
+      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 284,
+      "forks": 26,
+      "added_stars": "76 stars this month"
+    },
+    {
+      "title": "cncf / people",
+      "url": "https://github.com/cncf/people",
+      "description": "Stores the data that will populate the various people listings on cncf.io",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 190,
+      "forks": 758,
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "reportportal / reportportal",
+      "url": "https://github.com/reportportal/reportportal",
+      "description": "Main Repository. ReportPortal starts here - see readme below.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 2048,
+      "forks": 505,
+      "added_stars": "10 stars this month"
     },
     {
       "title": "Ysurac / openmptcprouter",
@@ -170,19 +170,9 @@
       "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 2600,
+      "stars": 2604,
       "forks": 362,
-      "added_stars": "47 stars this month"
-    },
-    {
-      "title": "liberationfonts / liberation-fonts",
-      "url": "https://github.com/liberationfonts/liberation-fonts",
-      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 621,
-      "forks": 34,
-      "added_stars": "17 stars this month"
+      "added_stars": "45 stars this month"
     },
     {
       "title": "open-telemetry / opentelemetry-specification",
@@ -192,7 +182,27 @@
       "languageColor": "#427819",
       "stars": 4418,
       "forks": 1018,
-      "added_stars": "22 stars this month"
+      "added_stars": "23 stars this month"
+    },
+    {
+      "title": "thenullastris / Zenith-Launcher",
+      "url": "https://github.com/thenullastris/Zenith-Launcher",
+      "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 22,
+      "forks": 32,
+      "added_stars": "6 stars this month"
+    },
+    {
+      "title": "liberationfonts / liberation-fonts",
+      "url": "https://github.com/liberationfonts/liberation-fonts",
+      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 621,
+      "forks": 34,
+      "added_stars": "16 stars this month"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -11,8 +11,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 27401,
-      "forks": 12435,
-      "added_stars": "64 stars this month"
+      "forks": 12436,
+      "added_stars": "61 stars this month"
     },
     {
       "title": "foundry-rs / forge-std",
@@ -21,7 +21,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 1066,
-      "forks": 562,
+      "forks": 563,
       "added_stars": "5 stars this month"
     },
     {
@@ -31,7 +31,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 228,
-      "forks": 48,
+      "forks": 49,
       "added_stars": "4 stars this month"
     },
     {
@@ -45,24 +45,24 @@
       "added_stars": "0 stars this month"
     },
     {
-      "title": "ethereum / ERCs",
-      "url": "https://github.com/ethereum/ERCs",
-      "description": "The Ethereum Request for Comment repository",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 786,
-      "forks": 1157,
-      "added_stars": "15 stars this month"
-    },
-    {
       "title": "Uniswap / v4-core",
       "url": "https://github.com/Uniswap/v4-core",
       "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 2563,
+      "stars": 2564,
       "forks": 1359,
       "added_stars": "9 stars this month"
+    },
+    {
+      "title": "ethereum / ERCs",
+      "url": "https://github.com/ethereum/ERCs",
+      "description": "The Ethereum Request for Comment repository",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 787,
+      "forks": 1158,
+      "added_stars": "12 stars this month"
     },
     {
       "title": "Vectorized / solady",
@@ -90,7 +90,7 @@
       "description": "Onchain authorization and capture for trust-minimized commerce.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 159,
+      "stars": 161,
       "forks": 63,
       "added_stars": "11 stars this month"
     },
@@ -100,9 +100,9 @@
       "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 959,
+      "stars": 960,
       "forks": 312,
-      "added_stars": "7 stars this month"
+      "added_stars": "8 stars this month"
     },
     {
       "title": "bnb-chain / BEPs",
@@ -110,9 +110,9 @@
       "description": "BNB Evolution Proposals",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 996,
+      "stars": 997,
       "forks": 688,
-      "added_stars": "9 stars this month"
+      "added_stars": "8 stars this month"
     },
     {
       "title": "OpenZeppelin / openzeppelin-foundry-upgrades",
@@ -125,6 +125,16 @@
       "added_stars": "2 stars this month"
     },
     {
+      "title": "SunWeb3Sec / DeFiHackLabs",
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
+      "description": "Reproduce DeFi hacked incidents using Foundry.",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 6901,
+      "forks": 1500,
+      "added_stars": "64 stars this month"
+    },
+    {
       "title": "Uniswap / v4-periphery",
       "url": "https://github.com/Uniswap/v4-periphery",
       "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
@@ -132,27 +142,17 @@
       "languageColor": "#AA6746",
       "stars": 914,
       "forks": 681,
+      "added_stars": "7 stars this month"
+    },
+    {
+      "title": "coinbase / smart-wallet",
+      "url": "https://github.com/coinbase/smart-wallet",
+      "description": "",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 494,
+      "forks": 180,
       "added_stars": "6 stars this month"
-    },
-    {
-      "title": "SunWeb3Sec / DeFiHackLabs",
-      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
-      "description": "Reproduce DeFi hacked incidents using Foundry.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 6898,
-      "forks": 1500,
-      "added_stars": "61 stars this month"
-    },
-    {
-      "title": "aave / aave-v4",
-      "url": "https://github.com/aave/aave-v4",
-      "description": "Aave V4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 235,
-      "forks": 150,
-      "added_stars": "15 stars this month"
     }
   ]
 }

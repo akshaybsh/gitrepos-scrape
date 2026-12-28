@@ -2,18 +2,8 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
-    {
-      "title": "plotly / plotly.R",
-      "url": "https://github.com/plotly/plotly.R",
-      "description": "An interactive graphing library for R",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 2683,
-      "forks": 642,
-      "added_stars": "0 stars this week"
-    },
     {
       "title": "sparklyr / sparklyr",
       "url": "https://github.com/sparklyr/sparklyr",
@@ -22,7 +12,7 @@
       "languageColor": "#198CE7",
       "stars": 972,
       "forks": 310,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
     },
     {
       "title": "Rdatatable / data.table",
@@ -33,6 +23,16 @@
       "stars": 3932,
       "forks": 1068,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "rstudio / shiny",
+      "url": "https://github.com/rstudio/shiny",
+      "description": "Easy interactive web applications with R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 5710,
+      "forks": 1894,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "PecanProject / pecan",
@@ -50,9 +50,29 @@
       "description": "Accurate sample inference from amplicon data with single nucleotide resolution",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 561,
+      "stars": 562,
       "forks": 179,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "r-spatial / sf",
+      "url": "https://github.com/r-spatial/sf",
+      "description": "Simple Features for R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 1460,
+      "forks": 314,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "satijalab / seurat",
+      "url": "https://github.com/satijalab/seurat",
+      "description": "R toolkit for single cell genomics",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 2832,
+      "forks": 1003,
+      "added_stars": "3 stars this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
     {
       "title": "bazelbuild / rules_rust",
@@ -11,8 +11,8 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 864,
-      "forks": 710,
-      "added_stars": "4 stars this week"
+      "forks": 709,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "tronbyt / apps",
@@ -40,9 +40,19 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8879,
-      "forks": 2641,
+      "stars": 8882,
+      "forks": 2642,
       "added_stars": "13 stars this week"
+    },
+    {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 252,
+      "forks": 221,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "bazelbuild / bazel-central-registry",
@@ -53,16 +63,6 @@
       "stars": 406,
       "forks": 1027,
       "added_stars": "2 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 221,
-      "added_stars": "0 stars this week"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <title>GitHub Elixir Languages Daily Trending</title>
   <description>Daily Trending of Elixir Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
   <item>
     <title>elixir-lang / elixir</title>
     <link>https://github.com/elixir-lang/elixir</link>
@@ -21,14 +21,14 @@
     <description>A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]</description>
   </item>
   <item>
-    <title>tuist / tuist</title>
-    <link>https://github.com/tuist/tuist</link>
-    <description>Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.</description>
-  </item>
-  <item>
     <title>livebook-dev / livebook</title>
     <link>https://github.com/livebook-dev/livebook</link>
     <description>Automate code &amp; data workflows with interactive Elixir notebooks</description>
+  </item>
+  <item>
+    <title>tuist / tuist</title>
+    <link>https://github.com/tuist/tuist</link>
+    <description>Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.</description>
   </item>
   <item>
     <title>firezone / firezone</title>
@@ -41,6 +41,11 @@
     <description>Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.</description>
   </item>
   <item>
+    <title>operately / operately</title>
+    <link>https://github.com/operately/operately</link>
+    <description>Open source company operating system that brings goals, projects, and KPIs together.</description>
+  </item>
+  <item>
     <title>glific / glific</title>
     <link>https://github.com/glific/glific</link>
     <description>The Main application that provides the core interface via the glific APIs</description>
@@ -51,9 +56,14 @@
     <description>Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.</description>
   </item>
   <item>
-    <title>operately / operately</title>
-    <link>https://github.com/operately/operately</link>
-    <description>Open source company operating system that brings goals, projects, and KPIs together.</description>
+    <title>supabase / realtime</title>
+    <link>https://github.com/supabase/realtime</link>
+    <description>Broadcast, Presence, and Postgres Changes via WebSockets</description>
+  </item>
+  <item>
+    <title>phoenixframework / phoenix_live_view</title>
+    <link>https://github.com/phoenixframework/phoenix_live_view</link>
+    <description>Rich, real-time user experiences with server-rendered HTML</description>
   </item>
   <item>
     <title>puemos / craftplan</title>
@@ -61,14 +71,19 @@
     <description>Self-hosted software for managing artisanal D2C micro-businesses</description>
   </item>
   <item>
-    <title>supabase / realtime</title>
-    <link>https://github.com/supabase/realtime</link>
-    <description>Broadcast, Presence, and Postgres Changes via WebSockets</description>
-  </item>
-  <item>
     <title>supabase / supavisor</title>
     <link>https://github.com/supabase/supavisor</link>
     <description>A cloud-native, multi-tenant Postgres connection pooler.</description>
+  </item>
+  <item>
+    <title>phoenixframework / phoenix</title>
+    <link>https://github.com/phoenixframework/phoenix</link>
+    <description>Peace of mind from prototype to production</description>
+  </item>
+  <item>
+    <title>mtrudel / bandit</title>
+    <link>https://github.com/mtrudel/bandit</link>
+    <description>Bandit is a pure Elixir HTTP server for Plug &amp; WebSock applications</description>
   </item>
 </channel>
 </rss>

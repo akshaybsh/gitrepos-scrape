@@ -2,17 +2,17 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
     {
       "title": "HenryNdubuaku / intelligent-systems-compendium",
       "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
-      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+      "description": "Textbook for Members of Technical staff in AI research.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7886,
-      "forks": 984,
-      "added_stars": "158 stars this month"
+      "stars": 7891,
+      "forks": 985,
+      "added_stars": "161 stars this month"
     },
     {
       "title": "karpathy / llm.c",
@@ -20,9 +20,9 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31787,
-      "forks": 3865,
-      "added_stars": "265 stars this month"
+      "stars": 31799,
+      "forks": 3872,
+      "added_stars": "261 stars this month"
     },
     {
       "title": "flashinfer-ai / flashinfer",
@@ -30,9 +30,9 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7183,
-      "forks": 2042,
-      "added_stars": "181 stars this month"
+      "stars": 7189,
+      "forks": 2054,
+      "added_stars": "175 stars this month"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -45,24 +45,34 @@
       "added_stars": "17 stars this month"
     },
     {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 10557,
-      "forks": 1594,
-      "added_stars": "93 stars this month"
-    },
-    {
       "title": "NVIDIA / cuopt",
       "url": "https://github.com/NVIDIA/cuopt",
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1171,
-      "forks": 282,
-      "added_stars": "39 stars this month"
+      "stars": 1180,
+      "forks": 284,
+      "added_stars": "38 stars this month"
+    },
+    {
+      "title": "deepseek-ai / DeepEP",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "description": "DeepEP: an efficient expert-parallel communication library",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 10558,
+      "forks": 1597,
+      "added_stars": "91 stars this month"
+    },
+    {
+      "title": "deepseek-ai / DeepGEMM",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 9302,
+      "forks": 1630,
+      "added_stars": "83 stars this month"
     },
     {
       "title": "NVlabs / instant-ngp",
@@ -71,18 +81,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 17647,
-      "forks": 2066,
-      "added_stars": "55 stars this month"
-    },
-    {
-      "title": "deepseek-ai / DeepGEMM",
-      "url": "https://github.com/deepseek-ai/DeepGEMM",
-      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 9300,
-      "forks": 1629,
-      "added_stars": "83 stars this month"
+      "forks": 2067,
+      "added_stars": "53 stars this month"
     },
     {
       "title": "NVIDIA / nccl-tests",
@@ -91,8 +91,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 1727,
-      "forks": 416,
-      "added_stars": "15 stars this month"
+      "forks": 417,
+      "added_stars": "18 stars this month"
     }
   ]
 }

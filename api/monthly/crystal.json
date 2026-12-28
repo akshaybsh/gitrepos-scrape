@@ -2,17 +2,27 @@
   "title": "GitHub Crystal Languages Daily Trending",
   "description": "Daily Trending of Crystal Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
+    {
+      "title": "owasp-noir / noir",
+      "url": "https://github.com/owasp-noir/noir",
+      "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
+      "language": "Crystal",
+      "languageColor": "#000100",
+      "stars": 1687,
+      "forks": 234,
+      "added_stars": "180 stars this month"
+    },
     {
       "title": "iv-org / invidious",
       "url": "https://github.com/iv-org/invidious",
       "description": "Invidious is an alternative front-end to YouTube",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": 26464,
-      "forks": 2962,
-      "added_stars": "365 stars this month"
+      "stars": 26471,
+      "forks": 2964,
+      "added_stars": "370 stars this month"
     },
     {
       "title": "iyilang / iyi",
@@ -20,9 +30,9 @@
       "description": "A friendly, fast programming language for people and their agents.",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": 186,
+      "stars": 191,
       "forks": 13,
-      "added_stars": "52 stars this month"
+      "added_stars": "54 stars this month"
     },
     {
       "title": "crystal-lang / crystal",
@@ -30,9 +40,9 @@
       "description": "The Crystal Programming Language",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": 20556,
-      "forks": 1747,
-      "added_stars": "58 stars this month"
+      "stars": 20560,
+      "forks": 1748,
+      "added_stars": "61 stars this month"
     }
   ]
 }

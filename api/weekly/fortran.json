@@ -2,8 +2,18 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
+    {
+      "title": "cp2k / cp2k",
+      "url": "https://github.com/cp2k/cp2k",
+      "description": "Quantum chemistry and solid state physics software package",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1268,
+      "forks": 538,
+      "added_stars": "4 stars this week"
+    },
     {
       "title": "E3SM-Project / E3SM",
       "url": "https://github.com/E3SM-Project/E3SM",
@@ -13,16 +23,6 @@
       "stars": 455,
       "forks": 494,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "cp2k / cp2k",
-      "url": "https://github.com/cp2k/cp2k",
-      "description": "Quantum chemistry and solid state physics software package",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1266,
-      "forks": 538,
-      "added_stars": "4 stars this week"
     },
     {
       "title": "ESCOMP / CTSM",
@@ -40,19 +40,9 @@
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1838,
-      "forks": 919,
+      "stars": 1839,
+      "forks": 920,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "OpenFAST / openfast",
-      "url": "https://github.com/OpenFAST/openfast",
-      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1006,
-      "forks": 565,
-      "added_stars": "2 stars this week"
     },
     {
       "title": "Dhondtguido / CalculiX",
@@ -60,9 +50,19 @@
       "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 296,
-      "forks": 106,
-      "added_stars": "29 stars this week"
+      "stars": 300,
+      "forks": 108,
+      "added_stars": "32 stars this week"
+    },
+    {
+      "title": "OpenFAST / openfast",
+      "url": "https://github.com/OpenFAST/openfast",
+      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1007,
+      "forks": 565,
+      "added_stars": "1 star this week"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -75,6 +75,26 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "ElmerCSC / elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1851,
+      "forks": 429,
+      "added_stars": "17 stars this week"
+    },
+    {
+      "title": "Reference-LAPACK / lapack",
+      "url": "https://github.com/Reference-LAPACK/lapack",
+      "description": "LAPACK development repository",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1935,
+      "forks": 531,
+      "added_stars": "2 stars this week"
+    },
+    {
       "title": "MCSclimate / MCT",
       "url": "https://github.com/MCSclimate/MCT",
       "description": "Model Coupling Tookit",
@@ -82,26 +102,6 @@
       "languageColor": "#4d41b1",
       "stars": 53,
       "forks": 21,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "ElmerCSC / elmerfem",
-      "url": "https://github.com/ElmerCSC/elmerfem",
-      "description": "Official git repository of Elmer FEM software",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1849,
-      "forks": 429,
-      "added_stars": "17 stars this week"
-    },
-    {
-      "title": "NGEET / fates",
-      "url": "https://github.com/NGEET/fates",
-      "description": "repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES)",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 131,
-      "forks": 112,
       "added_stars": "0 stars this week"
     }
   ]

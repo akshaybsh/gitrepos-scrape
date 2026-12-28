@@ -2,8 +2,18 @@
   "title": "GitHub Jsonnet Languages Daily Trending",
   "description": "Daily Trending of Jsonnet Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
+    {
+      "title": "prometheus-operator / kube-prometheus",
+      "url": "https://github.com/prometheus-operator/kube-prometheus",
+      "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
+      "language": "Jsonnet",
+      "languageColor": "#0064bd",
+      "stars": 7770,
+      "forks": 2054,
+      "added_stars": "4 stars this week"
+    },
     {
       "title": "grafana / jsonnet-libs",
       "url": "https://github.com/grafana/jsonnet-libs",
@@ -12,17 +22,7 @@
       "languageColor": "#0064bd",
       "stars": 736,
       "forks": 193,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "prometheus-operator / kube-prometheus",
-      "url": "https://github.com/prometheus-operator/kube-prometheus",
-      "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
-      "language": "Jsonnet",
-      "languageColor": "#0064bd",
-      "stars": 7771,
-      "forks": 2053,
-      "added_stars": "5 stars this week"
+      "added_stars": "1 star this week"
     }
   ]
 }

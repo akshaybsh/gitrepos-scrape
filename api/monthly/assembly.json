@@ -2,27 +2,17 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:03:33 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
   "items": [
-    {
-      "title": "ZigZagBoi1 / V14.00-v14.23-Research",
-      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 984,
-      "forks": 183,
-      "added_stars": "430 stars this month"
-    },
     {
       "title": "aws / aws-lc",
       "url": "https://github.com/aws/aws-lc",
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 908,
+      "stars": 909,
       "forks": 268,
-      "added_stars": "45 stars this month"
+      "added_stars": "44 stars this month"
     },
     {
       "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
@@ -30,9 +20,9 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 3879,
-      "forks": 140,
-      "added_stars": "212 stars this month"
+      "stars": 3883,
+      "forks": 143,
+      "added_stars": "202 stars this month"
     },
     {
       "title": "ROCm / rocm-libraries",
@@ -40,19 +30,9 @@
       "description": "super repo for rocm libraries",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 501,
-      "forks": 523,
-      "added_stars": "24 stars this month"
-    },
-    {
-      "title": "BLAKE3-team / BLAKE3",
-      "url": "https://github.com/BLAKE3-team/BLAKE3",
-      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 6591,
-      "forks": 510,
-      "added_stars": "66 stars this month"
+      "stars": 502,
+      "forks": 526,
+      "added_stars": "23 stars this month"
     },
     {
       "title": "apache / arrow-go",
@@ -61,7 +41,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 435,
-      "forks": 220,
+      "forks": 225,
       "added_stars": "13 stars this month"
     },
     {
@@ -71,8 +51,8 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 3267,
-      "forks": 1092,
-      "added_stars": "60 stars this month"
+      "forks": 1094,
+      "added_stars": "59 stars this month"
     },
     {
       "title": "apple / swift-crypto",
@@ -81,18 +61,18 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 1755,
-      "forks": 257,
+      "forks": 259,
       "added_stars": "15 stars this month"
     },
     {
-      "title": "RibShark / OmniDrive",
-      "url": "https://github.com/RibShark/OmniDrive",
-      "description": "",
+      "title": "BLAKE3-team / BLAKE3",
+      "url": "https://github.com/BLAKE3-team/BLAKE3",
+      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1348,
-      "forks": 67,
-      "added_stars": "80 stars this month"
+      "stars": 6593,
+      "forks": 510,
+      "added_stars": "65 stars this month"
     },
     {
       "title": "ebitengine / purego",
@@ -100,9 +80,19 @@
       "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 4217,
+      "stars": 4219,
       "forks": 151,
-      "added_stars": "87 stars this month"
+      "added_stars": "85 stars this month"
+    },
+    {
+      "title": "RibShark / OmniDrive",
+      "url": "https://github.com/RibShark/OmniDrive",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 1349,
+      "forks": 67,
+      "added_stars": "81 stars this month"
     },
     {
       "title": "riscv-software-src / riscv-tests",
@@ -120,19 +110,9 @@
       "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1715,
-      "forks": 350,
+      "stars": 1720,
+      "forks": 349,
       "added_stars": "17 stars this month"
-    },
-    {
-      "title": "pret / pokecrystal",
-      "url": "https://github.com/pret/pokecrystal",
-      "description": "Disassembly of Pokémon Crystal",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 2584,
-      "forks": 1019,
-      "added_stars": "30 stars this month"
     },
     {
       "title": "fdemusso / OpenCarin",
@@ -145,14 +125,34 @@
       "added_stars": "9 stars this month"
     },
     {
+      "title": "pret / pokecrystal",
+      "url": "https://github.com/pret/pokecrystal",
+      "description": "Disassembly of Pokémon Crystal",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 2585,
+      "forks": 1021,
+      "added_stars": "31 stars this month"
+    },
+    {
       "title": "86Box / roms",
       "url": "https://github.com/86Box/roms",
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 771,
+      "stars": 772,
       "forks": 172,
       "added_stars": "13 stars this month"
+    },
+    {
+      "title": "hiteshchoudhary / open-source-contribution",
+      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
+      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 551,
+      "forks": 1774,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "virtualagc / virtualagc",
@@ -162,17 +162,17 @@
       "languageColor": "#6E4C13",
       "stars": 3424,
       "forks": 434,
-      "added_stars": "58 stars this month"
+      "added_stars": "57 stars this month"
     },
     {
-      "title": "hiteshchoudhary / open-source-contribution",
-      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
-      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
+      "title": "riscv / riscv-arch-test",
+      "url": "https://github.com/riscv/riscv-arch-test",
+      "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 551,
-      "forks": 1773,
-      "added_stars": "5 stars this month"
+      "stars": 829,
+      "forks": 405,
+      "added_stars": "11 stars this month"
     }
   ]
 }

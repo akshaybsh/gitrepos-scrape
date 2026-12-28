@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 08:01:22 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -11,8 +11,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 27401,
-      "forks": 12435,
-      "added_stars": "11 stars this week"
+      "forks": 12436,
+      "added_stars": "12 stars this week"
     },
     {
       "title": "ethereum / ERCs",
@@ -20,9 +20,19 @@
       "description": "The Ethereum Request for Comment repository",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 786,
-      "forks": 1157,
+      "stars": 787,
+      "forks": 1158,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "celo-org / celo-monorepo",
+      "url": "https://github.com/celo-org/celo-monorepo",
+      "description": "Official repository for core projects comprising the Celo platform",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 827,
+      "forks": 481,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "foundry-rs / forge-std",
@@ -31,18 +41,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 1066,
-      "forks": 562,
+      "forks": 563,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "celo-org / celo-monorepo",
-      "url": "https://github.com/celo-org/celo-monorepo",
-      "description": "Official repository for core projects comprising the Celo platform",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 826,
-      "forks": 481,
-      "added_stars": "2 stars this week"
     },
     {
       "title": "dapphub / ds-test",
@@ -65,34 +65,34 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "matter-labs / era-contracts",
+      "url": "https://github.com/matter-labs/era-contracts",
+      "description": "Smart Contract Submodule For zkSync Era",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 538,
+      "forks": 429,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "a16z / erc4626-tests",
       "url": "https://github.com/a16z/erc4626-tests",
       "description": "ERC4626 Property Tests",
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 228,
-      "forks": 48,
+      "forks": 49,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "Uniswap / v4-core",
-      "url": "https://github.com/Uniswap/v4-core",
-      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "title": "SunWeb3Sec / DeFiHackLabs",
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
+      "description": "Reproduce DeFi hacked incidents using Foundry.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 2563,
-      "forks": 1359,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "transmissions11 / solmate",
-      "url": "https://github.com/transmissions11/solmate",
-      "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 4290,
-      "forks": 701,
-      "added_stars": "0 stars this week"
+      "stars": 6901,
+      "forks": 1500,
+      "added_stars": "41 stars this week"
     },
     {
       "title": "PaulRBerg / prb-math",
@@ -105,14 +105,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "SunWeb3Sec / DeFiHackLabs",
-      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
-      "description": "Reproduce DeFi hacked incidents using Foundry.",
+      "title": "transmissions11 / solmate",
+      "url": "https://github.com/transmissions11/solmate",
+      "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 6898,
-      "forks": 1500,
-      "added_stars": "39 stars this week"
+      "stars": 4290,
+      "forks": 701,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "Uniswap / v4-core",
+      "url": "https://github.com/Uniswap/v4-core",
+      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 2564,
+      "forks": 1359,
+      "added_stars": "1 star this week"
     },
     {
       "title": "Uniswap / permit2",
@@ -120,28 +130,18 @@
       "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 959,
+      "stars": 960,
       "forks": 312,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
     },
     {
-      "title": "Uniswap / v4-periphery",
-      "url": "https://github.com/Uniswap/v4-periphery",
-      "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
+      "title": "Vectorized / solady",
+      "url": "https://github.com/Vectorized/solady",
+      "description": "Optimized Solidity snippets.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 914,
-      "forks": 681,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "GNSPS / solidity-bytes-utils",
-      "url": "https://github.com/GNSPS/solidity-bytes-utils",
-      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 561,
-      "forks": 112,
+      "stars": 3401,
+      "forks": 507,
       "added_stars": "0 stars this week"
     },
     {
@@ -155,6 +155,16 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "GNSPS / solidity-bytes-utils",
+      "url": "https://github.com/GNSPS/solidity-bytes-utils",
+      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 561,
+      "forks": 112,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "Uniswap / universal-router",
       "url": "https://github.com/Uniswap/universal-router",
       "description": "Uniswap's Universal Router for NFT and ERC20 swapping",
@@ -165,14 +175,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "Vectorized / solady",
-      "url": "https://github.com/Vectorized/solady",
-      "description": "Optimized Solidity snippets.",
+      "title": "Uniswap / v4-periphery",
+      "url": "https://github.com/Uniswap/v4-periphery",
+      "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 3401,
-      "forks": 507,
-      "added_stars": "0 stars this week"
+      "stars": 914,
+      "forks": 681,
+      "added_stars": "1 star this week"
     },
     {
       "title": "aave-dao / aave-v3-origin",

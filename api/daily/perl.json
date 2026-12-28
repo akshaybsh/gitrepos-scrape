@@ -2,27 +2,37 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
   "items": [
     {
-      "title": "nginx / nginx-tests",
-      "url": "https://github.com/nginx/nginx-tests",
-      "description": "Test suite for nginx.",
+      "title": "holzschu / a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 139,
-      "forks": 167,
+      "stars": 4116,
+      "forks": 250,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "brendangregg / FlameGraph",
+      "url": "https://github.com/brendangregg/FlameGraph",
+      "description": "Stack trace visualizer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 19890,
+      "forks": 2109,
       "added_stars": "1 star today"
     },
     {
-      "title": "os-autoinst / os-autoinst-distri-opensuse",
-      "url": "https://github.com/os-autoinst/os-autoinst-distri-opensuse",
-      "description": "os-autoinst test cases for openSUSE",
+      "title": "exiftool / exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 93,
-      "forks": 309,
-      "added_stars": "0 stars today"
+      "stars": 5492,
+      "forks": 529,
+      "added_stars": "6 stars today"
     },
     {
       "title": "yaml / yaml-test-suite",
@@ -35,33 +45,13 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "exiftool / exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 5486,
-      "forks": 527,
-      "added_stars": "10 stars today"
-    },
-    {
       "title": "RotherOSS / otobo",
       "url": "https://github.com/RotherOSS/otobo",
       "description": "OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Desk, IT Service Management. https://otobo.io/",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 351,
+      "stars": 352,
       "forks": 92,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "holzschu / a-shell",
-      "url": "https://github.com/holzschu/a-shell",
-      "description": "A terminal for iOS, with multiple windows",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 4114,
-      "forks": 248,
       "added_stars": "0 stars today"
     },
     {
@@ -75,13 +65,33 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "AlDanial / cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "title": "OpenKore / openkore",
+      "url": "https://github.com/OpenKore/openkore",
+      "description": "A free/open source client and automation tool for Ragnarok Online",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 23737,
-      "forks": 1133,
+      "stars": 1572,
+      "forks": 1236,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "Perl / perl5",
+      "url": "https://github.com/Perl/perl5",
+      "description": "🐪 The Perl programming language",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 2379,
+      "forks": 680,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "nginx / nginx-tests",
+      "url": "https://github.com/nginx/nginx-tests",
+      "description": "Test suite for nginx.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 139,
+      "forks": 167,
       "added_stars": "0 stars today"
     },
     {
@@ -95,14 +105,14 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "brendangregg / FlameGraph",
-      "url": "https://github.com/brendangregg/FlameGraph",
-      "description": "Stack trace visualizer",
+      "title": "os-autoinst / os-autoinst-distri-opensuse",
+      "url": "https://github.com/os-autoinst/os-autoinst-distri-opensuse",
+      "description": "os-autoinst test cases for openSUSE",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 19886,
-      "forks": 2108,
-      "added_stars": "1 star today"
+      "stars": 93,
+      "forks": 309,
+      "added_stars": "0 stars today"
     }
   ]
 }

@@ -4,16 +4,16 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
   <item>
     <title>deepseek-ai / 3FS</title>
     <link>https://github.com/deepseek-ai/3FS</link>
     <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
   </item>
   <item>
-    <title>electron / electron</title>
-    <link>https://github.com/electron/electron</link>
-    <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
+    <title>google / or-tools</title>
+    <link>https://github.com/google/or-tools</link>
+    <description>Google&#x27;s Operations Research tools:</description>
   </item>
   <item>
     <title>incoai / splash</title>
@@ -21,19 +21,9 @@
     <description>A local inference engine for Apple silicon, built around the model.</description>
   </item>
   <item>
-    <title>villevu / UnhobbleX</title>
-    <link>https://github.com/villevu/UnhobbleX</link>
-    <description>Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.</description>
-  </item>
-  <item>
     <title>dmlc / xgboost</title>
     <link>https://github.com/dmlc/xgboost</link>
     <description>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
-  </item>
-  <item>
-    <title>ClickHouse / ClickHouse</title>
-    <link>https://github.com/ClickHouse/ClickHouse</link>
-    <description>ClickHouse® is a real-time analytics database management system</description>
   </item>
   <item>
     <title>jrouwe / JoltPhysics</title>
@@ -46,6 +36,26 @@
     <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
   </item>
   <item>
+    <title>villevu / UnhobbleX</title>
+    <link>https://github.com/villevu/UnhobbleX</link>
+    <description>Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.</description>
+  </item>
+  <item>
+    <title>ClickHouse / ClickHouse</title>
+    <link>https://github.com/ClickHouse/ClickHouse</link>
+    <description>ClickHouse® is a real-time analytics database management system</description>
+  </item>
+  <item>
+    <title>electron / electron</title>
+    <link>https://github.com/electron/electron</link>
+    <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
+  </item>
+  <item>
+    <title>mongodb / mongo</title>
+    <link>https://github.com/mongodb/mongo</link>
+    <description>The MongoDB Database</description>
+  </item>
+  <item>
     <title>0xShug0 / audio.cpp</title>
     <link>https://github.com/0xShug0/audio.cpp</link>
     <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
@@ -54,11 +64,6 @@
     <title>MariaDB / server</title>
     <link>https://github.com/MariaDB/server</link>
     <description>MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.</description>
-  </item>
-  <item>
-    <title>mongodb / mongo</title>
-    <link>https://github.com/mongodb/mongo</link>
-    <description>The MongoDB Database</description>
   </item>
   <item>
     <title>microsoft / onnxruntime</title>
@@ -71,14 +76,14 @@
     <description>Tesseract Open Source OCR Engine (main repository)</description>
   </item>
   <item>
-    <title>grpc / grpc</title>
-    <link>https://github.com/grpc/grpc</link>
-    <description>C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)</description>
-  </item>
-  <item>
     <title>official-stockfish / Stockfish</title>
     <link>https://github.com/official-stockfish/Stockfish</link>
     <description>A free and strong UCI chess engine</description>
+  </item>
+  <item>
+    <title>tensorflow / tensorflow</title>
+    <link>https://github.com/tensorflow/tensorflow</link>
+    <description>An Open Source Machine Learning Framework for Everyone</description>
   </item>
 </channel>
 </rss>

@@ -2,27 +2,27 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 27 Dec 2026 07:59:11 GMT",
+  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
   "items": [
+    {
+      "title": "ROCm / rocm-libraries",
+      "url": "https://github.com/ROCm/rocm-libraries",
+      "description": "super repo for rocm libraries",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 502,
+      "forks": 526,
+      "added_stars": "1 star today"
+    },
     {
       "title": "Rangi42 / polishedcrystal",
       "url": "https://github.com/Rangi42/polishedcrystal",
       "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1715,
-      "forks": 350,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "bitdump / BLHeli",
-      "url": "https://github.com/bitdump/BLHeli",
-      "description": "BLHeli for brushless ESC firmware",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 2253,
-      "forks": 1154,
-      "added_stars": "0 stars today"
+      "stars": 1720,
+      "forks": 349,
+      "added_stars": "3 stars today"
     },
     {
       "title": "z88dk / z88dk",
@@ -32,6 +32,26 @@
       "languageColor": "#6E4C13",
       "stars": 1172,
       "forks": 217,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "BLAKE3-team / BLAKE3",
+      "url": "https://github.com/BLAKE3-team/BLAKE3",
+      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 6593,
+      "forks": 510,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "86Box / roms",
+      "url": "https://github.com/86Box/roms",
+      "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 772,
+      "forks": 172,
       "added_stars": "0 stars today"
     },
     {
@@ -41,27 +61,17 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 1755,
-      "forks": 257,
+      "forks": 259,
       "added_stars": "0 stars today"
     },
     {
-      "title": "pret / pokecrystal",
-      "url": "https://github.com/pret/pokecrystal",
-      "description": "Disassembly of Pokémon Crystal",
+      "title": "fdemusso / OpenCarin",
+      "url": "https://github.com/fdemusso/OpenCarin",
+      "description": "Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 2584,
-      "forks": 1019,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "openhwfoundation / cva6",
-      "url": "https://github.com/openhwfoundation/cva6",
-      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 3267,
-      "forks": 1092,
+      "stars": 20,
+      "forks": 4,
       "added_stars": "0 stars today"
     },
     {
@@ -75,64 +85,14 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "briansmith / ring",
-      "url": "https://github.com/briansmith/ring",
-      "description": "An experiment.",
+      "title": "ROCm / MIOpen",
+      "url": "https://github.com/ROCm/MIOpen",
+      "description": "[DEPRECATED] Moved to ROCm/rocm-libraries repo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 4218,
-      "forks": 828,
+      "stars": 1196,
+      "forks": 269,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "JSsixtyfour / smashremix",
-      "url": "https://github.com/JSsixtyfour/smashremix",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 980,
-      "forks": 83,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "joaorb64 / smashremix-plus-extra",
-      "url": "https://github.com/joaorb64/smashremix-plus-extra",
-      "description": "Modding engine for Smash Remix",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 154,
-      "forks": 20,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "BLAKE3-team / BLAKE3",
-      "url": "https://github.com/BLAKE3-team/BLAKE3",
-      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 6591,
-      "forks": 510,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "apache / arrow-go",
-      "url": "https://github.com/apache/arrow-go",
-      "description": "Official Go implementation of Apache Arrow",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 435,
-      "forks": 220,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ebitengine / purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 4217,
-      "forks": 151,
-      "added_stars": "3 stars today"
     },
     {
       "title": "riscv-software-src / riscv-tests",
@@ -145,33 +105,33 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "86Box / roms",
-      "url": "https://github.com/86Box/roms",
-      "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
+      "title": "JSsixtyfour / smashremix",
+      "url": "https://github.com/JSsixtyfour/smashremix",
+      "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 771,
-      "forks": 172,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "pq-code-package / mlkem-native",
-      "url": "https://github.com/pq-code-package/mlkem-native",
-      "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 300,
-      "forks": 96,
+      "stars": 980,
+      "forks": 83,
       "added_stars": "0 stars today"
     },
     {
-      "title": "minio / minlz",
-      "url": "https://github.com/minio/minlz",
-      "description": "MinLZ is a LZ77 compressor, focused on realtime data compression",
+      "title": "openhwfoundation / cva6",
+      "url": "https://github.com/openhwfoundation/cva6",
+      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 199,
-      "forks": 23,
+      "stars": 3267,
+      "forks": 1094,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "joaorb64 / smashremix-plus-extra",
+      "url": "https://github.com/joaorb64/smashremix-plus-extra",
+      "description": "Modding engine for Smash Remix",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 154,
+      "forks": 20,
       "added_stars": "0 stars today"
     }
   ]

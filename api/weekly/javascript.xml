@@ -4,7 +4,12 @@
   <title>GitHub Javascript Languages Daily Trending</title>
   <description>Daily Trending of Javascript Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 27 Dec 2026 08:01:22 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
+  <item>
+    <title>HiveForensics-AI / knolo-core</title>
+    <link>https://github.com/HiveForensics-AI/knolo-core</link>
+    <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+  </item>
   <item>
     <title>mrdoob / three.js</title>
     <link>https://github.com/mrdoob/three.js</link>
@@ -26,24 +31,14 @@
     <description>A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &quot;loaders&quot;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.</description>
   </item>
   <item>
-    <title>chartjs / Chart.js</title>
-    <link>https://github.com/chartjs/Chart.js</link>
-    <description>Simple HTML5 Charts using the &lt;canvas&gt; tag</description>
-  </item>
-  <item>
-    <title>HiveForensics-AI / knolo-core</title>
-    <link>https://github.com/HiveForensics-AI/knolo-core</link>
-    <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
-  </item>
-  <item>
     <title>twbs / bootstrap</title>
     <link>https://github.com/twbs/bootstrap</link>
     <description>The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
   </item>
   <item>
-    <title>InukaAsith / TwinDesk</title>
-    <link>https://github.com/InukaAsith/TwinDesk</link>
-    <description>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.</description>
+    <title>chartjs / Chart.js</title>
+    <link>https://github.com/chartjs/Chart.js</link>
+    <description>Simple HTML5 Charts using the &lt;canvas&gt; tag</description>
   </item>
   <item>
     <title>greensock / GSAP</title>
@@ -51,14 +46,24 @@
     <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
   </item>
   <item>
-    <title>maboloshi / github-chinese</title>
-    <link>https://github.com/maboloshi/github-chinese</link>
-    <description>GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)</description>
+    <title>google-gemini / demolab</title>
+    <link>https://github.com/google-gemini/demolab</link>
+    <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
   </item>
   <item>
-    <title>openai / plugins</title>
-    <link>https://github.com/openai/plugins</link>
-    <description>OpenAI Plugins</description>
+    <title>InukaAsith / TwinDesk</title>
+    <link>https://github.com/InukaAsith/TwinDesk</link>
+    <description>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.</description>
+  </item>
+  <item>
+    <title>playcanvas / engine</title>
+    <link>https://github.com/playcanvas/engine</link>
+    <description>Open-source web graphics engine built on WebGPU and WebGL2</description>
+  </item>
+  <item>
+    <title>vercel / next.js</title>
+    <link>https://github.com/vercel/next.js</link>
+    <description>The React Framework</description>
   </item>
   <item>
     <title>eslint / eslint</title>
@@ -66,9 +71,9 @@
     <description>Find and fix problems in your JavaScript code.</description>
   </item>
   <item>
-    <title>nodejs / node</title>
-    <link>https://github.com/nodejs/node</link>
-    <description>Node.js JavaScript runtime ✨🐢🚀✨</description>
+    <title>fastify / fastify</title>
+    <link>https://github.com/fastify/fastify</link>
+    <description>Fast and low overhead web framework, for Node.js</description>
   </item>
   <item>
     <title>react / react</title>
@@ -76,14 +81,9 @@
     <description>The library for web and native user interfaces.</description>
   </item>
   <item>
-    <title>axios / axios</title>
-    <link>https://github.com/axios/axios</link>
-    <description>Promise based HTTP client for the browser and node.js</description>
-  </item>
-  <item>
-    <title>lodash / lodash</title>
-    <link>https://github.com/lodash/lodash</link>
-    <description>A modern JavaScript utility library delivering modularity, performance, &amp; extras.</description>
+    <title>maboloshi / github-chinese</title>
+    <link>https://github.com/maboloshi/github-chinese</link>
+    <description>GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)</description>
   </item>
 </channel>
 </rss>
