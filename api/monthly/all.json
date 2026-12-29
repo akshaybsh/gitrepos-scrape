@@ -2,17 +2,17 @@
   "title": "GitHub Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
     {
-      "title": "BaaRai / ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 55563,
-      "forks": 19876,
-      "added_stars": "31,941 stars this month"
+      "title": "BitterSecurity / Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 28971,
+      "forks": 5098,
+      "added_stars": "20,027 stars this month"
     },
     {
       "title": "jesdga95 / basalt",
@@ -20,9 +20,19 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 10602,
-      "forks": 1837,
-      "added_stars": "8,194 stars this month"
+      "stars": 10869,
+      "forks": 1884,
+      "added_stars": "8,430 stars this month"
+    },
+    {
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 57040,
+      "forks": 20432,
+      "added_stars": "32,080 stars this month"
     },
     {
       "title": "langbot-app / LangBot",
@@ -30,19 +40,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 27573,
-      "forks": 2597,
-      "added_stars": "8,307 stars this month"
-    },
-    {
-      "title": "p-e-w / heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 50139,
-      "forks": 11466,
-      "added_stars": "6,906 stars this month"
+      "stars": 27790,
+      "forks": 2620,
+      "added_stars": "8,515 stars this month"
     },
     {
       "title": "stablyai / orca",
@@ -50,9 +50,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 218505,
-      "forks": 14261,
-      "added_stars": "75,708 stars this month"
+      "stars": 221444,
+      "forks": 14435,
+      "added_stars": "76,969 stars this month"
     },
     {
       "title": "openai / plugins",
@@ -60,9 +60,19 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 13380,
-      "forks": 1550,
-      "added_stars": "5,056 stars this month"
+      "stars": 13500,
+      "forks": 1568,
+      "added_stars": "5,116 stars this month"
+    },
+    {
+      "title": "p-e-w / heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 50276,
+      "forks": 11544,
+      "added_stars": "6,892 stars this month"
     },
     {
       "title": "VoltAgent / awesome-design-md",
@@ -70,9 +80,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "all",
       "languageColor": null,
-      "stars": 147476,
-      "forks": 15694,
-      "added_stars": "18,300 stars this month"
+      "stars": 148269,
+      "forks": 15738,
+      "added_stars": "18,612 stars this month"
     },
     {
       "title": "google-gemini / gemini-skills",
@@ -80,9 +90,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8481,
-      "forks": 832,
-      "added_stars": "3,641 stars this month"
+      "stars": 8600,
+      "forks": 839,
+      "added_stars": "3,743 stars this month"
     },
     {
       "title": "mksglu / context-mode",
@@ -90,19 +100,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 44927,
-      "forks": 2960,
-      "added_stars": "10,519 stars this month"
-    },
-    {
-      "title": "MengTo / Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 14416,
-      "forks": 1482,
-      "added_stars": "5,889 stars this month"
+      "stars": 45103,
+      "forks": 2966,
+      "added_stars": "10,685 stars this month"
     },
     {
       "title": "ccch1mneyyy / dsh-Go",
@@ -110,19 +110,19 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": 82519,
-      "forks": 3431,
-      "added_stars": "50,250 stars this month"
+      "stars": 83974,
+      "forks": 3488,
+      "added_stars": "51,425 stars this month"
     },
     {
-      "title": "mvanhorn / last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88243,
-      "forks": 7846,
-      "added_stars": "12,262 stars this month"
+      "title": "MengTo / Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 14545,
+      "forks": 1487,
+      "added_stars": "5,983 stars this month"
     },
     {
       "title": "thesysdev / openui",
@@ -130,9 +130,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 27658,
-      "forks": 1801,
-      "added_stars": "11,767 stars this month"
+      "stars": 28266,
+      "forks": 1832,
+      "added_stars": "12,373 stars this month"
     },
     {
       "title": "wondelai / skills",
@@ -140,9 +140,29 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 4360,
-      "forks": 419,
-      "added_stars": "1,411 stars this month"
+      "stars": 4554,
+      "forks": 425,
+      "added_stars": "1,585 stars this month"
+    },
+    {
+      "title": "EL4CTEO / blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 8092,
+      "forks": 691,
+      "added_stars": "5,075 stars this month"
+    },
+    {
+      "title": "mvanhorn / last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 88569,
+      "forks": 7865,
+      "added_stars": "12,086 stars this month"
     },
     {
       "title": "cursor / plugins",
@@ -150,19 +170,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 28212,
-      "forks": 3086,
-      "added_stars": "8,280 stars this month"
-    },
-    {
-      "title": "unslothai / unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 85507,
-      "forks": 8032,
-      "added_stars": "5,318 stars this month"
+      "stars": 28582,
+      "forks": 3132,
+      "added_stars": "8,325 stars this month"
     },
     {
       "title": "shanraisshan / claude-code-best-practice",
@@ -170,9 +180,29 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": 76517,
-      "forks": 7379,
-      "added_stars": "7,088 stars this month"
+      "stars": 76787,
+      "forks": 7389,
+      "added_stars": "7,323 stars this month"
+    },
+    {
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 85663,
+      "forks": 8037,
+      "added_stars": "5,373 stars this month"
+    },
+    {
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 55853,
+      "forks": 7991,
+      "added_stars": "5,319 stars this month"
     },
     {
       "title": "jundot / omlx",
@@ -180,19 +210,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 26451,
-      "forks": 2555,
-      "added_stars": "2,458 stars this month"
-    },
-    {
-      "title": "sickn33 / agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 55565,
-      "forks": 7958,
-      "added_stars": "5,057 stars this month"
+      "stars": 26529,
+      "forks": 2567,
+      "added_stars": "2,503 stars this month"
     },
     {
       "title": "Wan-Video / Wan2.2",
@@ -200,19 +220,9 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 21162,
-      "forks": 3048,
-      "added_stars": "2,057 stars this month"
-    },
-    {
-      "title": "mrdoob / three.js",
-      "url": "https://github.com/mrdoob/three.js",
-      "description": "JavaScript 3D Library.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 123132,
-      "forks": 37573,
-      "added_stars": "3,584 stars this month"
+      "stars": 21364,
+      "forks": 3072,
+      "added_stars": "2,261 stars this month"
     }
   ]
 }

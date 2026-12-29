@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Daily Trending",
   "description": "Daily Trending of Clojure Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
       "title": "penpot / penpot",
@@ -10,9 +10,9 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 63851,
-      "forks": 4610,
-      "added_stars": "43 stars today"
+      "stars": 63899,
+      "forks": 4619,
+      "added_stars": "44 stars today"
     },
     {
       "title": "logseq / logseq",
@@ -20,9 +20,19 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 46108,
-      "forks": 2942,
-      "added_stars": "21 stars today"
+      "stars": 46116,
+      "forks": 2945,
+      "added_stars": "13 stars today"
+    },
+    {
+      "title": "xtdb / xtdb",
+      "url": "https://github.com/xtdb/xtdb",
+      "description": "An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": 3128,
+      "forks": 203,
+      "added_stars": "0 stars today"
     },
     {
       "title": "status-im / status-legacy",
@@ -35,54 +45,14 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "xtdb / xtdb",
-      "url": "https://github.com/xtdb/xtdb",
-      "description": "An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",
+      "title": "babashka / babashka",
+      "url": "https://github.com/babashka/babashka",
+      "description": "Native, fast starting Clojure interpreter for scripting",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 3128,
-      "forks": 203,
+      "stars": 4671,
+      "forks": 291,
       "added_stars": "1 star today"
-    },
-    {
-      "title": "editor-code-assistant / eca",
-      "url": "https://github.com/editor-code-assistant/eca",
-      "description": "Editor Code Assistant (ECA) - AI pair programming capabilities agnostic of editor",
-      "language": "Clojure",
-      "languageColor": "#db5855",
-      "stars": 1088,
-      "forks": 106,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "metabase / metabase",
-      "url": "https://github.com/metabase/metabase",
-      "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
-      "language": "Clojure",
-      "languageColor": "#db5855",
-      "stars": 51157,
-      "forks": 7182,
-      "added_stars": "18 stars today"
-    },
-    {
-      "title": "mtgred / netrunner",
-      "url": "https://github.com/mtgred/netrunner",
-      "description": "",
-      "language": "Clojure",
-      "languageColor": "#db5855",
-      "stars": 992,
-      "forks": 427,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "clj-kondo / clj-kondo",
-      "url": "https://github.com/clj-kondo/clj-kondo",
-      "description": "Static analyzer and linter for Clojure code that sparks joy",
-      "language": "Clojure",
-      "languageColor": "#db5855",
-      "stars": 1878,
-      "forks": 314,
-      "added_stars": "0 stars today"
     },
     {
       "title": "tonsky / FiraCode",
@@ -90,9 +60,29 @@
       "description": "Free monospaced font with programming ligatures",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": 82260,
-      "forks": 3189,
-      "added_stars": "6 stars today"
+      "stars": 82261,
+      "forks": 3188,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "metabase / metabase",
+      "url": "https://github.com/metabase/metabase",
+      "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": 51177,
+      "forks": 7183,
+      "added_stars": "22 stars today"
+    },
+    {
+      "title": "mtgred / netrunner",
+      "url": "https://github.com/mtgred/netrunner",
+      "description": "",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": 993,
+      "forks": 427,
+      "added_stars": "1 star today"
     }
   ]
 }

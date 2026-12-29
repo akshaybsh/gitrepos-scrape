@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
     {
       "title": "plausible / analytics",
@@ -10,9 +10,9 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30249,
-      "forks": 1991,
-      "added_stars": "370 stars this month"
+      "stars": 30262,
+      "forks": 1993,
+      "added_stars": "362 stars this month"
     },
     {
       "title": "elixir-lang / elixir",
@@ -20,9 +20,9 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 26841,
+      "stars": 26843,
       "forks": 3573,
-      "added_stars": "235 stars this month"
+      "added_stars": "220 stars this month"
     },
     {
       "title": "teslamate-org / teslamate",
@@ -30,29 +30,9 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9459,
-      "forks": 1064,
-      "added_stars": "150 stars this month"
-    },
-    {
-      "title": "livebook-dev / livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6124,
-      "forks": 551,
+      "stars": 9462,
+      "forks": 1066,
       "added_stars": "154 stars this month"
-    },
-    {
-      "title": "blockscout / blockscout",
-      "url": "https://github.com/blockscout/blockscout",
-      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 4802,
-      "forks": 3253,
-      "added_stars": "31 stars this month"
     },
     {
       "title": "tuist / tuist",
@@ -62,7 +42,27 @@
       "languageColor": "#8847B9",
       "stars": 5897,
       "forks": 792,
-      "added_stars": "40 stars this month"
+      "added_stars": "41 stars this month"
+    },
+    {
+      "title": "livebook-dev / livebook",
+      "url": "https://github.com/livebook-dev/livebook",
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 6134,
+      "forks": 552,
+      "added_stars": "159 stars this month"
+    },
+    {
+      "title": "blockscout / blockscout",
+      "url": "https://github.com/blockscout/blockscout",
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 4805,
+      "forks": 3251,
+      "added_stars": "33 stars this month"
     },
     {
       "title": "supabase / realtime",
@@ -71,18 +71,8 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 7713,
-      "forks": 503,
-      "added_stars": "26 stars this month"
-    },
-    {
-      "title": "phoenixframework / phoenix_live_view",
-      "url": "https://github.com/phoenixframework/phoenix_live_view",
-      "description": "Rich, real-time user experiences with server-rendered HTML",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6844,
-      "forks": 1080,
-      "added_stars": "14 stars this month"
+      "forks": 505,
+      "added_stars": "25 stars this month"
     },
     {
       "title": "elixir-lsp / elixir-ls",
@@ -95,6 +85,16 @@
       "added_stars": "9 stars this month"
     },
     {
+      "title": "elixir-ecto / ecto",
+      "url": "https://github.com/elixir-ecto/ecto",
+      "description": "A toolkit for data mapping and language integrated query.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 6516,
+      "forks": 1496,
+      "added_stars": "14 stars this month"
+    },
+    {
       "title": "elixir-lsp / elixir_sense",
       "url": "https://github.com/elixir-lsp/elixir_sense",
       "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
@@ -103,6 +103,16 @@
       "stars": 348,
       "forks": 47,
       "added_stars": "4 stars this month"
+    },
+    {
+      "title": "ash-project / ash",
+      "url": "https://github.com/ash-project/ash",
+      "description": "A declarative, extensible framework for building Elixir applications.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 2585,
+      "forks": 483,
+      "added_stars": "15 stars this month"
     },
     {
       "title": "kieraneglin / pinchflat",
@@ -115,24 +125,24 @@
       "added_stars": "59 stars this month"
     },
     {
-      "title": "elixir-ecto / ecto",
-      "url": "https://github.com/elixir-ecto/ecto",
-      "description": "A toolkit for data mapping and language integrated query.",
+      "title": "hexpm / hex",
+      "url": "https://github.com/hexpm/hex",
+      "description": "Package manager for the Erlang ecosystem.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6516,
-      "forks": 1494,
-      "added_stars": "14 stars this month"
+      "stars": 1089,
+      "forks": 217,
+      "added_stars": "5 stars this month"
     },
     {
-      "title": "ash-project / ash",
-      "url": "https://github.com/ash-project/ash",
-      "description": "A declarative, extensible framework for building Elixir applications.",
+      "title": "firezone / firezone",
+      "url": "https://github.com/firezone/firezone",
+      "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 2585,
-      "forks": 483,
-      "added_stars": "15 stars this month"
+      "stars": 9233,
+      "forks": 473,
+      "added_stars": "48 stars this month"
     }
   ]
 }

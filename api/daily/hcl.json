@@ -2,26 +2,16 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
-      "title": "semgrep / semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
+      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1345,
-      "forks": 659,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "sidpalas / devops-directive-terraform-course",
-      "url": "https://github.com/sidpalas/devops-directive-terraform-course",
-      "description": "Companion repo for complete Terraform course",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 1514,
-      "forks": 2500,
+      "stars": 2173,
+      "forks": 1307,
       "added_stars": "1 star today"
     },
     {
@@ -32,17 +22,17 @@
       "languageColor": "#844FBA",
       "stars": 710,
       "forks": 176,
-      "added_stars": "0 stars today"
+      "added_stars": "1 star today"
     },
     {
-      "title": "cloudposse / terraform-aws-iam-s3-user",
-      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
-      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
+      "title": "semgrep / semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 58,
-      "forks": 41,
-      "added_stars": "0 stars today"
+      "stars": 1347,
+      "forks": 661,
+      "added_stars": "1 star today"
     },
     {
       "title": "RaJiska / terraform-aws-fck-nat",
@@ -55,73 +45,33 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "cloudposse / terraform-aws-s3-bucket",
-      "url": "https://github.com/cloudposse/terraform-aws-s3-bucket",
-      "description": "Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 178,
-      "forks": 858,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "cloudposse / terraform-aws-s3-log-storage",
-      "url": "https://github.com/cloudposse/terraform-aws-s3-log-storage",
-      "description": "This module creates an S3 bucket suitable for receiving logs from other AWS services such as S3, CloudFront, and CloudTrail",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 121,
-      "forks": 109,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-eks",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
-      "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 5026,
-      "forks": 4421,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "hashicorp / agent-skills",
-      "url": "https://github.com/hashicorp/agent-skills",
-      "description": "A collection of Agent skills and Claude Code plugins for HashiCorp products.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 963,
-      "forks": 140,
-      "added_stars": "0 stars today"
-    },
-    {
       "title": "iam-veeramalla / ultimate-devops-project-aws",
       "url": "https://github.com/iam-veeramalla/ultimate-devops-project-aws",
       "description": "End to End DevOps project",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1008,
+      "stars": 1009,
       "forks": 2580,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-lb-http",
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb-http",
+      "description": "Creates a global HTTP load balancer for Compute Engine by using forwarding rules",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 353,
+      "forks": 395,
       "added_stars": "0 stars today"
     },
     {
-      "title": "terraform-google-modules / terraform-google-sql-db",
-      "url": "https://github.com/terraform-google-modules/terraform-google-sql-db",
-      "description": "Creates a Cloud SQL database instance",
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 296,
-      "forks": 491,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-kms",
-      "url": "https://github.com/terraform-google-modules/terraform-google-kms",
-      "description": "Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 64,
-      "forks": 111,
+      "stars": 322,
+      "forks": 117,
       "added_stars": "0 stars today"
     },
     {
@@ -133,16 +83,6 @@
       "stars": 241,
       "forks": 210,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
-      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
-      "description": "",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 626,
-      "forks": 965,
-      "added_stars": "1 star today"
     }
   ]
 }

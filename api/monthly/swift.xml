@@ -4,11 +4,16 @@
   <title>GitHub Swift Languages Daily Trending</title>
   <description>Daily Trending of Swift Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 28 Dec 2026 09:06:00 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 09:01:38 GMT</pubDate>
   <item>
     <title>swiftlang / swift</title>
     <link>https://github.com/swiftlang/swift</link>
     <description>The Swift Programming Language</description>
+  </item>
+  <item>
+    <title>TelegramMessenger / telegram-macos</title>
+    <link>https://github.com/TelegramMessenger/telegram-macos</link>
+    <description></description>
   </item>
   <item>
     <title>jaywcjlove / awesome-mac</title>
@@ -16,9 +21,9 @@
     <description> This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.</description>
   </item>
   <item>
-    <title>TelegramMessenger / telegram-macos</title>
-    <link>https://github.com/TelegramMessenger/telegram-macos</link>
-    <description></description>
+    <title>momenbasel / PureMac</title>
+    <link>https://github.com/momenbasel/PureMac</link>
+    <description>Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.</description>
   </item>
   <item>
     <title>seemoo-lab / openhaystack</title>
@@ -31,11 +36,6 @@
     <description>An iOS port of iLoader, but fully on-device on iOS 27</description>
   </item>
   <item>
-    <title>momenbasel / PureMac</title>
-    <link>https://github.com/momenbasel/PureMac</link>
-    <description>Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.</description>
-  </item>
-  <item>
     <title>TelegramMessenger / Telegram-iOS</title>
     <link>https://github.com/TelegramMessenger/Telegram-iOS</link>
     <description>Telegram-iOS</description>
@@ -44,11 +44,6 @@
     <title>apple / container</title>
     <link>https://github.com/apple/container</link>
     <description>A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.</description>
-  </item>
-  <item>
-    <title>yonaskolb / XcodeGen</title>
-    <link>https://github.com/yonaskolb/XcodeGen</link>
-    <description>A Swift command line tool for generating your Xcode project</description>
   </item>
   <item>
     <title>FluidInference / FluidAudio</title>
@@ -61,14 +56,29 @@
     <description>Run iOS apps without actually installing them!</description>
   </item>
   <item>
-    <title>rxhanson / Rectangle</title>
-    <link>https://github.com/rxhanson/Rectangle</link>
-    <description>Move and resize windows on macOS with keyboard shortcuts and snap areas</description>
+    <title>ProjectClash / Clash-Client</title>
+    <link>https://github.com/ProjectClash/Clash-Client</link>
+    <description>Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.</description>
+  </item>
+  <item>
+    <title>yonaskolb / XcodeGen</title>
+    <link>https://github.com/yonaskolb/XcodeGen</link>
+    <description>A Swift command line tool for generating your Xcode project</description>
   </item>
   <item>
     <title>apple / swift-nio</title>
     <link>https://github.com/apple/swift-nio</link>
     <description>Event-driven network application framework for high performance protocol servers &amp; clients, non-blocking.</description>
+  </item>
+  <item>
+    <title>rxhanson / Rectangle</title>
+    <link>https://github.com/rxhanson/Rectangle</link>
+    <description>Move and resize windows on macOS with keyboard shortcuts and snap areas</description>
+  </item>
+  <item>
+    <title>xtool-org / xtool</title>
+    <link>https://github.com/xtool-org/xtool</link>
+    <description>Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.</description>
   </item>
   <item>
     <title>DataDog / dd-sdk-ios</title>
@@ -79,11 +89,6 @@
     <title>osaurus-ai / osaurus</title>
     <link>https://github.com/osaurus-ai/osaurus</link>
     <description>Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.</description>
-  </item>
-  <item>
-    <title>kaishi00 / hermes-conduit</title>
-    <link>https://github.com/kaishi00/hermes-conduit</link>
-    <description>Conduit — native SwiftUI iOS client for Hermes Agent</description>
   </item>
 </channel>
 </rss>

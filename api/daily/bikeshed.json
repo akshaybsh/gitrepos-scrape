@@ -2,8 +2,18 @@
   "title": "GitHub Bikeshed Languages Daily Trending",
   "description": "Daily Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
+    {
+      "title": "immersive-web / webxr",
+      "url": "https://github.com/immersive-web/webxr",
+      "description": "Repository for the WebXR Device API Specification.",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 3172,
+      "forks": 430,
+      "added_stars": "0 stars today"
+    },
     {
       "title": "w3c / webappsec-permissions-policy",
       "url": "https://github.com/w3c/webappsec-permissions-policy",
@@ -11,8 +21,28 @@
       "language": "Bikeshed",
       "languageColor": "#5562ac",
       "stars": 432,
-      "forks": 183,
+      "forks": 184,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "WebAudio / web-audio-api",
+      "url": "https://github.com/WebAudio/web-audio-api",
+      "description": "The Web Audio API v1.1, developed by the W3C Audio WG",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 1142,
+      "forks": 182,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "w3c / webauthn",
+      "url": "https://github.com/w3c/webauthn",
+      "description": "Web Authentication: An API for accessing Public Key Credentials",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 1500,
+      "forks": 313,
+      "added_stars": "1 star today"
     },
     {
       "title": "webmachinelearning / webmcp",
@@ -20,9 +50,19 @@
       "description": "🤖 WebMCP",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": 5204,
+      "stars": 5206,
       "forks": 365,
       "added_stars": "3 stars today"
+    },
+    {
+      "title": "gpuweb / gpuweb",
+      "url": "https://github.com/gpuweb/gpuweb",
+      "description": "Where the GPU for the Web work happens!",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 5567,
+      "forks": 394,
+      "added_stars": "1 star today"
     }
   ]
 }

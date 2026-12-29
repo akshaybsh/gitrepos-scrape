@@ -2,8 +2,18 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
+    {
+      "title": "plotly / plotly.R",
+      "url": "https://github.com/plotly/plotly.R",
+      "description": "An interactive graphing library for R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 2682,
+      "forks": 642,
+      "added_stars": "0 stars this week"
+    },
     {
       "title": "sparklyr / sparklyr",
       "url": "https://github.com/sparklyr/sparklyr",
@@ -21,8 +31,8 @@
       "language": "R",
       "languageColor": "#198CE7",
       "stars": 3932,
-      "forks": 1068,
-      "added_stars": "1 star this week"
+      "forks": 1070,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "rstudio / shiny",
@@ -30,19 +40,9 @@
       "description": "Easy interactive web applications with R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 5710,
+      "stars": 5712,
       "forks": 1894,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "PecanProject / pecan",
-      "url": "https://github.com/PecanProject/pecan",
-      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 259,
-      "forks": 354,
-      "added_stars": "0 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "benjjneb / dada2",
@@ -55,13 +55,13 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "r-spatial / sf",
-      "url": "https://github.com/r-spatial/sf",
-      "description": "Simple Features for R",
+      "title": "PecanProject / pecan",
+      "url": "https://github.com/PecanProject/pecan",
+      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 1460,
-      "forks": 314,
+      "stars": 259,
+      "forks": 356,
       "added_stars": "0 stars this week"
     },
     {
@@ -73,6 +73,16 @@
       "stars": 2832,
       "forks": 1003,
       "added_stars": "3 stars this week"
+    },
+    {
+      "title": "r-spatial / sf",
+      "url": "https://github.com/r-spatial/sf",
+      "description": "Simple Features for R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 1459,
+      "forks": 313,
+      "added_stars": "0 stars this week"
     }
   ]
 }

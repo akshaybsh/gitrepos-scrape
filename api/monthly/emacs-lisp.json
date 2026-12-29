@@ -2,8 +2,28 @@
   "title": "GitHub Emacs-lisp Languages Daily Trending",
   "description": "Daily Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
+    {
+      "title": "emacs-lsp / lsp-mode",
+      "url": "https://github.com/emacs-lsp/lsp-mode",
+      "description": "Emacs client/library for the Language Server Protocol",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 5143,
+      "forks": 990,
+      "added_stars": "10 stars this month"
+    },
+    {
+      "title": "syl20bnr / spacemacs",
+      "url": "https://github.com/syl20bnr/spacemacs",
+      "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 24560,
+      "forks": 4802,
+      "added_stars": "21 stars this month"
+    },
     {
       "title": "melpa / melpa",
       "url": "https://github.com/melpa/melpa",
@@ -15,24 +35,14 @@
       "added_stars": "11 stars this month"
     },
     {
-      "title": "emacs-lsp / lsp-mode",
-      "url": "https://github.com/emacs-lsp/lsp-mode",
-      "description": "Emacs client/library for the Language Server Protocol",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 5143,
-      "forks": 991,
-      "added_stars": "10 stars this month"
-    },
-    {
       "title": "google / styleguide",
       "url": "https://github.com/google/styleguide",
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 39996,
-      "forks": 12898,
-      "added_stars": "159 stars this month"
+      "stars": 40000,
+      "forks": 12896,
+      "added_stars": "155 stars this month"
     },
     {
       "title": "doomemacs / core",
@@ -40,19 +50,9 @@
       "description": "An Emacs framework for the stubborn martian hacker",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 22882,
-      "forks": 3131,
+      "stars": 22887,
+      "forks": 3132,
       "added_stars": "70 stars this month"
-    },
-    {
-      "title": "xenodium / agent-shell",
-      "url": "https://github.com/xenodium/agent-shell",
-      "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 2194,
-      "forks": 285,
-      "added_stars": "88 stars this month"
     },
     {
       "title": "google-coral / coralnpu",
@@ -61,8 +61,18 @@
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
       "stars": 2787,
-      "forks": 402,
-      "added_stars": "65 stars this month"
+      "forks": 403,
+      "added_stars": "64 stars this month"
+    },
+    {
+      "title": "xenodium / agent-shell",
+      "url": "https://github.com/xenodium/agent-shell",
+      "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 2202,
+      "forks": 285,
+      "added_stars": "93 stars this month"
     },
     {
       "title": "clojure-emacs / cider",
@@ -75,23 +85,13 @@
       "added_stars": "7 stars this month"
     },
     {
-      "title": "syl20bnr / spacemacs",
-      "url": "https://github.com/syl20bnr/spacemacs",
-      "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 24559,
-      "forks": 4803,
-      "added_stars": "20 stars this month"
-    },
-    {
       "title": "emacs-mirror / emacs",
       "url": "https://github.com/emacs-mirror/emacs",
       "description": "Mirror of GNU Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 5282,
-      "forks": 1435,
+      "stars": 5284,
+      "forks": 1437,
       "added_stars": "34 stars this month"
     }
   ]

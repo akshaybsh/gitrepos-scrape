@@ -2,18 +2,8 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
-    {
-      "title": "openwrt / packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4699,
-      "forks": 4089,
-      "added_stars": "0 stars today"
-    },
     {
       "title": "mozilla / addons",
       "url": "https://github.com/mozilla/addons",
@@ -25,14 +15,14 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "motioneye-project / motioneyeos",
-      "url": "https://github.com/motioneye-project/motioneyeos",
-      "description": "A Video Surveillance OS For Single-board Computers",
+      "title": "HaveAGitGat / Tdarr",
+      "url": "https://github.com/HaveAGitGat/Tdarr",
+      "description": "Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux & Docker)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 8214,
-      "forks": 911,
-      "added_stars": "0 stars today"
+      "stars": 4458,
+      "forks": 125,
+      "added_stars": "3 stars today"
     },
     {
       "title": "obophenotype / human-phenotype-ontology",
@@ -42,16 +32,6 @@
       "languageColor": "#427819",
       "stars": 393,
       "forks": 76,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "open-telemetry / opentelemetry-proto",
-      "url": "https://github.com/open-telemetry/opentelemetry-proto",
-      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 837,
-      "forks": 332,
       "added_stars": "0 stars today"
     },
     {
@@ -70,28 +50,38 @@
       "description": "Just enough OS for KODI",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 2916,
+      "stars": 2917,
       "forks": 1238,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "mindsdb / mindshub",
-      "url": "https://github.com/mindsdb/mindshub",
-      "description": "The unified workspace where open-source models get things done for you.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 39924,
-      "forks": 6220,
       "added_stars": "1 star today"
     },
     {
-      "title": "SynoCommunity / spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "title": "open-telemetry / opentelemetry-proto",
+      "url": "https://github.com/open-telemetry/opentelemetry-proto",
+      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 3242,
-      "forks": 1300,
+      "stars": 838,
+      "forks": 332,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "duhow / xiaoai-patch",
+      "url": "https://github.com/duhow/xiaoai-patch",
+      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 822,
+      "forks": 89,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "motioneye-project / motioneyeos",
+      "url": "https://github.com/motioneye-project/motioneyeos",
+      "description": "A Video Surveillance OS For Single-board Computers",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 8213,
+      "forks": 911,
       "added_stars": "0 stars today"
     },
     {
@@ -100,8 +90,8 @@
       "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1718,
-      "forks": 451,
+      "stars": 1719,
+      "forks": 452,
       "added_stars": "1 star today"
     },
     {
@@ -112,7 +102,37 @@
       "languageColor": "#427819",
       "stars": 2604,
       "forks": 362,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "ashishb / android-security-awesome",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "description": "A collection of android security related resources",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 9946,
+      "forks": 1613,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "mindsdb / mindshub",
+      "url": "https://github.com/mindsdb/mindshub",
+      "description": "The unified workspace where open-source models get things done for you.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 39926,
+      "forks": 6221,
       "added_stars": "1 star today"
+    },
+    {
+      "title": "libretro-thumbnails / libretro-thumbnails",
+      "url": "https://github.com/libretro-thumbnails/libretro-thumbnails",
+      "description": "Thumbnails for RetroArch",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1001,
+      "forks": 131,
+      "added_stars": "4 stars today"
     },
     {
       "title": "archtaurus / RetroPieBIOS",
@@ -125,44 +145,24 @@
       "added_stars": "1 star today"
     },
     {
-      "title": "geneontology / go-ontology",
-      "url": "https://github.com/geneontology/go-ontology",
-      "description": "Source ontology files for the Gene Ontology",
+      "title": "golang-standards / project-layout",
+      "url": "https://github.com/golang-standards/project-layout",
+      "description": "Standard Go Project Layout",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 259,
-      "forks": 48,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "HaveAGitGat / Tdarr",
-      "url": "https://github.com/HaveAGitGat/Tdarr",
-      "description": "Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux & Docker)",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4453,
-      "forks": 125,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "adriannovegil / awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 757,
-      "forks": 322,
+      "stars": 56767,
+      "forks": 5391,
       "added_stars": "0 stars today"
     },
     {
-      "title": "awesome-selfhosted / awesome-selfhosted-data",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "description": "machine-readable data for https://awesome-selfhosted.net",
+      "title": "theos / theos",
+      "url": "https://github.com/theos/theos",
+      "description": "A cross-platform suite of tools for building and deploying software for iOS and other platforms.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1296,
-      "forks": 1628,
-      "added_stars": "2 stars today"
+      "stars": 4980,
+      "forks": 1151,
+      "added_stars": "3 stars today"
     },
     {
       "title": "freebsd / freebsd-ports",
@@ -172,6 +172,16 @@
       "languageColor": "#427819",
       "stars": 1248,
       "forks": 921,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4699,
+      "forks": 4090,
       "added_stars": "0 stars today"
     }
   ]

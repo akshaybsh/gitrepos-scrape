@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
     {
       "title": "neovim / neovim",
@@ -10,9 +10,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104625,
-      "forks": 7414,
-      "added_stars": "1,533 stars this month"
+      "stars": 104642,
+      "forks": 7420,
+      "added_stars": "1,504 stars this month"
     },
     {
       "title": "vim / vim",
@@ -20,9 +20,9 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41626,
+      "stars": 41640,
       "forks": 6273,
-      "added_stars": "534 stars this month"
+      "added_stars": "526 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -40,9 +40,9 @@
       "description": "🌺 Minimalist Vim Plugin Manager",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 35785,
+      "stars": 35787,
       "forks": 1928,
-      "added_stars": "41 stars this month"
+      "added_stars": "40 stars this month"
     },
     {
       "title": "tpope / vim-fugitive",
@@ -50,9 +50,9 @@
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 21825,
-      "forks": 1090,
-      "added_stars": "18 stars this month"
+      "stars": 21826,
+      "forks": 1091,
+      "added_stars": "17 stars this month"
     },
     {
       "title": "vim-test / vim-test",
@@ -70,9 +70,9 @@
       "description": "Go development plugin for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 16221,
+      "stars": 16222,
       "forks": 1419,
-      "added_stars": "18 stars this month"
+      "added_stars": "20 stars this month"
     },
     {
       "title": "dense-analysis / ale",
@@ -81,68 +81,8 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 14026,
-      "forks": 1495,
+      "forks": 1497,
       "added_stars": "14 stars this month"
-    },
-    {
-      "title": "junegunn / fzf.vim",
-      "url": "https://github.com/junegunn/fzf.vim",
-      "description": "fzf ❤️ vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 10288,
-      "forks": 607,
-      "added_stars": "13 stars this month"
-    },
-    {
-      "title": "vim-airline / vim-airline",
-      "url": "https://github.com/vim-airline/vim-airline",
-      "description": "lean & mean status/tabline for vim that's light as air",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 17951,
-      "forks": 1101,
-      "added_stars": "12 stars this month"
-    },
-    {
-      "title": "tpope / vim-surround",
-      "url": "https://github.com/tpope/vim-surround",
-      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 14106,
-      "forks": 452,
-      "added_stars": "17 stars this month"
-    },
-    {
-      "title": "tpope / vim-repeat",
-      "url": "https://github.com/tpope/vim-repeat",
-      "description": "repeat.vim: enable repeating supported plugin maps with \".\"",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2716,
-      "forks": 86,
-      "added_stars": "3 stars this month"
-    },
-    {
-      "title": "preservim / nerdtree",
-      "url": "https://github.com/preservim/nerdtree",
-      "description": "A tree explorer plugin for vim.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 20090,
-      "forks": 1433,
-      "added_stars": "15 stars this month"
-    },
-    {
-      "title": "github / copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11735,
-      "forks": 857,
-      "added_stars": "27 stars this month"
     },
     {
       "title": "mbbill / undotree",
@@ -155,14 +95,64 @@
       "added_stars": "8 stars this month"
     },
     {
-      "title": "tpope / vim-dadbod",
-      "url": "https://github.com/tpope/vim-dadbod",
-      "description": "dadbod.vim: Modern database interface for Vim",
+      "title": "junegunn / fzf.vim",
+      "url": "https://github.com/junegunn/fzf.vim",
+      "description": "fzf ❤️ vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 4470,
-      "forks": 166,
-      "added_stars": "13 stars this month"
+      "stars": 10288,
+      "forks": 607,
+      "added_stars": "12 stars this month"
+    },
+    {
+      "title": "tpope / vim-surround",
+      "url": "https://github.com/tpope/vim-surround",
+      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14107,
+      "forks": 452,
+      "added_stars": "18 stars this month"
+    },
+    {
+      "title": "tpope / vim-repeat",
+      "url": "https://github.com/tpope/vim-repeat",
+      "description": "repeat.vim: enable repeating supported plugin maps with \".\"",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 2716,
+      "forks": 86,
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "vim-airline / vim-airline",
+      "url": "https://github.com/vim-airline/vim-airline",
+      "description": "lean & mean status/tabline for vim that's light as air",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 17951,
+      "forks": 1101,
+      "added_stars": "12 stars this month"
+    },
+    {
+      "title": "github / copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 11736,
+      "forks": 858,
+      "added_stars": "28 stars this month"
+    },
+    {
+      "title": "preservim / nerdtree",
+      "url": "https://github.com/preservim/nerdtree",
+      "description": "A tree explorer plugin for vim.",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 20091,
+      "forks": 1433,
+      "added_stars": "17 stars this month"
     },
     {
       "title": "morhetz / gruvbox",
@@ -170,9 +160,19 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 15878,
+      "stars": 15881,
       "forks": 1118,
-      "added_stars": "62 stars this month"
+      "added_stars": "63 stars this month"
+    },
+    {
+      "title": "tpope / vim-dadbod",
+      "url": "https://github.com/tpope/vim-dadbod",
+      "description": "dadbod.vim: Modern database interface for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 4470,
+      "forks": 166,
+      "added_stars": "12 stars this month"
     },
     {
       "title": "jbranchaud / til",
@@ -182,7 +182,7 @@
       "languageColor": "#199f4b",
       "stars": 14183,
       "forks": 746,
-      "added_stars": "28 stars this month"
+      "added_stars": "26 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-completion",
@@ -193,6 +193,16 @@
       "stars": 801,
       "forks": 43,
       "added_stars": "2 stars this month"
+    },
+    {
+      "title": "derekhe / msfs2020-map-enhancement",
+      "url": "https://github.com/derekhe/msfs2020-map-enhancement",
+      "description": "MSFS2020 Map Enhancement",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 367,
+      "forks": 44,
+      "added_stars": "5 stars this month"
     }
   ]
 }

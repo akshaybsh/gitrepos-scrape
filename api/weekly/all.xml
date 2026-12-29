@@ -4,31 +4,16 @@
   <title>GitHub Daily Trending</title>
   <description>Daily Trending of All Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 28 Dec 2026 09:02:46 GMT</pubDate>
-  <item>
-    <title>google / GNM</title>
-    <link>https://github.com/google/GNM</link>
-    <description>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
-  </item>
-  <item>
-    <title>openhackai / OpenHack</title>
-    <link>https://github.com/openhackai/OpenHack</link>
-    <description>The #1 Open Source Pentest Harness</description>
-  </item>
-  <item>
-    <title>Leonxlnx / cinetic</title>
-    <link>https://github.com/Leonxlnx/cinetic</link>
-    <description>Cinematic launch films and motion design from code, directed by your coding agent.</description>
-  </item>
+  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
   <item>
     <title>Thysrael / Horizon</title>
     <link>https://github.com/Thysrael/Horizon</link>
     <description>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
   </item>
   <item>
-    <title>deepseek-ai / 3FS</title>
-    <link>https://github.com/deepseek-ai/3FS</link>
-    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+    <title>google / GNM</title>
+    <link>https://github.com/google/GNM</link>
+    <description>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
   </item>
   <item>
     <title>kalil0321 / reverse-api-engineer</title>
@@ -36,14 +21,24 @@
     <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
   </item>
   <item>
+    <title>Leonxlnx / cinetic</title>
+    <link>https://github.com/Leonxlnx/cinetic</link>
+    <description>Cinematic launch films and motion design from code, directed by your coding agent.</description>
+  </item>
+  <item>
+    <title>deepseek-ai / 3FS</title>
+    <link>https://github.com/deepseek-ai/3FS</link>
+    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+  </item>
+  <item>
+    <title>openhackai / OpenHack</title>
+    <link>https://github.com/openhackai/OpenHack</link>
+    <description>The #1 Open Source Pentest Harness</description>
+  </item>
+  <item>
     <title>fastrepl / anarlog</title>
     <link>https://github.com/fastrepl/anarlog</link>
     <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-  </item>
-  <item>
-    <title>sickn33 / agentic-awesome-skills</title>
-    <link>https://github.com/sickn33/agentic-awesome-skills</link>
-    <description>4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
   </item>
   <item>
     <title>HKUDS / Vibe-Trading</title>
@@ -51,14 +46,34 @@
     <description>&quot;Vibe-Trading: Your Personal Trading Agent&quot;</description>
   </item>
   <item>
+    <title>hacksider / Deep-Live-Cam</title>
+    <link>https://github.com/hacksider/Deep-Live-Cam</link>
+    <description>real time face swap and one-click video deepfake with only a single image</description>
+  </item>
+  <item>
     <title>mlflow / mlflow</title>
     <link>https://github.com/mlflow/mlflow</link>
     <description>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
   </item>
   <item>
-    <title>hacksider / Deep-Live-Cam</title>
-    <link>https://github.com/hacksider/Deep-Live-Cam</link>
-    <description>real time face swap and one-click video deepfake with only a single image</description>
+    <title>0x0funky / agent-sprite-forge</title>
+    <link>https://github.com/0x0funky/agent-sprite-forge</link>
+    <description>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+  </item>
+  <item>
+    <title>Jakubantalik / transitions.dev</title>
+    <link>https://github.com/Jakubantalik/transitions.dev</link>
+    <description>UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.</description>
+  </item>
+  <item>
+    <title>nextlevelbuilder / ui-ux-pro-max-skill</title>
+    <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+    <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+  </item>
+  <item>
+    <title>sickn33 / agentic-awesome-skills</title>
+    <link>https://github.com/sickn33/agentic-awesome-skills</link>
+    <description>4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
   </item>
   <item>
     <title>NVIDIA / garak</title>
@@ -66,19 +81,14 @@
     <description>the LLM vulnerability scanner</description>
   </item>
   <item>
-    <title>immich-app / immich</title>
-    <link>https://github.com/immich-app/immich</link>
-    <description>High performance self-hosted photo and video management solution.</description>
+    <title>Gamer92000 / echo-dot-assist</title>
+    <link>https://github.com/Gamer92000/echo-dot-assist</link>
+    <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
   </item>
   <item>
     <title>Ray-lea / Argus</title>
     <link>https://github.com/Ray-lea/Argus</link>
     <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-  </item>
-  <item>
-    <title>Jakubantalik / transitions.dev</title>
-    <link>https://github.com/Jakubantalik/transitions.dev</link>
-    <description>UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.</description>
   </item>
 </channel>
 </rss>

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
     {
       "title": "Gamer92000 / echo-dot-assist",
@@ -10,19 +10,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4261,
-      "forks": 387,
-      "added_stars": "1,523 stars this week"
-    },
-    {
-      "title": "ESPARGOS / esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2146,
-      "forks": 327,
-      "added_stars": "406 stars this week"
+      "stars": 4440,
+      "forks": 396,
+      "added_stars": "1,556 stars this week"
     },
     {
       "title": "darktable-org / darktable",
@@ -30,9 +20,19 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 13862,
-      "forks": 1574,
-      "added_stars": "187 stars this week"
+      "stars": 13872,
+      "forks": 1577,
+      "added_stars": "176 stars this week"
+    },
+    {
+      "title": "ESPARGOS / esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 2206,
+      "forks": 339,
+      "added_stars": "359 stars this week"
     },
     {
       "title": "antirez / ds4",
@@ -40,9 +40,9 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 25347,
-      "forks": 2487,
-      "added_stars": "328 stars this week"
+      "stars": 25358,
+      "forks": 2485,
+      "added_stars": "190 stars this week"
     },
     {
       "title": "valkey-io / valkey",
@@ -50,29 +50,9 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 28181,
-      "forks": 1632,
+      "stars": 28189,
+      "forks": 1639,
       "added_stars": "94 stars this week"
-    },
-    {
-      "title": "openwrt / openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 29935,
-      "forks": 13825,
-      "added_stars": "189 stars this week"
-    },
-    {
-      "title": "tmux / tmux",
-      "url": "https://github.com/tmux/tmux",
-      "description": "tmux source code",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 51058,
-      "forks": 3138,
-      "added_stars": "200 stars this week"
     },
     {
       "title": "microsoft / PowerToys",
@@ -80,29 +60,59 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 143135,
-      "forks": 8808,
-      "added_stars": "586 stars this week"
+      "stars": 143205,
+      "forks": 8812,
+      "added_stars": "608 stars this week"
     },
     {
-      "title": "PureDarwin / PureDarwin",
-      "url": "https://github.com/PureDarwin/PureDarwin",
-      "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
+      "title": "openwrt / openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 3599,
-      "forks": 313,
-      "added_stars": "129 stars this week"
+      "stars": 29949,
+      "forks": 13846,
+      "added_stars": "175 stars this week"
     },
     {
-      "title": "betaflight / betaflight",
-      "url": "https://github.com/betaflight/betaflight",
-      "description": "Open Source Flight Controller Firmware",
+      "title": "tmux / tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 11981,
-      "forks": 4251,
-      "added_stars": "53 stars this week"
+      "stars": 51084,
+      "forks": 3138,
+      "added_stars": "206 stars this week"
+    },
+    {
+      "title": "apache / nuttx",
+      "url": "https://github.com/apache/nuttx",
+      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4190,
+      "forks": 1862,
+      "added_stars": "12 stars this week"
+    },
+    {
+      "title": "Dr-TSNG / ZygiskNext",
+      "url": "https://github.com/Dr-TSNG/ZygiskNext",
+      "description": "Standalone implementation of Zygisk",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 11868,
+      "forks": 653,
+      "added_stars": "230 stars this week"
+    },
+    {
+      "title": "opa334 / Dopamine",
+      "url": "https://github.com/opa334/Dopamine",
+      "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 7762,
+      "forks": 6644,
+      "added_stars": "100 stars this week"
     },
     {
       "title": "libuv / libuv",
@@ -110,49 +120,19 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 27417,
-      "forks": 4064,
-      "added_stars": "29 stars this week"
+      "stars": 27421,
+      "forks": 4066,
+      "added_stars": "27 stars this week"
     },
     {
-      "title": "veracrypt / VeraCrypt",
-      "url": "https://github.com/veracrypt/VeraCrypt",
-      "description": "Disk encryption with strong security based on TrueCrypt",
+      "title": "betaflight / betaflight",
+      "url": "https://github.com/betaflight/betaflight",
+      "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 12498,
-      "forks": 1449,
-      "added_stars": "102 stars this week"
-    },
-    {
-      "title": "HandBrake / HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 25608,
-      "forks": 1812,
-      "added_stars": "164 stars this week"
-    },
-    {
-      "title": "containers / bubblewrap",
-      "url": "https://github.com/containers/bubblewrap",
-      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 10132,
-      "forks": 445,
-      "added_stars": "164 stars this week"
-    },
-    {
-      "title": "php / php-src",
-      "url": "https://github.com/php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 42069,
-      "forks": 8593,
-      "added_stars": "59 stars this week"
+      "stars": 11990,
+      "forks": 4257,
+      "added_stars": "58 stars this week"
     }
   ]
 }

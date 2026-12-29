@@ -4,7 +4,7 @@
   <title>GitHub Lua Languages Daily Trending</title>
   <description>Daily Trending of Lua Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 28 Dec 2026 09:06:00 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 09:01:38 GMT</pubDate>
   <item>
     <title>Flowseal / zapret-discord-youtube</title>
     <link>https://github.com/Flowseal/zapret-discord-youtube</link>
@@ -26,11 +26,6 @@
     <description>💤 A modern plugin manager for Neovim</description>
   </item>
   <item>
-    <title>folke / tokyonight.nvim</title>
-    <link>https://github.com/folke/tokyonight.nvim</link>
-    <description>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.</description>
-  </item>
-  <item>
     <title>PathOfBuildingCommunity / PathOfBuilding-PoE2</title>
     <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
     <description></description>
@@ -41,9 +36,14 @@
     <description>Quickstart configs for Nvim LSP</description>
   </item>
   <item>
-    <title>lewis6991 / gitsigns.nvim</title>
-    <link>https://github.com/lewis6991/gitsigns.nvim</link>
-    <description>Git integration for buffers</description>
+    <title>folke / tokyonight.nvim</title>
+    <link>https://github.com/folke/tokyonight.nvim</link>
+    <description>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.</description>
+  </item>
+  <item>
+    <title>Kong / kong</title>
+    <link>https://github.com/Kong/kong</link>
+    <description>🦍 The API and AI Gateway</description>
   </item>
   <item>
     <title>folke / snacks.nvim</title>
@@ -54,6 +54,11 @@
     <title>nvim-treesitter / nvim-treesitter</title>
     <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
     <description>Nvim Treesitter configurations and abstraction layer</description>
+  </item>
+  <item>
+    <title>lewis6991 / gitsigns.nvim</title>
+    <link>https://github.com/lewis6991/gitsigns.nvim</link>
+    <description>Git integration for buffers</description>
   </item>
   <item>
     <title>stevearc / oil.nvim</title>
@@ -81,9 +86,14 @@
     <description>Find, Filter, Preview, Pick. All lua, all the time.</description>
   </item>
   <item>
-    <title>mason-org / mason.nvim</title>
-    <link>https://github.com/mason-org/mason.nvim</link>
-    <description>Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.</description>
+    <title>apache / apisix</title>
+    <link>https://github.com/apache/apisix</link>
+    <description>The Cloud-Native API Gateway and AI Gateway</description>
+  </item>
+  <item>
+    <title>obsidian-nvim / obsidian.nvim</title>
+    <link>https://github.com/obsidian-nvim/obsidian.nvim</link>
+    <description>Obsidian 🤝 Neovim (actively maintained version)</description>
   </item>
   <item>
     <title>rittermod / FS25_RealisticLivestockRM</title>
@@ -91,24 +101,24 @@
     <description>FS25_RealisticLivestock - Ritter version</description>
   </item>
   <item>
+    <title>mason-org / mason.nvim</title>
+    <link>https://github.com/mason-org/mason.nvim</link>
+    <description>Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.</description>
+  </item>
+  <item>
     <title>MeanderingProgrammer / render-markdown.nvim</title>
     <link>https://github.com/MeanderingProgrammer/render-markdown.nvim</link>
     <description>Improve viewing Markdown in Neovim</description>
   </item>
   <item>
-    <title>Kong / kong</title>
-    <link>https://github.com/Kong/kong</link>
-    <description>🦍 The API and AI Gateway</description>
+    <title>nvim-neo-tree / neo-tree.nvim</title>
+    <link>https://github.com/nvim-neo-tree/neo-tree.nvim</link>
+    <description>Neovim plugin to manage the file system and other tree like structures.</description>
   </item>
   <item>
     <title>folke / trouble.nvim</title>
     <link>https://github.com/folke/trouble.nvim</link>
     <description>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.</description>
-  </item>
-  <item>
-    <title>stevearc / conform.nvim</title>
-    <link>https://github.com/stevearc/conform.nvim</link>
-    <description>Lightweight yet powerful formatter plugin for Neovim</description>
   </item>
 </channel>
 </rss>

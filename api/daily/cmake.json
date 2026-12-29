@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Daily Trending",
   "description": "Daily Trending of Cmake Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
       "title": "microsoft / vcpkg",
@@ -10,18 +10,28 @@
       "description": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": 27691,
-      "forks": 7878,
-      "added_stars": "2 stars today"
+      "stars": 27697,
+      "forks": 7879,
+      "added_stars": "6 stars today"
     },
     {
-      "title": "steinbergmedia / vst3sdk",
-      "url": "https://github.com/steinbergmedia/vst3sdk",
-      "description": "VST 3 Plug-In SDK",
+      "title": "KiCad / kicad-symbols",
+      "url": "https://github.com/KiCad/kicad-symbols",
+      "description": "Official KiCad schematic symbol libraries for Kicad 5",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": 2433,
-      "forks": 241,
+      "stars": 773,
+      "forks": 723,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "KiCad / kicad-footprints",
+      "url": "https://github.com/KiCad/kicad-footprints",
+      "description": "Official KiCad Footprint Libraries for Kicad version 5",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": 696,
+      "forks": 704,
       "added_stars": "1 star today"
     },
     {
@@ -32,6 +42,26 @@
       "languageColor": "#DA3434",
       "stars": 413,
       "forks": 74,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "steinbergmedia / vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": 2434,
+      "forks": 241,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "shinchiro / mpv-winbuild-cmake",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
+      "description": "CMake-based MinGW-w64 Cross Toolchain",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": 1973,
+      "forks": 303,
       "added_stars": "1 star today"
     },
     {
@@ -42,26 +72,6 @@
       "languageColor": "#DA3434",
       "stars": 868,
       "forks": 57,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "shinchiro / mpv-winbuild-cmake",
-      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
-      "description": "CMake-based MinGW-w64 Cross Toolchain",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": 1972,
-      "forks": 302,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "KiCad / kicad-symbols",
-      "url": "https://github.com/KiCad/kicad-symbols",
-      "description": "Official KiCad schematic symbol libraries for Kicad 5",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": 772,
-      "forks": 723,
       "added_stars": "0 stars today"
     },
     {
@@ -72,17 +82,7 @@
       "languageColor": "#DA3434",
       "stars": 1527,
       "forks": 160,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "minecraft-linux / mcpelauncher-manifest",
-      "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
-      "description": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": 1750,
-      "forks": 150,
-      "added_stars": "3 stars today"
+      "added_stars": "1 star today"
     }
   ]
 }

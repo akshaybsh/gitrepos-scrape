@@ -4,11 +4,11 @@
   <title>GitHub Daily Trending</title>
   <description>Daily Trending of All Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 28 Dec 2026 09:06:00 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 09:01:38 GMT</pubDate>
   <item>
-    <title>BaaRai / ARTEX</title>
-    <link>https://github.com/BaaRai/ARTEX</link>
-    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+    <title>BitterSecurity / Decepticon</title>
+    <link>https://github.com/BitterSecurity/Decepticon</link>
+    <description>Autonomous Hacking Agent for Red Team</description>
   </item>
   <item>
     <title>jesdga95 / basalt</title>
@@ -16,14 +16,14 @@
     <description>Local inference engine optimized for NVIDIA Blackwell</description>
   </item>
   <item>
+    <title>BaaRai / ARTEX</title>
+    <link>https://github.com/BaaRai/ARTEX</link>
+    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+  </item>
+  <item>
     <title>langbot-app / LangBot</title>
     <link>https://github.com/langbot-app/LangBot</link>
     <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-  </item>
-  <item>
-    <title>p-e-w / heretic</title>
-    <link>https://github.com/p-e-w/heretic</link>
-    <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
   </item>
   <item>
     <title>stablyai / orca</title>
@@ -34,6 +34,11 @@
     <title>openai / plugins</title>
     <link>https://github.com/openai/plugins</link>
     <description>OpenAI Plugins</description>
+  </item>
+  <item>
+    <title>p-e-w / heretic</title>
+    <link>https://github.com/p-e-w/heretic</link>
+    <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
   </item>
   <item>
     <title>VoltAgent / awesome-design-md</title>
@@ -51,19 +56,14 @@
     <description>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
   </item>
   <item>
-    <title>MengTo / Skills</title>
-    <link>https://github.com/MengTo/Skills</link>
-    <description>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
-  </item>
-  <item>
     <title>ccch1mneyyy / dsh-Go</title>
     <link>https://github.com/ccch1mneyyy/dsh-Go</link>
     <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
   </item>
   <item>
-    <title>mvanhorn / last30days-skill</title>
-    <link>https://github.com/mvanhorn/last30days-skill</link>
-    <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+    <title>MengTo / Skills</title>
+    <link>https://github.com/MengTo/Skills</link>
+    <description>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
   </item>
   <item>
     <title>thesysdev / openui</title>
@@ -76,14 +76,19 @@
     <description>Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.</description>
   </item>
   <item>
+    <title>EL4CTEO / blender-skills</title>
+    <link>https://github.com/EL4CTEO/blender-skills</link>
+    <description>Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.</description>
+  </item>
+  <item>
+    <title>mvanhorn / last30days-skill</title>
+    <link>https://github.com/mvanhorn/last30days-skill</link>
+    <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+  </item>
+  <item>
     <title>cursor / plugins</title>
     <link>https://github.com/cursor/plugins</link>
     <description>Cursor plugin specification and official plugins</description>
-  </item>
-  <item>
-    <title>unslothai / unsloth</title>
-    <link>https://github.com/unslothai/unsloth</link>
-    <description>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
   </item>
   <item>
     <title>shanraisshan / claude-code-best-practice</title>
@@ -91,24 +96,24 @@
     <description>from vibe coding to agentic engineering - practice makes claude perfect</description>
   </item>
   <item>
+    <title>unslothai / unsloth</title>
+    <link>https://github.com/unslothai/unsloth</link>
+    <description>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
+  </item>
+  <item>
+    <title>sickn33 / agentic-awesome-skills</title>
+    <link>https://github.com/sickn33/agentic-awesome-skills</link>
+    <description>4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+  </item>
+  <item>
     <title>jundot / omlx</title>
     <link>https://github.com/jundot/omlx</link>
     <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
   </item>
   <item>
-    <title>sickn33 / agentic-awesome-skills</title>
-    <link>https://github.com/sickn33/agentic-awesome-skills</link>
-    <description>4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-  </item>
-  <item>
     <title>Wan-Video / Wan2.2</title>
     <link>https://github.com/Wan-Video/Wan2.2</link>
     <description>Wan: Open and Advanced Large-Scale Video Generative Models</description>
-  </item>
-  <item>
-    <title>mrdoob / three.js</title>
-    <link>https://github.com/mrdoob/three.js</link>
-    <description>JavaScript 3D Library.</description>
   </item>
 </channel>
 </rss>

@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
     {
       "title": "vulhub / vulhub",
@@ -10,19 +10,9 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 21691,
-      "forks": 4835,
-      "added_stars": "183 stars this month"
-    },
-    {
-      "title": "mikeroyal / Self-Hosting-Guide",
-      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 23905,
-      "forks": 1184,
-      "added_stars": "267 stars this month"
+      "stars": 21704,
+      "forks": 4837,
+      "added_stars": "192 stars this month"
     },
     {
       "title": "anthropics / oss-scanner",
@@ -30,9 +20,19 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 2176,
-      "forks": 1460,
-      "added_stars": "307 stars this month"
+      "stars": 2194,
+      "forks": 1463,
+      "added_stars": "326 stars this month"
+    },
+    {
+      "title": "mikeroyal / Self-Hosting-Guide",
+      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
+      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 23912,
+      "forks": 1185,
+      "added_stars": "265 stars this month"
     },
     {
       "title": "aws-amplify / amplify-hosting",
@@ -55,24 +55,24 @@
       "added_stars": "0 stars this month"
     },
     {
+      "title": "autowarefoundation / autoware",
+      "url": "https://github.com/autowarefoundation/autoware",
+      "description": "Autoware - the world's leading open-source software project for autonomous driving",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 12364,
+      "forks": 3754,
+      "added_stars": "95 stars this month"
+    },
+    {
       "title": "kubernetes-sigs / contributor-playground",
       "url": "https://github.com/kubernetes-sigs/contributor-playground",
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": 301,
-      "forks": 2219,
+      "forks": 2221,
       "added_stars": "3 stars this month"
-    },
-    {
-      "title": "autowarefoundation / autoware",
-      "url": "https://github.com/autowarefoundation/autoware",
-      "description": "Autoware - the world's leading open-source software project for autonomous driving",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 12360,
-      "forks": 3755,
-      "added_stars": "95 stars this month"
     },
     {
       "title": "jaywcjlove / reference",
@@ -81,8 +81,8 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": 15249,
-      "forks": 2215,
-      "added_stars": "42 stars this month"
+      "forks": 2214,
+      "added_stars": "41 stars this month"
     },
     {
       "title": "jaywcjlove / awesome-uikit",
@@ -91,38 +91,8 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": 1634,
-      "forks": 222,
+      "forks": 223,
       "added_stars": "6 stars this month"
-    },
-    {
-      "title": "zoltanctoth / dbt-student-repo",
-      "url": "https://github.com/zoltanctoth/dbt-student-repo",
-      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 30,
-      "forks": 4200,
-      "added_stars": "2 stars this month"
-    },
-    {
-      "title": "Vinpink2 / June-Ultra",
-      "url": "https://github.com/Vinpink2/June-Ultra",
-      "description": "(Official) Repository.",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 759,
-      "forks": 2147,
-      "added_stars": "16 stars this month"
-    },
-    {
-      "title": "caddyserver / caddy-docker",
-      "url": "https://github.com/caddyserver/caddy-docker",
-      "description": "Source for the official Caddy v2 Docker Image",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 595,
-      "forks": 97,
-      "added_stars": "5 stars this month"
     },
     {
       "title": "laradock / laradock",
@@ -145,14 +115,54 @@
       "added_stars": "1 star this month"
     },
     {
-      "title": "redhat-openshift-ecosystem / certified-operators",
-      "url": "https://github.com/redhat-openshift-ecosystem/certified-operators",
-      "description": "Production catalog for Red Hat Certified Operator Bundles",
+      "title": "zoltanctoth / dbt-student-repo",
+      "url": "https://github.com/zoltanctoth/dbt-student-repo",
+      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 90,
-      "forks": 702,
+      "stars": 30,
+      "forks": 4206,
       "added_stars": "1 star this month"
+    },
+    {
+      "title": "caddyserver / caddy-docker",
+      "url": "https://github.com/caddyserver/caddy-docker",
+      "description": "Source for the official Caddy v2 Docker Image",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 595,
+      "forks": 97,
+      "added_stars": "5 stars this month"
+    },
+    {
+      "title": "linuxserver / docker-swag",
+      "url": "https://github.com/linuxserver/docker-swag",
+      "description": "Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fail2ban for intrusion prevention.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 3776,
+      "forks": 277,
+      "added_stars": "18 stars this month"
+    },
+    {
+      "title": "datawhalechina / vibe-vibe",
+      "url": "https://github.com/datawhalechina/vibe-vibe",
+      "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 6351,
+      "forks": 508,
+      "added_stars": "91 stars this month"
+    },
+    {
+      "title": "Vinpink2 / June-Ultra",
+      "url": "https://github.com/Vinpink2/June-Ultra",
+      "description": "(Official) Repository.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 759,
+      "forks": 2147,
+      "added_stars": "16 stars this month"
     }
   ]
 }

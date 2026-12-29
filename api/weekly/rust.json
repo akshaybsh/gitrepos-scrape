@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
     {
       "title": "fastrepl / anarlog",
@@ -10,9 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15014,
-      "forks": 1103,
-      "added_stars": "3,474 stars this week"
+      "stars": 15239,
+      "forks": 1108,
+      "added_stars": "2,923 stars this week"
     },
     {
       "title": "Ray-lea / Argus",
@@ -20,19 +20,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 40745,
-      "forks": 1321,
-      "added_stars": "11,111 stars this week"
-    },
-    {
-      "title": "1jehuang / jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 24191,
-      "forks": 2825,
-      "added_stars": "1,350 stars this week"
+      "stars": 42672,
+      "forks": 1370,
+      "added_stars": "10,904 stars this week"
     },
     {
       "title": "pydantic / monty",
@@ -40,19 +30,19 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 10476,
-      "forks": 630,
-      "added_stars": "1,082 stars this week"
+      "stars": 10499,
+      "forks": 631,
+      "added_stars": "1,132 stars this week"
     },
     {
-      "title": "anomalyco / rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
+      "title": "ZSeven-W / op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15139,
-      "forks": 712,
-      "added_stars": "1,740 stars this week"
+      "stars": 8143,
+      "forks": 701,
+      "added_stars": "335 stars this week"
     },
     {
       "title": "rust-lang / rust",
@@ -60,9 +50,19 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 122318,
-      "forks": 16258,
-      "added_stars": "708 stars this week"
+      "stars": 122423,
+      "forks": 16275,
+      "added_stars": "717 stars this week"
+    },
+    {
+      "title": "1jehuang / jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 24243,
+      "forks": 2835,
+      "added_stars": "935 stars this week"
     },
     {
       "title": "oven-sh / bun",
@@ -70,9 +70,9 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 97605,
-      "forks": 5303,
-      "added_stars": "316 stars this week"
+      "stars": 97640,
+      "forks": 5306,
+      "added_stars": "289 stars this week"
     },
     {
       "title": "nautechsystems / nautilus_trader",
@@ -80,39 +80,29 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 32918,
-      "forks": 4597,
-      "added_stars": "425 stars this week"
+      "stars": 32951,
+      "forks": 4599,
+      "added_stars": "426 stars this week"
     },
     {
-      "title": "anomalyco / opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
+      "title": "anomalyco / rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 237033,
-      "forks": 32845,
-      "added_stars": "2,324 stars this week"
+      "stars": 15268,
+      "forks": 721,
+      "added_stars": "1,708 stars this week"
     },
     {
-      "title": "pnpm / pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
+      "title": "fabio-rovai / open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 37390,
-      "forks": 2072,
-      "added_stars": "102 stars this week"
-    },
-    {
-      "title": "ruvnet / RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 110647,
-      "forks": 14242,
-      "added_stars": "2,856 stars this week"
+      "stars": 3615,
+      "forks": 411,
+      "added_stars": "205 stars this week"
     },
     {
       "title": "thisnick / agent-wechat",
@@ -120,9 +110,19 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 2718,
-      "forks": 1285,
-      "added_stars": "1,581 stars this week"
+      "stars": 4504,
+      "forks": 1928,
+      "added_stars": "2,478 stars this week"
+    },
+    {
+      "title": "ruvnet / RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 110754,
+      "forks": 14254,
+      "added_stars": "2,819 stars this week"
     },
     {
       "title": "opengeos / RustGIS",
@@ -130,29 +130,19 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 3747,
-      "forks": 579,
-      "added_stars": "349 stars this week"
+      "stars": 3778,
+      "forks": 580,
+      "added_stars": "371 stars this week"
     },
     {
-      "title": "DayuanJiang / PecoFence",
-      "url": "https://github.com/DayuanJiang/PecoFence",
-      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "title": "pnpm / pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 2281,
-      "forks": 143,
-      "added_stars": "610 stars this week"
-    },
-    {
-      "title": "ardia-browser / ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 6245,
-      "forks": 783,
-      "added_stars": "1,200 stars this week"
+      "stars": 37400,
+      "forks": 2072,
+      "added_stars": "109 stars this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Daily Trending",
   "description": "Daily Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
       "title": "syl20bnr / spacemacs",
@@ -10,8 +10,8 @@
       "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 24559,
-      "forks": 4803,
+      "stars": 24560,
+      "forks": 4802,
       "added_stars": "1 star today"
     },
     {
@@ -30,59 +30,19 @@
       "description": "It's Magit! A Git Porcelain inside Emacs.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 7270,
+      "stars": 7271,
       "forks": 878,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "melpa / melpa",
-      "url": "https://github.com/melpa/melpa",
-      "description": "Recipes and build machinery for the biggest Emacs package repo",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 2997,
-      "forks": 2861,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "clojure-emacs / cider",
-      "url": "https://github.com/clojure-emacs/cider",
-      "description": "The Clojure Interactive Development Environment that Rocks for Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 3684,
-      "forks": 648,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "google-coral / coralnpu",
-      "url": "https://github.com/google-coral/coralnpu",
-      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 2787,
-      "forks": 402,
       "added_stars": "1 star today"
     },
     {
-      "title": "doomemacs / core",
-      "url": "https://github.com/doomemacs/core",
-      "description": "An Emacs framework for the stubborn martian hacker",
+      "title": "karthink / gptel",
+      "url": "https://github.com/karthink/gptel",
+      "description": "A simple, extensible LLM client for Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 22882,
-      "forks": 3131,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "emacs-mirror / emacs",
-      "url": "https://github.com/emacs-mirror/emacs",
-      "description": "Mirror of GNU Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 5282,
-      "forks": 1435,
-      "added_stars": "2 stars today"
+      "stars": 3591,
+      "forks": 470,
+      "added_stars": "3 stars today"
     },
     {
       "title": "google / styleguide",
@@ -90,9 +50,19 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 39996,
-      "forks": 12898,
-      "added_stars": "6 stars today"
+      "stars": 40000,
+      "forks": 12896,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "emacs-lsp / lsp-mode",
+      "url": "https://github.com/emacs-lsp/lsp-mode",
+      "description": "Emacs client/library for the Language Server Protocol",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 5143,
+      "forks": 990,
+      "added_stars": "1 star today"
     }
   ]
 }

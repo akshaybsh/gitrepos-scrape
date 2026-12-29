@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
     {
       "title": "monoscope-tech / monoscope",
@@ -10,9 +10,9 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2307,
+      "stars": 2311,
       "forks": 97,
-      "added_stars": "51 stars this week"
+      "added_stars": "49 stars this week"
     },
     {
       "title": "koalaman / shellcheck",
@@ -20,19 +20,9 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 40617,
-      "forks": 2009,
-      "added_stars": "113 stars this week"
-    },
-    {
-      "title": "simplex-chat / simplex-chat",
-      "url": "https://github.com/simplex-chat/simplex-chat",
-      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 19969,
-      "forks": 1290,
-      "added_stars": "59 stars this week"
+      "stars": 40631,
+      "forks": 2011,
+      "added_stars": "111 stars this week"
     },
     {
       "title": "jgm / pandoc",
@@ -40,9 +30,19 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47420,
-      "forks": 4094,
-      "added_stars": "95 stars this week"
+      "stars": 47439,
+      "forks": 4097,
+      "added_stars": "112 stars this week"
+    },
+    {
+      "title": "simplex-chat / simplex-chat",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 19972,
+      "forks": 1293,
+      "added_stars": "54 stars this week"
     },
     {
       "title": "IntersectMBO / cardano-node",
@@ -50,19 +50,9 @@
       "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 3173,
+      "stars": 3172,
       "forks": 759,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "hadolint / hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 12610,
-      "forks": 526,
-      "added_stars": "19 stars this week"
     },
     {
       "title": "commercialhaskell / stack",
@@ -70,9 +60,9 @@
       "description": "The Haskell Tool Stack",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 4089,
+      "stars": 4090,
       "forks": 857,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "unisonweb / unison",
@@ -81,8 +71,8 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": 6856,
-      "forks": 316,
-      "added_stars": "13 stars this week"
+      "forks": 315,
+      "added_stars": "16 stars this week"
     },
     {
       "title": "hledgerorg / hledger",
@@ -92,7 +82,7 @@
       "languageColor": "#5e5086",
       "stars": 4883,
       "forks": 436,
-      "added_stars": "16 stars this week"
+      "added_stars": "11 stars this week"
     },
     {
       "title": "mtolly / onyx",
@@ -105,16 +95,6 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 27805,
-      "forks": 1251,
-      "added_stars": "10 stars this week"
-    },
-    {
       "title": "haskell / cabal",
       "url": "https://github.com/haskell/cabal",
       "description": "Official upstream development repository for Cabal and cabal-install",
@@ -122,16 +102,36 @@
       "languageColor": "#5e5086",
       "stars": 1759,
       "forks": 780,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "diku-dk / futhark",
-      "url": "https://github.com/diku-dk/futhark",
-      "description": "💥💻💥 A data-parallel functional programming language",
+      "title": "PostgREST / postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2843,
-      "forks": 221,
+      "stars": 27808,
+      "forks": 1251,
+      "added_stars": "11 stars this week"
+    },
+    {
+      "title": "agda / agda",
+      "url": "https://github.com/agda/agda",
+      "description": "Agda is a dependently typed programming language / interactive theorem prover.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 3016,
+      "forks": 443,
+      "added_stars": "11 stars this week"
+    },
+    {
+      "title": "hadolint / hadolint",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 12612,
+      "forks": 528,
       "added_stars": "15 stars this week"
     },
     {
@@ -140,19 +140,19 @@
       "description": "⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 881,
+      "stars": 882,
       "forks": 136,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
     },
     {
-      "title": "IntersectMBO / cardano-ledger",
-      "url": "https://github.com/IntersectMBO/cardano-ledger",
-      "description": "The ledger implementation and specifications of the Cardano blockchain.",
+      "title": "haskell / haskell-language-server",
+      "url": "https://github.com/haskell/haskell-language-server",
+      "description": "Official Haskell IDE support via the language server protocol (LSP)",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 297,
-      "forks": 184,
-      "added_stars": "0 stars this week"
+      "stars": 2971,
+      "forks": 484,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "wireapp / wire-server",

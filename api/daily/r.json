@@ -2,26 +2,16 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
-      "title": "rstudio / shiny",
-      "url": "https://github.com/rstudio/shiny",
-      "description": "Easy interactive web applications with R",
+      "title": "r-lib / lintr",
+      "url": "https://github.com/r-lib/lintr",
+      "description": "Static Code Analysis for R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 5710,
-      "forks": 1894,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "tidyverse / ggplot2",
-      "url": "https://github.com/tidyverse/ggplot2",
-      "description": "An implementation of the Grammar of Graphics in R",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 7040,
-      "forks": 2128,
+      "stars": 1300,
+      "forks": 206,
       "added_stars": "0 stars today"
     },
     {
@@ -30,38 +20,38 @@
       "description": "dplyr: A grammar of data manipulation",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 5093,
-      "forks": 2109,
-      "added_stars": "0 stars today"
+      "stars": 5094,
+      "forks": 2107,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "hadley / r4ds",
-      "url": "https://github.com/hadley/r4ds",
-      "description": "R for data science: a book",
+      "title": "tidyverse / ggplot2",
+      "url": "https://github.com/tidyverse/ggplot2",
+      "description": "An implementation of the Grammar of Graphics in R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 5226,
-      "forks": 4457,
+      "stars": 7041,
+      "forks": 2128,
       "added_stars": "1 star today"
     },
     {
-      "title": "r-lib / lintr",
-      "url": "https://github.com/r-lib/lintr",
-      "description": "Static Code Analysis for R",
+      "title": "PecanProject / pecan",
+      "url": "https://github.com/PecanProject/pecan",
+      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 1300,
-      "forks": 205,
+      "stars": 259,
+      "forks": 356,
       "added_stars": "0 stars today"
     },
     {
-      "title": "satijalab / seurat",
-      "url": "https://github.com/satijalab/seurat",
-      "description": "R toolkit for single cell genomics",
+      "title": "benjjneb / dada2",
+      "url": "https://github.com/benjjneb/dada2",
+      "description": "Accurate sample inference from amplicon data with single nucleotide resolution",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 2832,
-      "forks": 1003,
+      "stars": 562,
+      "forks": 179,
       "added_stars": "0 stars today"
     },
     {
@@ -71,7 +61,7 @@
       "language": "R",
       "languageColor": "#198CE7",
       "stars": 3932,
-      "forks": 1068,
+      "forks": 1070,
       "added_stars": "0 stars today"
     }
   ]

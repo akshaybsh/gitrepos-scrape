@@ -2,26 +2,26 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 406,
-      "forks": 1027,
-      "added_stars": "1 star today"
+      "stars": 74,
+      "forks": 189,
+      "added_stars": "0 stars today"
     },
     {
-      "title": "bazel-contrib / rules_nodejs",
-      "url": "https://github.com/bazel-contrib/rules_nodejs",
-      "description": "NodeJS toolchain for Bazel.",
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 765,
-      "forks": 530,
+      "stars": 696,
+      "forks": 755,
       "added_stars": "0 stars today"
     },
     {
@@ -32,6 +32,16 @@
       "languageColor": "#76d275",
       "stars": 385,
       "forks": 204,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "bazel-contrib / rules_nodejs",
+      "url": "https://github.com/bazel-contrib/rules_nodejs",
+      "description": "NodeJS toolchain for Bazel.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 765,
+      "forks": 530,
       "added_stars": "0 stars today"
     },
     {
@@ -50,19 +60,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8882,
-      "forks": 2642,
+      "stars": 8883,
+      "forks": 2644,
       "added_stars": "2 stars today"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 696,
-      "forks": 755,
-      "added_stars": "0 stars today"
     }
   ]
 }

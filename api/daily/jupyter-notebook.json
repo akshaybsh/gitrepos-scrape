@@ -2,16 +2,26 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
-      "title": "higgsfield-ai / higgsfield",
-      "url": "https://github.com/higgsfield-ai/higgsfield",
-      "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
+      "title": "jpmorganchase / python-training",
+      "url": "https://github.com/jpmorganchase/python-training",
+      "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 6491,
-      "forks": 1289,
+      "stars": 14759,
+      "forks": 2344,
+      "added_stars": "24 stars today"
+    },
+    {
+      "title": "GoogleCloudPlatform / generative-ai",
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+      "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 18190,
+      "forks": 4576,
       "added_stars": "5 stars today"
     },
     {
@@ -20,59 +30,9 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 126126,
-      "forks": 68194,
-      "added_stars": "76 stars today"
-    },
-    {
-      "title": "Lordog / dive-into-llms",
-      "url": "https://github.com/Lordog/dive-into-llms",
-      "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 62759,
-      "forks": 7549,
-      "added_stars": "24 stars today"
-    },
-    {
-      "title": "udlbook / udlbook",
-      "url": "https://github.com/udlbook/udlbook",
-      "description": "Understanding Deep Learning - Simon J.D. Prince",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 10265,
-      "forks": 2434,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "microsoft / OmniParser",
-      "url": "https://github.com/microsoft/OmniParser",
-      "description": "A simple screen parsing tool towards pure vision based GUI agent",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 25718,
-      "forks": 2248,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "microsoft / ML-For-Beginners",
-      "url": "https://github.com/microsoft/ML-For-Beginners",
-      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 93081,
-      "forks": 23152,
-      "added_stars": "21 stars today"
-    },
-    {
-      "title": "DataTalksClub / llm-zoomcamp",
-      "url": "https://github.com/DataTalksClub/llm-zoomcamp",
-      "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 8006,
-      "forks": 1487,
-      "added_stars": "4 stars today"
+      "stars": 126198,
+      "forks": 68236,
+      "added_stars": "77 stars today"
     },
     {
       "title": "karpathy / nn-zero-to-hero",
@@ -80,49 +40,69 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 26799,
-      "forks": 3877,
-      "added_stars": "26 stars today"
+      "stars": 26837,
+      "forks": 3880,
+      "added_stars": "44 stars today"
     },
     {
-      "title": "DataExpert-io / data-engineer-handbook",
-      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
-      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "title": "rasbt / LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 45656,
-      "forks": 9532,
+      "stars": 110700,
+      "forks": 17134,
+      "added_stars": "83 stars today"
+    },
+    {
+      "title": "anthropics / claude-cookbooks",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 56974,
+      "forks": 7014,
+      "added_stars": "72 stars today"
+    },
+    {
+      "title": "microsoft / AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 72317,
+      "forks": 14189,
+      "added_stars": "41 stars today"
+    },
+    {
+      "title": "anthropics / prompt-eng-interactive-tutorial",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+      "description": "Anthropic's Interactive Prompt Engineering Tutorial",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 41041,
+      "forks": 4618,
+      "added_stars": "25 stars today"
+    },
+    {
+      "title": "karpathy / micrograd",
+      "url": "https://github.com/karpathy/micrograd",
+      "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 19591,
+      "forks": 3118,
+      "added_stars": "31 stars today"
+    },
+    {
+      "title": "DataTalksClub / data-engineering-zoomcamp",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 47654,
+      "forks": 9189,
       "added_stars": "14 stars today"
-    },
-    {
-      "title": "jupyter / notebook",
-      "url": "https://github.com/jupyter/notebook",
-      "description": "Jupyter Interactive Notebook",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 13515,
-      "forks": 5857,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "facebookresearch / segment-anything",
-      "url": "https://github.com/facebookresearch/segment-anything",
-      "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 55333,
-      "forks": 6438,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "SakanaAI / AI-Scientist",
-      "url": "https://github.com/SakanaAI/AI-Scientist",
-      "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 15186,
-      "forks": 2099,
-      "added_stars": "4 stars today"
     },
     {
       "title": "shap / shap",
@@ -130,69 +110,29 @@
       "description": "A game theoretic approach to explain the output of any machine learning model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 25956,
-      "forks": 3866,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "Azure / azureml-examples",
-      "url": "https://github.com/Azure/azureml-examples",
-      "description": "Official community-driven Azure Machine Learning examples, tested with GitHub Actions.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 2042,
-      "forks": 1658,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "oracle-devrel / oracle-ai-developer-hub",
-      "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
-      "description": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph examples.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 4530,
-      "forks": 873,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "xiaolai / the-craft-of-selfteaching",
-      "url": "https://github.com/xiaolai/the-craft-of-selfteaching",
-      "description": "One has no future if one couldn't teach themself.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 19697,
-      "forks": 18149,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "ed-donner / agents",
-      "url": "https://github.com/ed-donner/agents",
-      "description": "Repo for the Complete Agentic AI Engineering Course",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 6849,
-      "forks": 5952,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "Pierian-Data / Complete-Python-3-Bootcamp",
-      "url": "https://github.com/Pierian-Data/Complete-Python-3-Bootcamp",
-      "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 29861,
-      "forks": 86860,
+      "stars": 25959,
+      "forks": 3869,
       "added_stars": "2 stars today"
     },
     {
-      "title": "sap-tutorials / Tutorials",
-      "url": "https://github.com/sap-tutorials/Tutorials",
-      "description": "Tutorials on sap.com",
+      "title": "QwenLM / Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 952,
-      "forks": 827,
-      "added_stars": "0 stars today"
+      "stars": 20382,
+      "forks": 1932,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "PyPortfolio / PyPortfolioOpt",
+      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 6283,
+      "forks": 1219,
+      "added_stars": "4 stars today"
     },
     {
       "title": "NVIDIA-NeMo / Nemotron",
@@ -200,9 +140,69 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 2822,
-      "forks": 593,
-      "added_stars": "21 stars today"
+      "stars": 2863,
+      "forks": 602,
+      "added_stars": "41 stars today"
+    },
+    {
+      "title": "anthropics / courses",
+      "url": "https://github.com/anthropics/courses",
+      "description": "Anthropic's educational courses",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 23933,
+      "forks": 2832,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "ed-donner / llm_engineering",
+      "url": "https://github.com/ed-donner/llm_engineering",
+      "description": "Repo to accompany my mastering LLM engineering course",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 8390,
+      "forks": 8047,
+      "added_stars": "15 stars today"
+    },
+    {
+      "title": "hugo2046 / QuantsPlaybook",
+      "url": "https://github.com/hugo2046/QuantsPlaybook",
+      "description": "量化研究-券商金工研报复现",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 7116,
+      "forks": 1575,
+      "added_stars": "9 stars today"
+    },
+    {
+      "title": "xiaolai / the-craft-of-selfteaching",
+      "url": "https://github.com/xiaolai/the-craft-of-selfteaching",
+      "description": "One has no future if one couldn't teach themself.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 19701,
+      "forks": 18150,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "digitalinnovationone / dio-lab-open-source",
+      "url": "https://github.com/digitalinnovationone/dio-lab-open-source",
+      "description": "Repositório do lab \"Contribuindo em um Projeto Open Source no GitHub\" da Digital Innovation One.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 8734,
+      "forks": 59577,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "google-gemini / cookbook",
+      "url": "https://github.com/google-gemini/cookbook",
+      "description": "Examples and guides for using the Gemini API",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 18347,
+      "forks": 2886,
+      "added_stars": "9 stars today"
     }
   ]
 }

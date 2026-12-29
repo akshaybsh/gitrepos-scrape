@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -11,8 +11,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 27401,
-      "forks": 12436,
-      "added_stars": "12 stars this week"
+      "forks": 12435,
+      "added_stars": "10 stars this week"
     },
     {
       "title": "ethereum / ERCs",
@@ -21,48 +21,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 787,
-      "forks": 1158,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "celo-org / celo-monorepo",
-      "url": "https://github.com/celo-org/celo-monorepo",
-      "description": "Official repository for core projects comprising the Celo platform",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 827,
-      "forks": 481,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "foundry-rs / forge-std",
-      "url": "https://github.com/foundry-rs/forge-std",
-      "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 1066,
-      "forks": 563,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "dapphub / ds-test",
-      "url": "https://github.com/dapphub/ds-test",
-      "description": "Assertions, equality checks and other test helpers",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 241,
-      "forks": 79,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "Arachnid / solidity-stringutils",
-      "url": "https://github.com/Arachnid/solidity-stringutils",
-      "description": "Basic string utilities for Solidity",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 1155,
-      "forks": 372,
-      "added_stars": "0 stars this week"
+      "forks": 1160,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "matter-labs / era-contracts",
@@ -75,14 +35,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "a16z / erc4626-tests",
-      "url": "https://github.com/a16z/erc4626-tests",
-      "description": "ERC4626 Property Tests",
+      "title": "celo-org / celo-monorepo",
+      "url": "https://github.com/celo-org/celo-monorepo",
+      "description": "Official repository for core projects comprising the Celo platform",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 228,
-      "forks": 49,
-      "added_stars": "0 stars this week"
+      "stars": 827,
+      "forks": 481,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "SunWeb3Sec / DeFiHackLabs",
@@ -90,9 +50,39 @@
       "description": "Reproduce DeFi hacked incidents using Foundry.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 6901,
-      "forks": 1500,
-      "added_stars": "41 stars this week"
+      "stars": 6905,
+      "forks": 1499,
+      "added_stars": "44 stars this week"
+    },
+    {
+      "title": "dapphub / ds-test",
+      "url": "https://github.com/dapphub/ds-test",
+      "description": "Assertions, equality checks and other test helpers",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 241,
+      "forks": 79,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "foundry-rs / forge-std",
+      "url": "https://github.com/foundry-rs/forge-std",
+      "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 1067,
+      "forks": 564,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "Arachnid / solidity-stringutils",
+      "url": "https://github.com/Arachnid/solidity-stringutils",
+      "description": "Basic string utilities for Solidity",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 1155,
+      "forks": 372,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "PaulRBerg / prb-math",
@@ -103,6 +93,36 @@
       "stars": 1007,
       "forks": 154,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "a16z / erc4626-tests",
+      "url": "https://github.com/a16z/erc4626-tests",
+      "description": "ERC4626 Property Tests",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 229,
+      "forks": 49,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "dmfxyz / murky",
+      "url": "https://github.com/dmfxyz/murky",
+      "description": "Merkle Proof Generator and Validator in Solidity",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 517,
+      "forks": 58,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "Uniswap / permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 960,
+      "forks": 312,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "transmissions11 / solmate",
@@ -121,28 +141,8 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 2564,
-      "forks": 1359,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "Uniswap / permit2",
-      "url": "https://github.com/Uniswap/permit2",
-      "description": "🔑🔑🔑 next generation token approvals mechanism",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 960,
-      "forks": 312,
+      "forks": 1356,
       "added_stars": "2 stars this week"
-    },
-    {
-      "title": "Vectorized / solady",
-      "url": "https://github.com/Vectorized/solady",
-      "description": "Optimized Solidity snippets.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 3401,
-      "forks": 507,
-      "added_stars": "0 stars this week"
     },
     {
       "title": "OffchainLabs / nitro-contracts",
@@ -165,13 +165,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "Uniswap / universal-router",
-      "url": "https://github.com/Uniswap/universal-router",
-      "description": "Uniswap's Universal Router for NFT and ERC20 swapping",
+      "title": "Vectorized / solady",
+      "url": "https://github.com/Vectorized/solady",
+      "description": "Optimized Solidity snippets.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 508,
-      "forks": 291,
+      "stars": 3401,
+      "forks": 509,
       "added_stars": "0 stars this week"
     },
     {
@@ -180,9 +180,9 @@
       "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 914,
+      "stars": 915,
       "forks": 681,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
     },
     {
       "title": "aave-dao / aave-v3-origin",
@@ -193,6 +193,16 @@
       "stars": 295,
       "forks": 236,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "Uniswap / universal-router",
+      "url": "https://github.com/Uniswap/universal-router",
+      "description": "Uniswap's Universal Router for NFT and ERC20 swapping",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 508,
+      "forks": 291,
+      "added_stars": "0 stars this week"
     }
   ]
 }

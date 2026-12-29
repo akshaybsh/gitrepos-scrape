@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:06:00 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
   "items": [
     {
       "title": "ruby / ruby",
@@ -11,8 +11,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 23957,
-      "forks": 5750,
-      "added_stars": "146 stars this month"
+      "forks": 5754,
+      "added_stars": "139 stars this month"
     },
     {
       "title": "Homebrew / homebrew-cask",
@@ -20,9 +20,19 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 22370,
-      "forks": 12331,
-      "added_stars": "68 stars this month"
+      "stars": 22371,
+      "forks": 12332,
+      "added_stars": "70 stars this month"
+    },
+    {
+      "title": "github-linguist / linguist",
+      "url": "https://github.com/github-linguist/linguist",
+      "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 13928,
+      "forks": 5607,
+      "added_stars": "143 stars this month"
     },
     {
       "title": "Homebrew / homebrew-core",
@@ -31,18 +41,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 15744,
-      "forks": 14030,
-      "added_stars": "73 stars this month"
-    },
-    {
-      "title": "github-linguist / linguist",
-      "url": "https://github.com/github-linguist/linguist",
-      "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 13925,
-      "forks": 5600,
-      "added_stars": "140 stars this month"
+      "forks": 14031,
+      "added_stars": "70 stars this month"
     },
     {
       "title": "spree / spree",
@@ -50,8 +50,8 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 15909,
-      "forks": 5345,
+      "stars": 15912,
+      "forks": 5346,
       "added_stars": "77 stars this month"
     },
     {
@@ -60,49 +60,9 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 18633,
-      "forks": 4024,
-      "added_stars": "854 stars this month"
-    },
-    {
-      "title": "chatwoot / chatwoot",
-      "url": "https://github.com/chatwoot/chatwoot",
-      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 42031,
-      "forks": 10265,
-      "added_stars": "1,416 stars this month"
-    },
-    {
-      "title": "fastlane / fastlane",
-      "url": "https://github.com/fastlane/fastlane",
-      "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 42724,
-      "forks": 6096,
-      "added_stars": "219 stars this month"
-    },
-    {
-      "title": "mastodon / mastodon",
-      "url": "https://github.com/mastodon/mastodon",
-      "description": "Your self-hosted, globally interconnected microblogging community",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 50962,
-      "forks": 7592,
-      "added_stars": "592 stars this month"
-    },
-    {
-      "title": "discourse / discourse",
-      "url": "https://github.com/discourse/discourse",
-      "description": "A platform for community discussion. Free, open, simple.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 48235,
-      "forks": 9069,
-      "added_stars": "176 stars this month"
+      "stars": 18652,
+      "forks": 4031,
+      "added_stars": "848 stars this month"
     },
     {
       "title": "dependabot / dependabot-core",
@@ -110,9 +70,39 @@
       "description": "🤖 Dependabot's core logic for creating update PRs.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 5926,
+      "stars": 5930,
       "forks": 1657,
-      "added_stars": "59 stars this month"
+      "added_stars": "60 stars this month"
+    },
+    {
+      "title": "fastlane / fastlane",
+      "url": "https://github.com/fastlane/fastlane",
+      "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 42727,
+      "forks": 6094,
+      "added_stars": "214 stars this month"
+    },
+    {
+      "title": "chatwoot / chatwoot",
+      "url": "https://github.com/chatwoot/chatwoot",
+      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 42074,
+      "forks": 10275,
+      "added_stars": "1,411 stars this month"
+    },
+    {
+      "title": "mastodon / mastodon",
+      "url": "https://github.com/mastodon/mastodon",
+      "description": "Your self-hosted, globally interconnected microblogging community",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 50976,
+      "forks": 7592,
+      "added_stars": "594 stars this month"
     },
     {
       "title": "rails / rails",
@@ -120,9 +110,19 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 59298,
-      "forks": 22388,
-      "added_stars": "546 stars this month"
+      "stars": 59302,
+      "forks": 22387,
+      "added_stars": "532 stars this month"
+    },
+    {
+      "title": "discourse / discourse",
+      "url": "https://github.com/discourse/discourse",
+      "description": "A platform for community discussion. Free, open, simple.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 48236,
+      "forks": 9068,
+      "added_stars": "172 stars this month"
     },
     {
       "title": "DataDog / dd-trace-rb",
@@ -135,24 +135,24 @@
       "added_stars": "0 stars this month"
     },
     {
-      "title": "docusealco / docuseal",
-      "url": "https://github.com/docusealco/docuseal",
-      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 19422,
-      "forks": 2033,
-      "added_stars": "280 stars this month"
-    },
-    {
       "title": "jekyll / jekyll",
       "url": "https://github.com/jekyll/jekyll",
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 51850,
-      "forks": 10321,
+      "stars": 51851,
+      "forks": 10322,
       "added_stars": "112 stars this month"
+    },
+    {
+      "title": "docusealco / docuseal",
+      "url": "https://github.com/docusealco/docuseal",
+      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 19428,
+      "forks": 2033,
+      "added_stars": "277 stars this month"
     },
     {
       "title": "postalserver / postal",
@@ -160,29 +160,9 @@
       "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 17047,
+      "stars": 17048,
       "forks": 1356,
-      "added_stars": "83 stars this month"
-    },
-    {
-      "title": "basecamp / kamal",
-      "url": "https://github.com/basecamp/kamal",
-      "description": "Deploy web apps anywhere.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 14834,
-      "forks": 786,
-      "added_stars": "86 stars this month"
-    },
-    {
-      "title": "freeCodeCamp / devdocs",
-      "url": "https://github.com/freeCodeCamp/devdocs",
-      "description": "API Documentation Browser",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 39764,
-      "forks": 2675,
-      "added_stars": "131 stars this month"
+      "added_stars": "85 stars this month"
     },
     {
       "title": "openstreetmap / openstreetmap-website",
@@ -190,19 +170,9 @@
       "description": "The Rails application that powers OpenStreetMap",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 2934,
+      "stars": 2935,
       "forks": 1154,
       "added_stars": "39 stars this month"
-    },
-    {
-      "title": "otwcode / otwarchive",
-      "url": "https://github.com/otwcode/otwarchive",
-      "description": "The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 2499,
-      "forks": 918,
-      "added_stars": "45 stars this month"
     },
     {
       "title": "huginn / huginn",
@@ -210,19 +180,29 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 50930,
-      "forks": 4406,
-      "added_stars": "330 stars this month"
+      "stars": 50943,
+      "forks": 4409,
+      "added_stars": "336 stars this month"
     },
     {
-      "title": "zammad / zammad",
-      "url": "https://github.com/zammad/zammad",
-      "description": "Zammad is a web based open source helpdesk/customer support system.",
+      "title": "otwcode / otwarchive",
+      "url": "https://github.com/otwcode/otwarchive",
+      "description": "The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 6237,
-      "forks": 1139,
-      "added_stars": "98 stars this month"
+      "stars": 2500,
+      "forks": 920,
+      "added_stars": "44 stars this month"
+    },
+    {
+      "title": "Freika / dawarich",
+      "url": "https://github.com/Freika/dawarich",
+      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 11283,
+      "forks": 459,
+      "added_stars": "250 stars this month"
     },
     {
       "title": "community / community",
@@ -231,8 +211,28 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 9055,
-      "forks": 4964,
-      "added_stars": "105 stars this month"
+      "forks": 4968,
+      "added_stars": "107 stars this month"
+    },
+    {
+      "title": "instructure / canvas-lms",
+      "url": "https://github.com/instructure/canvas-lms",
+      "description": "The open LMS by Instructure, Inc.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 6954,
+      "forks": 3081,
+      "added_stars": "31 stars this month"
+    },
+    {
+      "title": "rubocop / rubocop",
+      "url": "https://github.com/rubocop/rubocop",
+      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 12935,
+      "forks": 3198,
+      "added_stars": "24 stars this month"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
       "title": "vim / vim",
@@ -10,9 +10,9 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41626,
+      "stars": 41640,
       "forks": 6273,
-      "added_stars": "33 stars today"
+      "added_stars": "14 stars today"
     },
     {
       "title": "dense-analysis / ale",
@@ -21,67 +21,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 14026,
-      "forks": 1495,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "wsdjeg / SpaceVim",
-      "url": "https://github.com/wsdjeg/SpaceVim",
-      "description": "A modular configuration of Vim and Neovim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 20132,
-      "forks": 1389,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "junegunn / vim-plug",
-      "url": "https://github.com/junegunn/vim-plug",
-      "description": "🌺 Minimalist Vim Plugin Manager",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 35785,
-      "forks": 1928,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "fatih / vim-go",
-      "url": "https://github.com/fatih/vim-go",
-      "description": "Go development plugin for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 16221,
-      "forks": 1419,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "neovim / neovim",
-      "url": "https://github.com/neovim/neovim",
-      "description": "Vim-fork focused on extensibility and usability",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 104624,
-      "forks": 7414,
-      "added_stars": "38 stars today"
-    },
-    {
-      "title": "tpope / vim-fugitive",
-      "url": "https://github.com/tpope/vim-fugitive",
-      "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 21825,
-      "forks": 1090,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "preservim / nerdtree",
-      "url": "https://github.com/preservim/nerdtree",
-      "description": "A tree explorer plugin for vim.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 20090,
-      "forks": 1433,
+      "forks": 1497,
       "added_stars": "0 stars today"
     },
     {
@@ -95,36 +35,6 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "tpope / vim-surround",
-      "url": "https://github.com/tpope/vim-surround",
-      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 14106,
-      "forks": 452,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "junegunn / fzf.vim",
-      "url": "https://github.com/junegunn/fzf.vim",
-      "description": "fzf ❤️ vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 10288,
-      "forks": 607,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "tpope / vim-dadbod",
-      "url": "https://github.com/tpope/vim-dadbod",
-      "description": "dadbod.vim: Modern database interface for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 4470,
-      "forks": 166,
-      "added_stars": "1 star today"
-    },
-    {
       "title": "derekhe / msfs2020-map-enhancement",
       "url": "https://github.com/derekhe/msfs2020-map-enhancement",
       "description": "MSFS2020 Map Enhancement",
@@ -133,6 +43,36 @@
       "stars": 367,
       "forks": 44,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "wsdjeg / SpaceVim",
+      "url": "https://github.com/wsdjeg/SpaceVim",
+      "description": "A modular configuration of Vim and Neovim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 20132,
+      "forks": 1389,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "tpope / vim-surround",
+      "url": "https://github.com/tpope/vim-surround",
+      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14107,
+      "forks": 452,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "fatih / vim-go",
+      "url": "https://github.com/fatih/vim-go",
+      "description": "Go development plugin for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 16222,
+      "forks": 1419,
+      "added_stars": "2 stars today"
     }
   ]
 }

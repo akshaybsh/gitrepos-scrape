@@ -2,32 +2,32 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3541-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3542-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-28
-_Top 3 per language · [view full day →](./2026/2026-12-28.md)_
+## 🔥 Today's Trending — 2026-12-29
+_Top 3 per language · [view full day →](./2026/2026-12-29.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 🐍 | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 🐍 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 🐍 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
-| [pydantic/monty](https://github.com/pydantic/monty) | 🦀 | A secure Python sandbox, written in Rust, for code written by AI. |
-| [uutils/coreutils](https://github.com/uutils/coreutils) | 🦀 | Cross-platform Rust rewrite of the GNU coreutils |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 🐍 | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 🐍 | Autonomous Hacking Agent for Red Team |
 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 🦀 | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | ⚡ | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [DerpcatMusic/KONTRA](https://github.com/DerpcatMusic/KONTRA) | 🦀 | Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux. |
+| [flectar/mail](https://github.com/flectar/mail) | 🦀 | Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. |
 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | ⚡ | We're rebuilding and open-sourcing the world’s software from scratch. |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | ⚡ | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | ⚡ | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 🐹 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 🐹 | Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices. |
-| [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | 🐹 | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. |
-| [rooootdev/lara](https://github.com/rooootdev/lara) | 🍎 | iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19. |
-| [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) | 🍎 | An iOS port of iLoader, but fully on-device on iOS 27 |
+| [meshery/meshery](https://github.com/meshery/meshery) | 🐹 | Meshery, the cloud native manager |
+| [2hjaito/davish](https://github.com/2hjaito/davish) | 🐹 | Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server. |
+| [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | 🐹 | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere. |
+| [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) | 🍎 | Run iOS apps without actually installing them! |
+| [ProjectClash/Clash-Client](https://github.com/ProjectClash/Clash-Client) | 🍎 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it. |
 | [altstoreio/AltStore](https://github.com/altstoreio/AltStore) | 🍎 | AltStore is an alternative app store for non-jailbroken iOS devices. |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | 🔷 | Web UI for the pi coding agent |
 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 🔷 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 🔷 | The Open Standard for Generative UI |
 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 🔷 | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) |
 
 ---
@@ -36,13 +36,13 @@ _Top 3 per language · [view full day →](./2026/2026-12-28.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2026-12-29](./2026/2026-12-29.md) | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [agent-wechat](https://github.com/thisnick/agent-wechat) | [everything](https://github.com/HeyPuter/everything) | [meshery](https://github.com/meshery/meshery) | [LiveContainer](https://github.com/LiveContainer/LiveContainer) | [lusor](https://github.com/lusor-ai/lusor) |
 | [2026-12-28](./2026/2026-12-28.md) | [Horizon](https://github.com/Thysrael/Horizon) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [lara](https://github.com/rooootdev/lara) | [pi-web](https://github.com/agegr/pi-web) |
 | [2026-12-27](./2026/2026-12-27.md) | [Horizon](https://github.com/Thysrael/Horizon) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [congcong-school](https://github.com/wuwangzhang1216/congcong-school) | [claude-code-action](https://github.com/anthropics/claude-code-action) |
 | [2026-12-26](./2026/2026-12-26.md) | [mlflow](https://github.com/mlflow/mlflow) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | [2026-12-25](./2026/2026-12-25.md) | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [anarlog](https://github.com/fastrepl/anarlog) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [pi](https://github.com/earendil-works/pi) |
 | [2026-12-24](./2026/2026-12-24.md) | [mlflow](https://github.com/mlflow/mlflow) | [RuView](https://github.com/ruvnet/RuView) | [svelte](https://github.com/sveltejs/svelte) | [go](https://github.com/golang/go) | [swift](https://github.com/swiftlang/swift) | [solid](https://github.com/solidjs/solid) |
 | [2026-12-23](./2026/2026-12-23.md) | [NOCA](https://github.com/NVIDIA/NOCA) | [jcode](https://github.com/1jehuang/jcode) | [bootstrap](https://github.com/twbs/bootstrap) | [open-code-review](https://github.com/alibaba/open-code-review) | [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | [OpenHack](https://github.com/openhackai/OpenHack) |
-| [2026-12-22](./2026/2026-12-22.md) | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | [anarlog](https://github.com/fastrepl/anarlog) | [ECC](https://github.com/affaan-m/ECC) | [techo5](https://github.com/HuskerMinion/techo5) | [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | [cinetic](https://github.com/Leonxlnx/cinetic) |
 | ... | [_view full archive →_](./2026/) | | | | | |
 
 ---
@@ -70,16 +70,16 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
-| [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | 🐍 | 2026-12-28 | Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. |
-| [DerpcatMusic/KONTRA](https://github.com/DerpcatMusic/KONTRA) | 🦀 | 2026-12-28 | Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux. |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | ⚡ | 2026-12-28 | We're rebuilding and open-sourcing the world’s software from scratch. |
-| [fxgl/steamac](https://github.com/fxgl/steamac) | 🍎 | 2026-12-28 | Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound |
-| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 🔷 | 2026-12-28 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 🔷 | 2026-12-28 | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) |
-| [typeorm/typeorm](https://github.com/typeorm/typeorm) | 🔷 | 2026-12-28 | TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. |
-| [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) | 🐍 | 2026-12-27 | Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code. |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 🐍 | 2026-12-27 | Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed. |
-| [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp) | 🐍 | 2026-12-27 | An MCP server for interacting with Google Colab |
+| [UCSLabs/mailcraft](https://github.com/UCSLabs/mailcraft) | 🦀 | 2026-12-29 | MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta. |
+| [ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft) | 🦀 | 2026-12-29 | MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser. |
+| [nilres/OpenECraft](https://github.com/nilres/OpenECraft) | 🦀 | 2026-12-29 | Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web |
+| [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | 🦀 | 2026-12-29 | NVForever Rebuilt New Vegas Game Engine in Rust |
+| [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) | ⚡ | 2026-12-29 | MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript. |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | ⚡ | 2026-12-29 | A post processing library for three.js. |
+| [2hjaito/davish](https://github.com/2hjaito/davish) | 🐹 | 2026-12-29 | Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server. |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 🍎 | 2026-12-29 | Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game. |
+| [Aminark/legado-ios](https://github.com/Aminark/legado-ios) | 🍎 | 2026-12-29 | 小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources. |
+| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) | 🔷 | 2026-12-29 | The open source AI research agent. |
 
 ---
 

@@ -4,11 +4,21 @@
   <title>GitHub C Languages Daily Trending</title>
   <description>Daily Trending of C Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 28 Dec 2026 09:00:34 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 08:58:04 GMT</pubDate>
   <item>
-    <title>flipperdevices / flipperzero-firmware</title>
-    <link>https://github.com/flipperdevices/flipperzero-firmware</link>
-    <description>Flipper Zero firmware source code</description>
+    <title>opa334 / Dopamine</title>
+    <link>https://github.com/opa334/Dopamine</link>
+    <description>Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)</description>
+  </item>
+  <item>
+    <title>Zagitta / gpu-unlock</title>
+    <link>https://github.com/Zagitta/gpu-unlock</link>
+    <description>Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput</description>
+  </item>
+  <item>
+    <title>curl / curl</title>
+    <link>https://github.com/curl/curl</link>
+    <description>A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features</description>
   </item>
   <item>
     <title>LiberNT / LiberNT</title>
@@ -16,59 +26,44 @@
     <description>A free Windows-compatible Operating System</description>
   </item>
   <item>
-    <title>Gamer92000 / echo-dot-assist</title>
-    <link>https://github.com/Gamer92000/echo-dot-assist</link>
-    <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
+    <title>wasm-micro-runtime / wasm-micro-runtime</title>
+    <link>https://github.com/wasm-micro-runtime/wasm-micro-runtime</link>
+    <description>WebAssembly Micro Runtime (WAMR)</description>
   </item>
   <item>
-    <title>meshcore-dev / MeshCore</title>
-    <link>https://github.com/meshcore-dev/MeshCore</link>
-    <description>A new lightweight, hybrid routing mesh protocol for packet radios</description>
+    <title>reactos / reactos</title>
+    <link>https://github.com/reactos/reactos</link>
+    <description>A free Windows-compatible Operating System</description>
   </item>
   <item>
-    <title>opa334 / Dopamine</title>
-    <link>https://github.com/opa334/Dopamine</link>
-    <description>Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)</description>
+    <title>mruby / mruby</title>
+    <link>https://github.com/mruby/mruby</link>
+    <description>Lightweight Ruby</description>
   </item>
   <item>
-    <title>libuv / libuv</title>
-    <link>https://github.com/libuv/libuv</link>
-    <description>Cross-platform asynchronous I/O</description>
+    <title>lz4 / lz4</title>
+    <link>https://github.com/lz4/lz4</link>
+    <description>Extremely Fast Compression algorithm</description>
   </item>
   <item>
-    <title>jqlang / jq</title>
-    <link>https://github.com/jqlang/jq</link>
-    <description>Command-line JSON processor</description>
+    <title>mackron / miniaudio</title>
+    <link>https://github.com/mackron/miniaudio</link>
+    <description>Audio playback and capture library written in C, in a single source file.</description>
   </item>
   <item>
-    <title>mgba-emu / mgba</title>
-    <link>https://github.com/mgba-emu/mgba</link>
-    <description>mGBA Game Boy Advance Emulator</description>
+    <title>isod89 / sloop-fm1</title>
+    <link>https://github.com/isod89/sloop-fm1</link>
+    <description>A live groovebox firmware for the M-VAVE FM-1</description>
   </item>
   <item>
-    <title>radareorg / radare2</title>
-    <link>https://github.com/radareorg/radare2</link>
-    <description>UNIX-like reverse engineering framework and command-line toolset</description>
+    <title>mamcjr / BOTWRecompAndroid</title>
+    <link>https://github.com/mamcjr/BOTWRecompAndroid</link>
+    <description>Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included</description>
   </item>
   <item>
-    <title>Cyridd / cmpunlocker</title>
-    <link>https://github.com/Cyridd/cmpunlocker</link>
-    <description>Unlock the NVIDIA CMP 40HX on Linux and Windows: RT cores, Tensor/compute, PCIe Gen3 x16, display outputs (DP + DVI-D), +2 SM, 8 GiB ReBAR and a Vulkan slowdown fix. No VBIOS flashing.</description>
-  </item>
-  <item>
-    <title>ps5-payload-dev / sdk</title>
-    <link>https://github.com/ps5-payload-dev/sdk</link>
-    <description>An SDK for PS5 payloads that uses dynamic linking</description>
-  </item>
-  <item>
-    <title>micropython / micropython</title>
-    <link>https://github.com/micropython/micropython</link>
-    <description>MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems</description>
-  </item>
-  <item>
-    <title>FRRouting / frr</title>
-    <link>https://github.com/FRRouting/frr</link>
-    <description>The FRRouting Protocol Suite</description>
+    <title>arendst / Tasmota</title>
+    <link>https://github.com/arendst/Tasmota</link>
+    <description>Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at</description>
   </item>
 </channel>
 </rss>

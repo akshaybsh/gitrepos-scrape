@@ -2,107 +2,27 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:00:34 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
   "items": [
     {
-      "title": "alibaba / open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62188,
-      "forks": 4823,
-      "added_stars": "534 stars today"
+      "stars": 12753,
+      "forks": 4703,
+      "added_stars": "15 stars today"
     },
     {
-      "title": "gin-gonic / gin",
-      "url": "https://github.com/gin-gonic/gin",
-      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "title": "2hjaito / davish",
+      "url": "https://github.com/2hjaito/davish",
+      "description": "Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 89872,
-      "forks": 8913,
-      "added_stars": "20 stars today"
-    },
-    {
-      "title": "armanlife / arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2973,
-      "forks": 174,
-      "added_stars": "172 stars today"
-    },
-    {
-      "title": "junegunn / fzf",
-      "url": "https://github.com/junegunn/fzf",
-      "description": "🌸 A command-line fuzzy finder",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 85083,
-      "forks": 3127,
-      "added_stars": "28 stars today"
-    },
-    {
-      "title": "rancher / rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26504,
-      "forks": 3277,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "netbirdio / netbird",
-      "url": "https://github.com/netbirdio/netbird",
-      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 32272,
-      "forks": 1982,
-      "added_stars": "111 stars today"
-    },
-    {
-      "title": "Gentleman-Programming / gentle-ai",
-      "url": "https://github.com/Gentleman-Programming/gentle-ai",
-      "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10130,
-      "forks": 927,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "helm / helm",
-      "url": "https://github.com/helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30839,
-      "forks": 8028,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "prometheus / prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 68490,
-      "forks": 11217,
-      "added_stars": "28 stars today"
-    },
-    {
-      "title": "opencost / opencost",
-      "url": "https://github.com/opencost/opencost",
-      "description": "Cost monitoring for Kubernetes workloads and cloud costs",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6878,
-      "forks": 1009,
-      "added_stars": "1 star today"
+      "stars": 980,
+      "forks": 84,
+      "added_stars": "26 stars today"
     },
     {
       "title": "danielmiessler / Fabric",
@@ -110,19 +30,9 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 45037,
-      "forks": 4460,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "89luca89 / distrobox",
-      "url": "https://github.com/89luca89/distrobox",
-      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 13365,
-      "forks": 581,
-      "added_stars": "46 stars today"
+      "stars": 45043,
+      "forks": 4468,
+      "added_stars": "15 stars today"
     },
     {
       "title": "margbug01 / OpenBar",
@@ -130,79 +40,119 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1128,
-      "forks": 207,
-      "added_stars": "120 stars today"
+      "stars": 1209,
+      "forks": 225,
+      "added_stars": "82 stars today"
     },
     {
-      "title": "openbkn-ai / bkn-foundry",
-      "url": "https://github.com/openbkn-ai/bkn-foundry",
-      "description": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2887,
-      "forks": 257,
-      "added_stars": "68 stars today"
+      "stars": 57036,
+      "forks": 20427,
+      "added_stars": "1,411 stars today"
     },
     {
-      "title": "go-git / go-git",
-      "url": "https://github.com/go-git/go-git",
-      "description": "A highly extensible Git implementation in pure Go.",
+      "title": "bettercap / bettercap",
+      "url": "https://github.com/bettercap/bettercap",
+      "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 7886,
-      "forks": 1130,
-      "added_stars": "0 stars today"
+      "stars": 20535,
+      "forks": 1781,
+      "added_stars": "9 stars today"
     },
     {
-      "title": "dagucloud / dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "title": "zzet / gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4970,
-      "forks": 507,
-      "added_stars": "24 stars today"
+      "stars": 3085,
+      "forks": 442,
+      "added_stars": "11 stars today"
     },
     {
-      "title": "gastownhall / gascity",
-      "url": "https://github.com/gastownhall/gascity",
-      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "title": "strelov1 / freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1723,
-      "forks": 524,
+      "stars": 4263,
+      "forks": 451,
+      "added_stars": "23 stars today"
+    },
+    {
+      "title": "projectdiscovery / katana",
+      "url": "https://github.com/projectdiscovery/katana",
+      "description": "A next-generation crawling and spidering framework.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18065,
+      "forks": 1293,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "Silo-Server / silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1621,
+      "forks": 159,
+      "added_stars": "18 stars today"
+    },
+    {
+      "title": "charmbracelet / vhs",
+      "url": "https://github.com/charmbracelet/vhs",
+      "description": "Your CLI home video recorder 📼",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21701,
+      "forks": 528,
+      "added_stars": "15 stars today"
+    },
+    {
+      "title": "charmbracelet / gum",
+      "url": "https://github.com/charmbracelet/gum",
+      "description": "A tool for glamorous shell scripts 🎀",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 24827,
+      "forks": 673,
       "added_stars": "3 stars today"
     },
     {
-      "title": "karmada-io / karmada",
-      "url": "https://github.com/karmada-io/karmada",
-      "description": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+      "title": "kubeflow / pipelines",
+      "url": "https://github.com/kubeflow/pipelines",
+      "description": "Machine Learning Pipelines for Kubeflow",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5803,
-      "forks": 1308,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "sqlc-dev / sqlc",
-      "url": "https://github.com/sqlc-dev/sqlc",
-      "description": "Generate type-safe code from SQL",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 18689,
-      "forks": 1163,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "vllm-project / aibrix",
-      "url": "https://github.com/vllm-project/aibrix",
-      "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5280,
-      "forks": 846,
+      "stars": 4306,
+      "forks": 2307,
       "added_stars": "2 stars today"
+    },
+    {
+      "title": "oapi-codegen / oapi-codegen",
+      "url": "https://github.com/oapi-codegen/oapi-codegen",
+      "description": "Generate Go client and server boilerplate from OpenAPI 3 specifications",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8719,
+      "forks": 1093,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "gotenberg / gotenberg",
+      "url": "https://github.com/gotenberg/gotenberg",
+      "description": "A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 13868,
+      "forks": 932,
+      "added_stars": "3 stars today"
     }
   ]
 }

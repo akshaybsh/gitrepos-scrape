@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 28 Dec 2026 09:02:46 GMT",
+  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
   "items": [
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -12,6 +12,16 @@
       "languageColor": "#844FBA",
       "stars": 3291,
       "forks": 4622,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
+      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 2173,
+      "forks": 1307,
       "added_stars": "3 stars this week"
     },
     {
@@ -25,14 +35,34 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "semgrep / semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1347,
+      "forks": 661,
+      "added_stars": "10 stars this week"
+    },
+    {
       "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
       "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
       "description": "Deploy Cloud Armor security policy",
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 56,
-      "forks": 48,
+      "forks": 47,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
+      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
+      "description": "",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 627,
+      "forks": 966,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "cloudposse / terraform-aws-ecs-container-definition",
@@ -45,24 +75,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "semgrep / semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "title": "terraform-google-modules / terraform-google-network",
+      "url": "https://github.com/terraform-google-modules/terraform-google-network",
+      "description": "Sets up a new VPC network on Google Cloud",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1345,
-      "forks": 659,
-      "added_stars": "8 stars this week"
-    },
-    {
-      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
-      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
-      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 2172,
-      "forks": 1306,
-      "added_stars": "3 stars this week"
+      "stars": 500,
+      "forks": 1276,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "RaJiska / terraform-aws-fck-nat",
@@ -75,14 +95,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
-      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
-      "description": "",
+      "title": "ministryofjustice / modernisation-platform-environments",
+      "url": "https://github.com/ministryofjustice/modernisation-platform-environments",
+      "description": "Modernisation platform environments • This repository is defined and managed in Terraform",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 626,
-      "forks": 965,
-      "added_stars": "6 stars this week"
+      "stars": 52,
+      "forks": 25,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "cloudposse / terraform-aws-vpc",
@@ -92,36 +112,6 @@
       "languageColor": "#844FBA",
       "stars": 243,
       "forks": 192,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-network",
-      "url": "https://github.com/terraform-google-modules/terraform-google-network",
-      "description": "Sets up a new VPC network on Google Cloud",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 500,
-      "forks": 1277,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-eks",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
-      "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 5026,
-      "forks": 4421,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "cloudposse / terraform-aws-iam-s3-user",
-      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
-      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 58,
-      "forks": 41,
       "added_stars": "0 stars this week"
     }
   ]
