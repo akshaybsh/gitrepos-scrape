@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
     {
       "title": "anthropics / formal-math",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 2616,
-      "forks": 313,
-      "added_stars": "1,500 stars this month"
+      "stars": 2617,
+      "forks": 312,
+      "added_stars": "1,487 stars this month"
     },
     {
       "title": "leanprover-community / mathlib4",
@@ -20,19 +20,9 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 4940,
+      "stars": 4948,
       "forks": 2156,
-      "added_stars": "248 stars this month"
-    },
-    {
-      "title": "google-deepmind / formal-conjectures",
-      "url": "https://github.com/google-deepmind/formal-conjectures",
-      "description": "A collection of formalized statements of conjectures in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 1585,
-      "forks": 996,
-      "added_stars": "163 stars this month"
+      "added_stars": "242 stars this month"
     },
     {
       "title": "leanprover / lean4",
@@ -40,9 +30,19 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 11274,
-      "forks": 1253,
-      "added_stars": "786 stars this month"
+      "stars": 11297,
+      "forks": 1257,
+      "added_stars": "774 stars this month"
+    },
+    {
+      "title": "google-deepmind / formal-conjectures",
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "description": "A collection of formalized statements of conjectures in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1590,
+      "forks": 1002,
+      "added_stars": "158 stars this month"
     },
     {
       "title": "leanprover-community / physlib",
@@ -50,9 +50,9 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1003,
+      "stars": 1005,
       "forks": 310,
-      "added_stars": "100 stars this month"
+      "added_stars": "103 stars this month"
     },
     {
       "title": "leanprover-community / quote4",
@@ -65,6 +65,16 @@
       "added_stars": "1 star this month"
     },
     {
+      "title": "leanprover-community / ProofWidgets4",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 241,
+      "forks": 50,
+      "added_stars": "6 stars this month"
+    },
+    {
       "title": "leanprover-community / aesop",
       "url": "https://github.com/leanprover-community/aesop",
       "description": "White-box automation for Lean 4",
@@ -73,16 +83,6 @@
       "stars": 429,
       "forks": 65,
       "added_stars": "9 stars this month"
-    },
-    {
-      "title": "leanprover-community / ProofWidgets4",
-      "url": "https://github.com/leanprover-community/ProofWidgets4",
-      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 241,
-      "forks": 50,
-      "added_stars": "7 stars this month"
     },
     {
       "title": "leanprover-community / batteries",
@@ -95,6 +95,16 @@
       "added_stars": "10 stars this month"
     },
     {
+      "title": "leanprover-community / mathlib3",
+      "url": "https://github.com/leanprover-community/mathlib3",
+      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1666,
+      "forks": 293,
+      "added_stars": "2 stars this month"
+    },
+    {
       "title": "leanprover-community / LeanSearchClient",
       "url": "https://github.com/leanprover-community/LeanSearchClient",
       "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
@@ -103,26 +113,6 @@
       "stars": 42,
       "forks": 15,
       "added_stars": "1 star this month"
-    },
-    {
-      "title": "leanprover / lean4-cli",
-      "url": "https://github.com/leanprover/lean4-cli",
-      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 133,
-      "forks": 32,
-      "added_stars": "2 stars this month"
-    },
-    {
-      "title": "leanprover-community / plausible",
-      "url": "https://github.com/leanprover-community/plausible",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 133,
-      "forks": 29,
-      "added_stars": "3 stars this month"
     },
     {
       "title": "leanprover-community / import-graph",
@@ -135,14 +125,24 @@
       "added_stars": "0 stars this month"
     },
     {
-      "title": "leanprover-community / mathlib3",
-      "url": "https://github.com/leanprover-community/mathlib3",
-      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
+      "title": "leanprover-community / plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1666,
-      "forks": 293,
-      "added_stars": "2 stars this month"
+      "stars": 133,
+      "forks": 29,
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "leanprover / lean4-cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 133,
+      "forks": 32,
+      "added_stars": "1 star this month"
     },
     {
       "title": "leanprover / cslib",
@@ -150,9 +150,9 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 934,
-      "forks": 265,
-      "added_stars": "74 stars this month"
+      "stars": 936,
+      "forks": 266,
+      "added_stars": "75 stars this month"
     },
     {
       "title": "cslib-community / cslib-frontier",
@@ -161,18 +161,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": 120,
-      "forks": 95,
-      "added_stars": "44 stars this month"
-    },
-    {
-      "title": "ethereum / EthLib",
-      "url": "https://github.com/ethereum/EthLib",
-      "description": "Formally verified Ethereum primitives, written in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 152,
-      "forks": 63,
-      "added_stars": "39 stars this month"
+      "forks": 97,
+      "added_stars": "45 stars this month"
     }
   ]
 }

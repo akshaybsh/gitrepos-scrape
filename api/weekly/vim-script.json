@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "vim / vim",
@@ -11,8 +11,8 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 41640,
-      "forks": 6273,
-      "added_stars": "209 stars this week"
+      "forks": 6272,
+      "added_stars": "188 stars this week"
     },
     {
       "title": "neovim / neovim",
@@ -20,9 +20,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104642,
-      "forks": 7420,
-      "added_stars": "346 stars this week"
+      "stars": 104654,
+      "forks": 7412,
+      "added_stars": "328 stars this week"
     },
     {
       "title": "preservim / nerdtree",
@@ -32,7 +32,17 @@
       "languageColor": "#199f4b",
       "stars": 20091,
       "forks": 1433,
-      "added_stars": "6 stars this week"
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "mbbill / undotree",
+      "url": "https://github.com/mbbill/undotree",
+      "description": "The undo history visualizer for VIM",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 4559,
+      "forks": 122,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "junegunn / vim-plug",
@@ -41,8 +51,8 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 35787,
-      "forks": 1928,
-      "added_stars": "7 stars this week"
+      "forks": 1927,
+      "added_stars": "6 stars this week"
     },
     {
       "title": "dense-analysis / ale",
@@ -51,18 +61,8 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 14026,
-      "forks": 1497,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "rust-lang / rust.vim",
-      "url": "https://github.com/rust-lang/rust.vim",
-      "description": "Vim configuration for Rust.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 4224,
-      "forks": 328,
-      "added_stars": "0 stars this week"
+      "forks": 1498,
+      "added_stars": "1 star this week"
     },
     {
       "title": "tpope / vim-commentary",
@@ -72,7 +72,7 @@
       "languageColor": "#199f4b",
       "stars": 6170,
       "forks": 212,
-      "added_stars": "2 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "preservim / tagbar",
@@ -92,17 +92,17 @@
       "languageColor": "#199f4b",
       "stars": 17951,
       "forks": 1101,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "sainnhe / gruvbox-material",
-      "url": "https://github.com/sainnhe/gruvbox-material",
-      "description": "Gruvbox with Material Palette",
+      "title": "tpope / vim-rhubarb",
+      "url": "https://github.com/tpope/vim-rhubarb",
+      "description": "rhubarb.vim: GitHub extension for fugitive.vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 2679,
-      "forks": 191,
-      "added_stars": "5 stars this week"
+      "stars": 1031,
+      "forks": 36,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "derekhe / msfs2020-map-enhancement",
@@ -115,14 +115,34 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "kristijanhusak / vim-dadbod-ui",
+      "url": "https://github.com/kristijanhusak/vim-dadbod-ui",
+      "description": "Simple UI for https://github.com/tpope/vim-dadbod",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 2064,
+      "forks": 144,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "vim-test / vim-test",
+      "url": "https://github.com/vim-test/vim-test",
+      "description": "Run your tests at the speed of thought",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 3168,
+      "forks": 414,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "github / copilot.vim",
       "url": "https://github.com/github/copilot.vim",
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 11736,
-      "forks": 858,
-      "added_stars": "7 stars this week"
+      "stars": 11735,
+      "forks": 857,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "preservim / nerdcommenter",
@@ -132,36 +152,6 @@
       "languageColor": "#199f4b",
       "stars": 4999,
       "forks": 441,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "fatih / vim-go",
-      "url": "https://github.com/fatih/vim-go",
-      "description": "Go development plugin for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 16222,
-      "forks": 1419,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "mbbill / undotree",
-      "url": "https://github.com/mbbill/undotree",
-      "description": "The undo history visualizer for VIM",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 4560,
-      "forks": 122,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "godlygeek / tabular",
-      "url": "https://github.com/godlygeek/tabular",
-      "description": "Vim script for text filtering and alignment",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2651,
-      "forks": 160,
       "added_stars": "0 stars this week"
     }
   ]

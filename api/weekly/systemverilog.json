@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "lowRISC / opentitan",
@@ -10,9 +10,19 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3885,
+      "stars": 3887,
       "forks": 1203,
       "added_stars": "22 stars this week"
+    },
+    {
+      "title": "verilator / verilator",
+      "url": "https://github.com/verilator/verilator",
+      "description": "Verilator open-source SystemVerilog simulator and lint system",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 4234,
+      "forks": 1049,
+      "added_stars": "25 stars this week"
     },
     {
       "title": "lowRISC / ibex",
@@ -20,19 +30,9 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 2242,
-      "forks": 863,
-      "added_stars": "11 stars this week"
-    },
-    {
-      "title": "chipsalliance / adams-bridge",
-      "url": "https://github.com/chipsalliance/adams-bridge",
-      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 84,
-      "forks": 24,
-      "added_stars": "5 stars this week"
+      "stars": 2243,
+      "forks": 866,
+      "added_stars": "9 stars this week"
     },
     {
       "title": "pulp-platform / common_cells",
@@ -42,7 +42,7 @@
       "languageColor": "#DAE1C2",
       "stars": 831,
       "forks": 217,
-      "added_stars": "4 stars this week"
+      "added_stars": "5 stars this week"
     },
     {
       "title": "pulp-platform / axi",
@@ -50,29 +50,9 @@
       "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 1783,
-      "forks": 393,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "verilator / verilator",
-      "url": "https://github.com/verilator/verilator",
-      "description": "Verilator open-source SystemVerilog simulator and lint system",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 4232,
-      "forks": 1047,
-      "added_stars": "28 stars this week"
-    },
-    {
-      "title": "openhwfoundation / cvw",
-      "url": "https://github.com/openhwfoundation/cvw",
-      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 691,
-      "forks": 618,
-      "added_stars": "3 stars this week"
+      "stars": 1784,
+      "forks": 394,
+      "added_stars": "4 stars this week"
     },
     {
       "title": "chipsalliance / caliptra-rtl",
@@ -80,8 +60,18 @@
       "description": "HW Design Collateral for Caliptra RoT IP",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 174,
+      "stars": 175,
       "forks": 113,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "chipsalliance / i3c-core",
+      "url": "https://github.com/chipsalliance/i3c-core",
+      "description": "",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 65,
+      "forks": 41,
       "added_stars": "2 stars this week"
     }
   ]

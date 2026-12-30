@@ -2,27 +2,27 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
-    {
-      "title": "openwrt / packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4699,
-      "forks": 4090,
-      "added_stars": "20 stars this month"
-    },
     {
       "title": "LibreELEC / LibreELEC.tv",
       "url": "https://github.com/LibreELEC/LibreELEC.tv",
       "description": "Just enough OS for KODI",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 2917,
+      "stars": 2920,
       "forks": 1238,
       "added_stars": "50 stars this month"
+    },
+    {
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4700,
+      "forks": 4092,
+      "added_stars": "20 stars this month"
     },
     {
       "title": "freebsd / freebsd-ports",
@@ -40,9 +40,9 @@
       "description": "Source ontology files for the Gene Ontology",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 259,
+      "stars": 260,
       "forks": 48,
-      "added_stars": "4 stars this month"
+      "added_stars": "5 stars this month"
     },
     {
       "title": "ashishb / android-security-awesome",
@@ -51,8 +51,8 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 9946,
-      "forks": 1613,
-      "added_stars": "91 stars this month"
+      "forks": 1615,
+      "added_stars": "94 stars this month"
     },
     {
       "title": "open-telemetry / opentelemetry-proto",
@@ -60,9 +60,9 @@
       "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 838,
+      "stars": 839,
       "forks": 332,
-      "added_stars": "7 stars this month"
+      "added_stars": "9 stars this month"
     },
     {
       "title": "adriannovegil / awesome-observability",
@@ -70,9 +70,9 @@
       "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 757,
-      "forks": 329,
-      "added_stars": "4 stars this month"
+      "stars": 758,
+      "forks": 331,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "dbt-labs / dbt-utils",
@@ -91,8 +91,18 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 1298,
-      "forks": 1632,
-      "added_stars": "51 stars this month"
+      "forks": 1633,
+      "added_stars": "48 stars this month"
+    },
+    {
+      "title": "ROCKNIX / distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1720,
+      "forks": 454,
+      "added_stars": "44 stars this month"
     },
     {
       "title": "motioneye-project / motioneyeos",
@@ -105,24 +115,14 @@
       "added_stars": "7 stars this month"
     },
     {
-      "title": "ROCKNIX / distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
+      "title": "SynoCommunity / spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1719,
-      "forks": 452,
-      "added_stars": "45 stars this month"
-    },
-    {
-      "title": "duhow / xiaoai-patch",
-      "url": "https://github.com/duhow/xiaoai-patch",
-      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 822,
-      "forks": 89,
-      "added_stars": "24 stars this month"
+      "stars": 3243,
+      "forks": 1301,
+      "added_stars": "19 stars this month"
     },
     {
       "title": "shaaravraghu / ClipWallet",
@@ -130,19 +130,19 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 286,
+      "stars": 288,
       "forks": 26,
-      "added_stars": "81 stars this month"
+      "added_stars": "83 stars this month"
     },
     {
-      "title": "SynoCommunity / spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "title": "duhow / xiaoai-patch",
+      "url": "https://github.com/duhow/xiaoai-patch",
+      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 3242,
-      "forks": 1300,
-      "added_stars": "20 stars this month"
+      "stars": 825,
+      "forks": 90,
+      "added_stars": "27 stars this month"
     },
     {
       "title": "cncf / people",
@@ -150,9 +150,19 @@
       "description": "Stores the data that will populate the various people listings on cncf.io",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 190,
-      "forks": 758,
-      "added_stars": "3 stars this month"
+      "stars": 191,
+      "forks": 760,
+      "added_stars": "4 stars this month"
+    },
+    {
+      "title": "open-telemetry / opentelemetry-specification",
+      "url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "description": "Specifications for OpenTelemetry",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4419,
+      "forks": 1018,
+      "added_stars": "22 stars this month"
     },
     {
       "title": "reportportal / reportportal",
@@ -165,44 +175,14 @@
       "added_stars": "10 stars this month"
     },
     {
-      "title": "Ysurac / openmptcprouter",
-      "url": "https://github.com/Ysurac/openmptcprouter",
-      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 2604,
-      "forks": 362,
-      "added_stars": "48 stars this month"
-    },
-    {
-      "title": "open-telemetry / opentelemetry-specification",
-      "url": "https://github.com/open-telemetry/opentelemetry-specification",
-      "description": "Specifications for OpenTelemetry",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4418,
-      "forks": 1018,
-      "added_stars": "23 stars this month"
-    },
-    {
       "title": "thenullastris / Zenith-Launcher",
       "url": "https://github.com/thenullastris/Zenith-Launcher",
       "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 22,
-      "forks": 32,
-      "added_stars": "7 stars this month"
-    },
-    {
-      "title": "liberationfonts / liberation-fonts",
-      "url": "https://github.com/liberationfonts/liberation-fonts",
-      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 621,
       "forks": 34,
-      "added_stars": "14 stars this month"
+      "added_stars": "7 stars this month"
     }
   ]
 }

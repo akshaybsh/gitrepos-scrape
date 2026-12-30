@@ -2,7 +2,7 @@
   "title": "GitHub Bikeshed Languages Daily Trending",
   "description": "Daily Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "gpuweb / gpuweb",
@@ -10,9 +10,9 @@
       "description": "Where the GPU for the Web work happens!",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": 5567,
+      "stars": 5568,
       "forks": 394,
-      "added_stars": "7 stars this week"
+      "added_stars": "6 stars this week"
     },
     {
       "title": "WebAudio / web-audio-api",
@@ -25,16 +25,6 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "w3c / webappsec-permissions-policy",
-      "url": "https://github.com/w3c/webappsec-permissions-policy",
-      "description": "A mechanism to selectively enable and disable browser features and APIs",
-      "language": "Bikeshed",
-      "languageColor": "#5562ac",
-      "stars": 432,
-      "forks": 184,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "whatwg / bluetooth",
       "url": "https://github.com/whatwg/bluetooth",
       "description": "Bluetooth support for the Web.",
@@ -43,6 +33,16 @@
       "stars": 1446,
       "forks": 195,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "w3c / webappsec-permissions-policy",
+      "url": "https://github.com/w3c/webappsec-permissions-policy",
+      "description": "A mechanism to selectively enable and disable browser features and APIs",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": 432,
+      "forks": 184,
+      "added_stars": "0 stars this week"
     }
   ]
 }

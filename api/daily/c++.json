@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
     {
       "title": "google / or-tools",
@@ -10,49 +10,9 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 16769,
-      "forks": 2804,
-      "added_stars": "605 stars today"
-    },
-    {
-      "title": "bpx03 / QEngine",
-      "url": "https://github.com/bpx03/QEngine",
-      "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 460,
-      "forks": 61,
-      "added_stars": "51 stars today"
-    },
-    {
-      "title": "boykopovar / AnyPS5",
-      "url": "https://github.com/boykopovar/AnyPS5",
-      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 64098,
-      "forks": 6217,
-      "added_stars": "32 stars today"
-    },
-    {
-      "title": "qbittorrent / qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 43235,
-      "forks": 5138,
-      "added_stars": "55 stars today"
-    },
-    {
-      "title": "jrouwe / JoltPhysics",
-      "url": "https://github.com/jrouwe/JoltPhysics",
-      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 13840,
-      "forks": 1239,
-      "added_stars": "79 stars today"
+      "stars": 16943,
+      "forks": 2813,
+      "added_stars": "478 stars today"
     },
     {
       "title": "google / filament",
@@ -60,99 +20,49 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 21425,
-      "forks": 2388,
-      "added_stars": "193 stars today"
-    },
-    {
-      "title": "xbmc / xbmc",
-      "url": "https://github.com/xbmc/xbmc",
-      "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 21701,
-      "forks": 6779,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "M-Abozaid / esp32-c3-adblock",
-      "url": "https://github.com/M-Abozaid/esp32-c3-adblock",
-      "description": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 4015,
-      "forks": 463,
+      "stars": 21484,
+      "forks": 2394,
       "added_stars": "82 stars today"
     },
     {
-      "title": "XRPLF / xrpld",
-      "url": "https://github.com/XRPLF/xrpld",
-      "description": "Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++",
+      "title": "jrouwe / JoltPhysics",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5273,
-      "forks": 1766,
-      "added_stars": "0 stars today"
+      "stars": 13916,
+      "forks": 1256,
+      "added_stars": "74 stars today"
     },
     {
-      "title": "PixarAnimationStudios / OpenUSD",
-      "url": "https://github.com/PixarAnimationStudios/OpenUSD",
-      "description": "Universal Scene Description",
+      "title": "simdjson / simdjson",
+      "url": "https://github.com/simdjson/simdjson",
+      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 7838,
-      "forks": 1509,
-      "added_stars": "36 stars today"
+      "stars": 24949,
+      "forks": 1381,
+      "added_stars": "8 stars today"
     },
     {
-      "title": "man-group / ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "description": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "title": "gcc-mirror / gcc",
+      "url": "https://github.com/gcc-mirror/gcc",
+      "description": "",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 3180,
-      "forks": 329,
-      "added_stars": "11 stars today"
+      "stars": 11462,
+      "forks": 4931,
+      "added_stars": "7 stars today"
     },
     {
-      "title": "Sq00ky / Supra-iDrive6-Android-Auto",
-      "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto",
-      "description": "This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.",
+      "title": "TokisanGames / Terrain3D",
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 686,
-      "forks": 160,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "OpenRCT2 / OpenRCT2",
-      "url": "https://github.com/OpenRCT2/OpenRCT2",
-      "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 16740,
-      "forks": 2002,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "OrcaSlicer / OrcaSlicer",
-      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
-      "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 17126,
-      "forks": 3798,
-      "added_stars": "31 stars today"
-    },
-    {
-      "title": "78 / xiaozhi-esp32",
-      "url": "https://github.com/78/xiaozhi-esp32",
-      "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 35324,
-      "forks": 8697,
-      "added_stars": "78 stars today"
+      "stars": 5787,
+      "forks": 560,
+      "added_stars": "57 stars today"
     },
     {
       "title": "dolphin-emu / dolphin",
@@ -160,29 +70,89 @@
       "description": "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 16043,
-      "forks": 3497,
+      "stars": 16053,
+      "forks": 3500,
       "added_stars": "15 stars today"
     },
     {
-      "title": "meshtastic / firmware",
-      "url": "https://github.com/meshtastic/firmware",
-      "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
+      "title": "PixarAnimationStudios / OpenUSD",
+      "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+      "description": "Universal Scene Description",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 8802,
-      "forks": 3055,
-      "added_stars": "10 stars today"
+      "stars": 7847,
+      "forks": 1508,
+      "added_stars": "17 stars today"
     },
     {
-      "title": "FreeCAD / FreeCAD",
-      "url": "https://github.com/FreeCAD/FreeCAD",
-      "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "title": "orailnoor / cross-platform-llm-client",
+      "url": "https://github.com/orailnoor/cross-platform-llm-client",
+      "description": "A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 37122,
-      "forks": 6704,
-      "added_stars": "52 stars today"
+      "stars": 3032,
+      "forks": 575,
+      "added_stars": "16 stars today"
+    },
+    {
+      "title": "recastnavigation / recastnavigation",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 9074,
+      "forks": 2013,
+      "added_stars": "33 stars today"
+    },
+    {
+      "title": "nlohmann / json",
+      "url": "https://github.com/nlohmann/json",
+      "description": "JSON for Modern C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 51203,
+      "forks": 7644,
+      "added_stars": "9 stars today"
+    },
+    {
+      "title": "microsoft / BitNet",
+      "url": "https://github.com/microsoft/BitNet",
+      "description": "Official inference framework for 1-bit LLMs",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 43180,
+      "forks": 4101,
+      "added_stars": "55 stars today"
+    },
+    {
+      "title": "boykopovar / AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 64127,
+      "forks": 6217,
+      "added_stars": "41 stars today"
+    },
+    {
+      "title": "turanszkij / WickedEngine",
+      "url": "https://github.com/turanszkij/WickedEngine",
+      "description": "3D engine with modern graphics",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 7581,
+      "forks": 858,
+      "added_stars": "11 stars today"
+    },
+    {
+      "title": "Niko1221 / Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 71690,
+      "forks": 8038,
+      "added_stars": "567 stars today"
     }
   ]
 }

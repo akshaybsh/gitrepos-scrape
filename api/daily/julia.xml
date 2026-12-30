@@ -4,66 +4,16 @@
   <title>GitHub Julia Languages Daily Trending</title>
   <description>Daily Trending of Julia Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 08:58:04 GMT</pubDate>
-  <item>
-    <title>JuliaLang / julia</title>
-    <link>https://github.com/JuliaLang/julia</link>
-    <description>The Julia Programming Language</description>
-  </item>
-  <item>
-    <title>CliMA / ClimaCore.jl</title>
-    <link>https://github.com/CliMA/ClimaCore.jl</link>
-    <description>GPU-capable dynamical core for the CliMA Earth System Model: spectral-element and finite-difference discretization tools</description>
-  </item>
-  <item>
-    <title>JuliaPlots / Plots.jl</title>
-    <link>https://github.com/JuliaPlots/Plots.jl</link>
-    <description>Powerful convenience for Julia visualizations and data analysis</description>
-  </item>
+  <pubDate>Wed, 30 Dec 2026 08:48:41 GMT</pubDate>
   <item>
     <title>JuliaRegistries / General</title>
     <link>https://github.com/JuliaRegistries/General</link>
     <description>The official registry of general Julia packages</description>
   </item>
   <item>
-    <title>JuliaReach / LazySets.jl</title>
-    <link>https://github.com/JuliaReach/LazySets.jl</link>
-    <description>Scalable symbolic-numeric set computations in Julia</description>
-  </item>
-  <item>
-    <title>CliMA / ClimaAtmos.jl</title>
-    <link>https://github.com/CliMA/ClimaAtmos.jl</link>
-    <description>GPU-capable global atmosphere model of the CliMA Earth System Model, designed for calibration with data assimilation and machine learning</description>
-  </item>
-  <item>
-    <title>LuxDL / Lux.jl</title>
-    <link>https://github.com/LuxDL/Lux.jl</link>
-    <description>Elegant and Performant Deep Learning</description>
-  </item>
-  <item>
-    <title>trixi-framework / Trixi.jl</title>
-    <link>https://github.com/trixi-framework/Trixi.jl</link>
-    <description>Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia</description>
-  </item>
-  <item>
-    <title>FluxML / Flux.jl</title>
-    <link>https://github.com/FluxML/Flux.jl</link>
-    <description>Relax! Flux is the ML library that doesn&#x27;t make you tensor</description>
-  </item>
-  <item>
-    <title>JuliaData / DataFrames.jl</title>
-    <link>https://github.com/JuliaData/DataFrames.jl</link>
-    <description>In-memory tabular data in Julia</description>
-  </item>
-  <item>
-    <title>SciML / ModelingToolkit.jl</title>
-    <link>https://github.com/SciML/ModelingToolkit.jl</link>
-    <description>An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations</description>
-  </item>
-  <item>
-    <title>JuliaLang / Pkg.jl</title>
-    <link>https://github.com/JuliaLang/Pkg.jl</link>
-    <description>Pkg - Package manager for the Julia programming language</description>
+    <title>JuliaLang / julia</title>
+    <link>https://github.com/JuliaLang/julia</link>
+    <description>The Julia Programming Language</description>
   </item>
   <item>
     <title>SciML / OrdinaryDiffEq.jl</title>
@@ -71,9 +21,14 @@
     <description>High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)</description>
   </item>
   <item>
-    <title>CliMA / Oceananigans.jl</title>
-    <link>https://github.com/CliMA/Oceananigans.jl</link>
-    <description>🌊 Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs</description>
+    <title>EnzymeAD / Enzyme.jl</title>
+    <link>https://github.com/EnzymeAD/Enzyme.jl</link>
+    <description>Julia bindings for the Enzyme automatic differentiator</description>
+  </item>
+  <item>
+    <title>JuliaTopOpt / TopOpt.jl</title>
+    <link>https://github.com/JuliaTopOpt/TopOpt.jl</link>
+    <description>A package for binary and continuous, single and multi-material, truss and continuum, 2D and 3D topology optimization on unstructured meshes using automatic differentiation in Julia.</description>
   </item>
 </channel>
 </rss>

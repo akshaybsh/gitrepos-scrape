@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "E3SM-Project / E3SM",
@@ -20,7 +20,7 @@
       "description": "Quantum chemistry and solid state physics software package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1268,
+      "stars": 1269,
       "forks": 538,
       "added_stars": "5 stars this week"
     },
@@ -31,28 +31,8 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 303,
-      "forks": 109,
+      "forks": 110,
       "added_stars": "33 stars this week"
-    },
-    {
-      "title": "OpenFAST / openfast",
-      "url": "https://github.com/OpenFAST/openfast",
-      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1007,
-      "forks": 565,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "wrf-model / WRF",
-      "url": "https://github.com/wrf-model/WRF",
-      "description": "The official repository for the Weather Research and Forecasting (WRF) model",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1839,
-      "forks": 921,
-      "added_stars": "3 stars this week"
     },
     {
       "title": "ESCOMP / CTSM",
@@ -65,14 +45,44 @@
       "added_stars": "2 stars this week"
     },
     {
+      "title": "wrf-model / WRF",
+      "url": "https://github.com/wrf-model/WRF",
+      "description": "The official repository for the Weather Research and Forecasting (WRF) model",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1840,
+      "forks": 922,
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "OpenFAST / openfast",
+      "url": "https://github.com/OpenFAST/openfast",
+      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1007,
+      "forks": 565,
+      "added_stars": "3 stars this week"
+    },
+    {
       "title": "ElmerCSC / elmerfem",
       "url": "https://github.com/ElmerCSC/elmerfem",
       "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1856,
+      "stars": 1862,
       "forks": 431,
-      "added_stars": "18 stars this week"
+      "added_stars": "26 stars this week"
+    },
+    {
+      "title": "NGEET / fates",
+      "url": "https://github.com/NGEET/fates",
+      "description": "repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES)",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 131,
+      "forks": 112,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -83,16 +93,6 @@
       "stars": 411,
       "forks": 826,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "MCSclimate / MCT",
-      "url": "https://github.com/MCSclimate/MCT",
-      "description": "Model Coupling Tookit",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 53,
-      "forks": 21,
-      "added_stars": "0 stars this week"
     }
   ]
 }

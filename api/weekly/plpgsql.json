@@ -2,17 +2,27 @@
   "title": "GitHub Plpgsql Languages Daily Trending",
   "description": "Daily Trending of Plpgsql Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
+    {
+      "title": "TryGhost / node-sqlite3",
+      "url": "https://github.com/TryGhost/node-sqlite3",
+      "description": "SQLite3 bindings for Node.js",
+      "language": "PLpgSQL",
+      "languageColor": "#336790",
+      "stars": 6404,
+      "forks": 842,
+      "added_stars": "0 stars this week"
+    },
     {
       "title": "pgmq / pgmq",
       "url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
       "languageColor": "#336790",
-      "stars": 5464,
+      "stars": 5465,
       "forks": 152,
-      "added_stars": "10 stars this week"
+      "added_stars": "8 stars this week"
     }
   ]
 }

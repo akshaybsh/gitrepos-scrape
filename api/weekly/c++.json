@@ -2,37 +2,27 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
-    {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 13073,
-      "forks": 1371,
-      "added_stars": "1,672 stars this week"
-    },
     {
       "title": "google / or-tools",
       "url": "https://github.com/google/or-tools",
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 16772,
-      "forks": 2804,
-      "added_stars": "1,609 stars this week"
+      "stars": 16943,
+      "forks": 2813,
+      "added_stars": "2,132 stars this week"
     },
     {
-      "title": "electron / electron",
-      "url": "https://github.com/electron/electron",
-      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "title": "deepseek-ai / 3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 124702,
-      "forks": 18027,
-      "added_stars": "302 stars this week"
+      "stars": 13090,
+      "forks": 1377,
+      "added_stars": "1,095 stars this week"
     },
     {
       "title": "godotengine / godot",
@@ -40,19 +30,19 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 123131,
-      "forks": 28188,
-      "added_stars": "664 stars this week"
+      "stars": 123206,
+      "forks": 28204,
+      "added_stars": "670 stars this week"
     },
     {
-      "title": "dmlc / xgboost",
-      "url": "https://github.com/dmlc/xgboost",
-      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "title": "electron / electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 29266,
-      "forks": 9065,
-      "added_stars": "167 stars this week"
+      "stars": 124711,
+      "forks": 18023,
+      "added_stars": "271 stars this week"
     },
     {
       "title": "jrouwe / JoltPhysics",
@@ -60,49 +50,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 13840,
-      "forks": 1239,
-      "added_stars": "412 stars this week"
-    },
-    {
-      "title": "0xShug0 / audio.cpp",
-      "url": "https://github.com/0xShug0/audio.cpp",
-      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 5205,
-      "forks": 705,
-      "added_stars": "247 stars this week"
-    },
-    {
-      "title": "ClickHouse / ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 51824,
-      "forks": 9565,
-      "added_stars": "185 stars this week"
-    },
-    {
-      "title": "mongodb / mongo",
-      "url": "https://github.com/mongodb/mongo",
-      "description": "The MongoDB Database",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 28864,
-      "forks": 5878,
-      "added_stars": "143 stars this week"
-    },
-    {
-      "title": "villevu / UnhobbleX",
-      "url": "https://github.com/villevu/UnhobbleX",
-      "description": "Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 2764,
-      "forks": 81,
-      "added_stars": "682 stars this week"
+      "stars": 13916,
+      "forks": 1256,
+      "added_stars": "444 stars this week"
     },
     {
       "title": "google / filament",
@@ -110,9 +60,49 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 21425,
-      "forks": 2388,
-      "added_stars": "429 stars this week"
+      "stars": 21484,
+      "forks": 2394,
+      "added_stars": "533 stars this week"
+    },
+    {
+      "title": "mongodb / mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 28856,
+      "forks": 5878,
+      "added_stars": "127 stars this week"
+    },
+    {
+      "title": "0xShug0 / audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 5229,
+      "forks": 714,
+      "added_stars": "258 stars this week"
+    },
+    {
+      "title": "dmlc / xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 29261,
+      "forks": 9070,
+      "added_stars": "136 stars this week"
+    },
+    {
+      "title": "IPADS-SAI / Mobiinfer-Android",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 1429,
+      "forks": 156,
+      "added_stars": "496 stars this week"
     },
     {
       "title": "react / react-native",
@@ -120,9 +110,19 @@
       "description": "A framework for building native applications using React",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 127263,
-      "forks": 25541,
-      "added_stars": "107 stars this week"
+      "stars": 127261,
+      "forks": 25537,
+      "added_stars": "77 stars this week"
+    },
+    {
+      "title": "ClickHouse / ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 51828,
+      "forks": 9563,
+      "added_stars": "156 stars this week"
     },
     {
       "title": "microsoft / onnxruntime",
@@ -130,9 +130,9 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 346,
-      "forks": 229,
-      "added_stars": "103 stars this week"
+      "stars": 362,
+      "forks": 235,
+      "added_stars": "94 stars this week"
     },
     {
       "title": "incoai / splash",
@@ -140,49 +140,29 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5257,
-      "forks": 588,
-      "added_stars": "557 stars this week"
+      "stars": 5335,
+      "forks": 600,
+      "added_stars": "569 stars this week"
     },
     {
-      "title": "official-stockfish / Stockfish",
-      "url": "https://github.com/official-stockfish/Stockfish",
-      "description": "A free and strong UCI chess engine",
+      "title": "k2-fsa / sherpa-onnx",
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 18058,
-      "forks": 3319,
-      "added_stars": "164 stars this week"
+      "stars": 17021,
+      "forks": 2101,
+      "added_stars": "199 stars this week"
     },
     {
-      "title": "tensorflow / tensorflow",
-      "url": "https://github.com/tensorflow/tensorflow",
-      "description": "An Open Source Machine Learning Framework for Everyone",
+      "title": "telegramdesktop / tdesktop",
+      "url": "https://github.com/telegramdesktop/tdesktop",
+      "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 200437,
-      "forks": 76826,
-      "added_stars": "348 stars this week"
-    },
-    {
-      "title": "grpc / grpc",
-      "url": "https://github.com/grpc/grpc",
-      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 45567,
-      "forks": 11347,
-      "added_stars": "70 stars this week"
-    },
-    {
-      "title": "emscripten-core / emscripten",
-      "url": "https://github.com/emscripten-core/emscripten",
-      "description": "Emscripten: An LLVM-to-WebAssembly Compiler",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 27852,
-      "forks": 3606,
-      "added_stars": "17 stars this week"
+      "stars": 34077,
+      "forks": 8038,
+      "added_stars": "94 stars this week"
     }
   ]
 }

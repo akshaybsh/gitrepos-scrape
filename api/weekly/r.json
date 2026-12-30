@@ -2,7 +2,7 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "plotly / plotly.R",
@@ -12,16 +12,6 @@
       "languageColor": "#198CE7",
       "stars": 2682,
       "forks": 642,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "sparklyr / sparklyr",
-      "url": "https://github.com/sparklyr/sparklyr",
-      "description": "R interface for Apache Spark",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 972,
-      "forks": 310,
       "added_stars": "0 stars this week"
     },
     {
@@ -35,6 +25,26 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "sparklyr / sparklyr",
+      "url": "https://github.com/sparklyr/sparklyr",
+      "description": "R interface for Apache Spark",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 972,
+      "forks": 310,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "PecanProject / pecan",
+      "url": "https://github.com/PecanProject/pecan",
+      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 259,
+      "forks": 358,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "rstudio / shiny",
       "url": "https://github.com/rstudio/shiny",
       "description": "Easy interactive web applications with R",
@@ -42,7 +52,7 @@
       "languageColor": "#198CE7",
       "stars": 5712,
       "forks": 1894,
-      "added_stars": "3 stars this week"
+      "added_stars": "2 stars this week"
     },
     {
       "title": "benjjneb / dada2",
@@ -52,27 +62,7 @@
       "languageColor": "#198CE7",
       "stars": 562,
       "forks": 179,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "PecanProject / pecan",
-      "url": "https://github.com/PecanProject/pecan",
-      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 259,
-      "forks": 356,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "satijalab / seurat",
-      "url": "https://github.com/satijalab/seurat",
-      "description": "R toolkit for single cell genomics",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 2832,
-      "forks": 1003,
-      "added_stars": "3 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "r-spatial / sf",
@@ -81,8 +71,18 @@
       "language": "R",
       "languageColor": "#198CE7",
       "stars": 1459,
-      "forks": 313,
+      "forks": 315,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "satijalab / seurat",
+      "url": "https://github.com/satijalab/seurat",
+      "description": "R toolkit for single cell genomics",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 2833,
+      "forks": 1003,
+      "added_stars": "3 stars this week"
     }
   ]
 }

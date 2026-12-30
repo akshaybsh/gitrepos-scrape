@@ -4,7 +4,7 @@
   <title>GitHub Vim-script Languages Daily Trending</title>
   <description>Daily Trending of Vim-script Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
   <item>
     <title>vim / vim</title>
     <link>https://github.com/vim/vim</link>
@@ -21,6 +21,11 @@
     <description>A tree explorer plugin for vim.</description>
   </item>
   <item>
+    <title>mbbill / undotree</title>
+    <link>https://github.com/mbbill/undotree</link>
+    <description>The undo history visualizer for VIM</description>
+  </item>
+  <item>
     <title>junegunn / vim-plug</title>
     <link>https://github.com/junegunn/vim-plug</link>
     <description>🌺 Minimalist Vim Plugin Manager</description>
@@ -29,11 +34,6 @@
     <title>dense-analysis / ale</title>
     <link>https://github.com/dense-analysis/ale</link>
     <description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
-  </item>
-  <item>
-    <title>rust-lang / rust.vim</title>
-    <link>https://github.com/rust-lang/rust.vim</link>
-    <description>Vim configuration for Rust.</description>
   </item>
   <item>
     <title>tpope / vim-commentary</title>
@@ -51,14 +51,24 @@
     <description>lean &amp; mean status/tabline for vim that&#x27;s light as air</description>
   </item>
   <item>
-    <title>sainnhe / gruvbox-material</title>
-    <link>https://github.com/sainnhe/gruvbox-material</link>
-    <description>Gruvbox with Material Palette</description>
+    <title>tpope / vim-rhubarb</title>
+    <link>https://github.com/tpope/vim-rhubarb</link>
+    <description>rhubarb.vim: GitHub extension for fugitive.vim</description>
   </item>
   <item>
     <title>derekhe / msfs2020-map-enhancement</title>
     <link>https://github.com/derekhe/msfs2020-map-enhancement</link>
     <description>MSFS2020 Map Enhancement</description>
+  </item>
+  <item>
+    <title>kristijanhusak / vim-dadbod-ui</title>
+    <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
+    <description>Simple UI for https://github.com/tpope/vim-dadbod</description>
+  </item>
+  <item>
+    <title>vim-test / vim-test</title>
+    <link>https://github.com/vim-test/vim-test</link>
+    <description>Run your tests at the speed of thought</description>
   </item>
   <item>
     <title>github / copilot.vim</title>
@@ -69,21 +79,6 @@
     <title>preservim / nerdcommenter</title>
     <link>https://github.com/preservim/nerdcommenter</link>
     <description>Vim plugin for intensely nerdy commenting powers</description>
-  </item>
-  <item>
-    <title>fatih / vim-go</title>
-    <link>https://github.com/fatih/vim-go</link>
-    <description>Go development plugin for Vim</description>
-  </item>
-  <item>
-    <title>mbbill / undotree</title>
-    <link>https://github.com/mbbill/undotree</link>
-    <description>The undo history visualizer for VIM</description>
-  </item>
-  <item>
-    <title>godlygeek / tabular</title>
-    <link>https://github.com/godlygeek/tabular</link>
-    <description>Vim script for text filtering and alignment</description>
   </item>
 </channel>
 </rss>

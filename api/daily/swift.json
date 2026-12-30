@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
     {
       "title": "LiveContainer / LiveContainer",
@@ -10,19 +10,9 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 16140,
-      "forks": 1552,
-      "added_stars": "83 stars today"
-    },
-    {
-      "title": "ProjectClash / Clash-Client",
-      "url": "https://github.com/ProjectClash/Clash-Client",
-      "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 785,
-      "forks": 83,
-      "added_stars": "34 stars today"
+      "stars": 16208,
+      "forks": 1561,
+      "added_stars": "87 stars today"
     },
     {
       "title": "altstoreio / AltStore",
@@ -30,9 +20,19 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 15407,
-      "forks": 2015,
-      "added_stars": "26 stars today"
+      "stars": 15428,
+      "forks": 2048,
+      "added_stars": "19 stars today"
+    },
+    {
+      "title": "ProjectClash / Clash-Client",
+      "url": "https://github.com/ProjectClash/Clash-Client",
+      "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 796,
+      "forks": 85,
+      "added_stars": "11 stars today"
     },
     {
       "title": "fxgl / steamac",
@@ -40,49 +40,19 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 3876,
-      "forks": 175,
-      "added_stars": "35 stars today"
+      "stars": 3916,
+      "forks": 176,
+      "added_stars": "39 stars today"
     },
     {
-      "title": "exelban / stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
+      "title": "sw33tLie / macshot",
+      "url": "https://github.com/sw33tLie/macshot",
+      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 44315,
-      "forks": 1740,
-      "added_stars": "34 stars today"
-    },
-    {
-      "title": "FrizzleM / SideInstaller",
-      "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An iOS port of iLoader, but fully on-device on iOS 27",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 3333,
-      "forks": 265,
-      "added_stars": "34 stars today"
-    },
-    {
-      "title": "linearmouse / linearmouse",
-      "url": "https://github.com/linearmouse/linearmouse",
-      "description": "The mouse and trackpad utility for Mac.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 7404,
-      "forks": 227,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "altic-dev / FluidVoice",
-      "url": "https://github.com/altic-dev/FluidVoice",
-      "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 13880,
-      "forks": 1078,
-      "added_stars": "29 stars today"
+      "stars": 4800,
+      "forks": 348,
+      "added_stars": "49 stars today"
     },
     {
       "title": "rooootdev / lara",
@@ -90,29 +60,49 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 1744,
-      "forks": 266,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "LNPANDY / NX2Apple",
-      "url": "https://github.com/LNPANDY/NX2Apple",
-      "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 11166,
-      "forks": 1308,
-      "added_stars": "61 stars today"
-    },
-    {
-      "title": "Aminark / legado-ios",
-      "url": "https://github.com/Aminark/legado-ios",
-      "description": "小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 555,
-      "forks": 129,
+      "stars": 1754,
+      "forks": 269,
       "added_stars": "12 stars today"
+    },
+    {
+      "title": "lingyired / status-trio",
+      "url": "https://github.com/lingyired/status-trio",
+      "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 2661,
+      "forks": 144,
+      "added_stars": "30 stars today"
+    },
+    {
+      "title": "gnachman / iTerm2",
+      "url": "https://github.com/gnachman/iTerm2",
+      "description": "iTerm2 is a terminal emulator for Mac OS X that does amazing things.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 18414,
+      "forks": 1624,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "onehumanbeing / esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 6529,
+      "forks": 895,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "openai / tart",
+      "url": "https://github.com/openai/tart",
+      "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 8520,
+      "forks": 486,
+      "added_stars": "18 stars today"
     },
     {
       "title": "jaywcjlove / awesome-mac",
@@ -120,29 +110,19 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 122011,
-      "forks": 12035,
-      "added_stars": "85 stars today"
+      "stars": 122082,
+      "forks": 12099,
+      "added_stars": "74 stars today"
     },
     {
-      "title": "Ebullioscopic / Atoll",
-      "url": "https://github.com/Ebullioscopic/Atoll",
-      "description": "Dynamic Island for macOS",
+      "title": "FrizzleM / SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 5558,
-      "forks": 437,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "open-meteo / open-meteo",
-      "url": "https://github.com/open-meteo/open-meteo",
-      "description": "Free Weather Forecast API for non-commercial use",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 6900,
-      "forks": 539,
-      "added_stars": "10 stars today"
+      "stars": 3376,
+      "forks": 266,
+      "added_stars": "46 stars today"
     }
   ]
 }

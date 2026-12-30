@@ -4,21 +4,16 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
-  <item>
-    <title>deepseek-ai / 3FS</title>
-    <link>https://github.com/deepseek-ai/3FS</link>
-    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-  </item>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
   <item>
     <title>google / or-tools</title>
     <link>https://github.com/google/or-tools</link>
     <description>Google&#x27;s Operations Research tools:</description>
   </item>
   <item>
-    <title>electron / electron</title>
-    <link>https://github.com/electron/electron</link>
-    <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
+    <title>deepseek-ai / 3FS</title>
+    <link>https://github.com/deepseek-ai/3FS</link>
+    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
   </item>
   <item>
     <title>godotengine / godot</title>
@@ -26,9 +21,9 @@
     <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
   </item>
   <item>
-    <title>dmlc / xgboost</title>
-    <link>https://github.com/dmlc/xgboost</link>
-    <description>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
+    <title>electron / electron</title>
+    <link>https://github.com/electron/electron</link>
+    <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
   </item>
   <item>
     <title>jrouwe / JoltPhysics</title>
@@ -36,14 +31,9 @@
     <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
   </item>
   <item>
-    <title>0xShug0 / audio.cpp</title>
-    <link>https://github.com/0xShug0/audio.cpp</link>
-    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
-  </item>
-  <item>
-    <title>ClickHouse / ClickHouse</title>
-    <link>https://github.com/ClickHouse/ClickHouse</link>
-    <description>ClickHouse® is a real-time analytics database management system</description>
+    <title>google / filament</title>
+    <link>https://github.com/google/filament</link>
+    <description>Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2</description>
   </item>
   <item>
     <title>mongodb / mongo</title>
@@ -51,19 +41,29 @@
     <description>The MongoDB Database</description>
   </item>
   <item>
-    <title>villevu / UnhobbleX</title>
-    <link>https://github.com/villevu/UnhobbleX</link>
-    <description>Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.</description>
+    <title>0xShug0 / audio.cpp</title>
+    <link>https://github.com/0xShug0/audio.cpp</link>
+    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
   </item>
   <item>
-    <title>google / filament</title>
-    <link>https://github.com/google/filament</link>
-    <description>Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2</description>
+    <title>dmlc / xgboost</title>
+    <link>https://github.com/dmlc/xgboost</link>
+    <description>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
+  </item>
+  <item>
+    <title>IPADS-SAI / Mobiinfer-Android</title>
+    <link>https://github.com/IPADS-SAI/Mobiinfer-Android</link>
+    <description>An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.</description>
   </item>
   <item>
     <title>react / react-native</title>
     <link>https://github.com/react/react-native</link>
     <description>A framework for building native applications using React</description>
+  </item>
+  <item>
+    <title>ClickHouse / ClickHouse</title>
+    <link>https://github.com/ClickHouse/ClickHouse</link>
+    <description>ClickHouse® is a real-time analytics database management system</description>
   </item>
   <item>
     <title>microsoft / onnxruntime</title>
@@ -76,24 +76,14 @@
     <description>A local inference engine for Apple silicon, built around the model.</description>
   </item>
   <item>
-    <title>official-stockfish / Stockfish</title>
-    <link>https://github.com/official-stockfish/Stockfish</link>
-    <description>A free and strong UCI chess engine</description>
+    <title>k2-fsa / sherpa-onnx</title>
+    <link>https://github.com/k2-fsa/sherpa-onnx</link>
+    <description>Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages</description>
   </item>
   <item>
-    <title>tensorflow / tensorflow</title>
-    <link>https://github.com/tensorflow/tensorflow</link>
-    <description>An Open Source Machine Learning Framework for Everyone</description>
-  </item>
-  <item>
-    <title>grpc / grpc</title>
-    <link>https://github.com/grpc/grpc</link>
-    <description>C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)</description>
-  </item>
-  <item>
-    <title>emscripten-core / emscripten</title>
-    <link>https://github.com/emscripten-core/emscripten</link>
-    <description>Emscripten: An LLVM-to-WebAssembly Compiler</description>
+    <title>telegramdesktop / tdesktop</title>
+    <link>https://github.com/telegramdesktop/tdesktop</link>
+    <description>Telegram Desktop messaging app</description>
   </item>
 </channel>
 </rss>

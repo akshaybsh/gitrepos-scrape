@@ -2,17 +2,27 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
+    {
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 11974,
+      "forks": 742,
+      "added_stars": "3,593 stars this week"
+    },
     {
       "title": "mrdoob / three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 123280,
-      "forks": 37599,
-      "added_stars": "1,335 stars this week"
+      "stars": 123436,
+      "forks": 37623,
+      "added_stars": "1,310 stars this week"
     },
     {
       "title": "sveltejs / svelte",
@@ -20,29 +30,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 90536,
-      "forks": 5476,
-      "added_stars": "403 stars this week"
-    },
-    {
-      "title": "google-gemini / demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 11738,
-      "forks": 730,
-      "added_stars": "3,496 stars this week"
-    },
-    {
-      "title": "mui / material-ui",
-      "url": "https://github.com/mui/material-ui",
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 99617,
-      "forks": 32468,
-      "added_stars": "108 stars this week"
+      "stars": 90553,
+      "forks": 5477,
+      "added_stars": "393 stars this week"
     },
     {
       "title": "webpack / webpack",
@@ -50,29 +40,19 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 66027,
-      "forks": 9515,
-      "added_stars": "55 stars this week"
+      "stars": 66019,
+      "forks": 9512,
+      "added_stars": "33 stars this week"
     },
     {
-      "title": "chartjs / Chart.js",
-      "url": "https://github.com/chartjs/Chart.js",
-      "description": "Simple HTML5 Charts using the <canvas> tag",
+      "title": "mui / material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 67931,
-      "forks": 12084,
-      "added_stars": "76 stars this week"
-    },
-    {
-      "title": "twbs / bootstrap",
-      "url": "https://github.com/twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 175699,
-      "forks": 78569,
-      "added_stars": "546 stars this week"
+      "stars": 99615,
+      "forks": 32464,
+      "added_stars": "95 stars this week"
     },
     {
       "title": "HeyPuter / everything",
@@ -80,29 +60,19 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 16265,
-      "forks": 1617,
-      "added_stars": "4,821 stars this week"
+      "stars": 18280,
+      "forks": 1736,
+      "added_stars": "5,631 stars this week"
     },
     {
-      "title": "HiveForensics-AI / knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "title": "chartjs / Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 1432,
-      "forks": 482,
-      "added_stars": "263 stars this week"
-    },
-    {
-      "title": "greensock / GSAP",
-      "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 33298,
-      "forks": 2717,
-      "added_stars": "565 stars this week"
+      "stars": 67930,
+      "forks": 12110,
+      "added_stars": "46 stars this week"
     },
     {
       "title": "vercel / next.js",
@@ -110,39 +80,9 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 144176,
-      "forks": 32191,
-      "added_stars": "302 stars this week"
-    },
-    {
-      "title": "fastify / fastify",
-      "url": "https://github.com/fastify/fastify",
-      "description": "Fast and low overhead web framework, for Node.js",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 37582,
-      "forks": 3132,
-      "added_stars": "70 stars this week"
-    },
-    {
-      "title": "eslint / eslint",
-      "url": "https://github.com/eslint/eslint",
-      "description": "Find and fix problems in your JavaScript code.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 27840,
-      "forks": 5252,
-      "added_stars": "135 stars this week"
-    },
-    {
-      "title": "open-gsd / gsd-core",
-      "url": "https://github.com/open-gsd/gsd-core",
-      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 12696,
-      "forks": 950,
-      "added_stars": "241 stars this week"
+      "stars": 144191,
+      "forks": 32179,
+      "added_stars": "287 stars this week"
     },
     {
       "title": "axios / axios",
@@ -150,9 +90,59 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 109634,
-      "forks": 12167,
-      "added_stars": "195 stars this week"
+      "stars": 109629,
+      "forks": 12165,
+      "added_stars": "174 stars this week"
+    },
+    {
+      "title": "open-gsd / gsd-core",
+      "url": "https://github.com/open-gsd/gsd-core",
+      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 12716,
+      "forks": 951,
+      "added_stars": "236 stars this week"
+    },
+    {
+      "title": "eslint / eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 27827,
+      "forks": 5257,
+      "added_stars": "93 stars this week"
+    },
+    {
+      "title": "playcanvas / engine",
+      "url": "https://github.com/playcanvas/engine",
+      "description": "Open-source web graphics engine built on WebGPU and WebGL2",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 17653,
+      "forks": 2127,
+      "added_stars": "101 stars this week"
+    },
+    {
+      "title": "jaisurya-dev-art / rigby2d",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "description": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 824,
+      "forks": 98,
+      "added_stars": "152 stars this week"
+    },
+    {
+      "title": "greensock / GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 33403,
+      "forks": 2720,
+      "added_stars": "554 stars this week"
     }
   ]
 }

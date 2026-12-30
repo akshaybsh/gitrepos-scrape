@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
     {
       "title": "googleapis / googleapis",
@@ -10,19 +10,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8883,
+      "stars": 8884,
       "forks": 2644,
       "added_stars": "49 stars this month"
-    },
-    {
-      "title": "uber / hermetic_cc_toolchain",
-      "url": "https://github.com/uber/hermetic_cc_toolchain",
-      "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 407,
-      "forks": 96,
-      "added_stars": "1 star this month"
     },
     {
       "title": "bazelbuild / rules_rust",
@@ -35,6 +25,16 @@
       "added_stars": "8 stars this month"
     },
     {
+      "title": "uber / hermetic_cc_toolchain",
+      "url": "https://github.com/uber/hermetic_cc_toolchain",
+      "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 407,
+      "forks": 96,
+      "added_stars": "2 stars this month"
+    },
+    {
       "title": "cncf / xds",
       "url": "https://github.com/cncf/xds",
       "description": "xDS API Working Group",
@@ -45,6 +45,16 @@
       "added_stars": "1 star this month"
     },
     {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 407,
+      "forks": 1028,
+      "added_stars": "4 stars this month"
+    },
+    {
       "title": "bazelbuild / rules_swift",
       "url": "https://github.com/bazelbuild/rules_swift",
       "description": "Bazel rules to build Swift on Apple and Linux platforms",
@@ -52,16 +62,6 @@
       "languageColor": "#76d275",
       "stars": 358,
       "forks": 190,
-      "added_stars": "3 stars this month"
-    },
-    {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 406,
-      "forks": 1027,
       "added_stars": "3 stars this month"
     },
     {
@@ -90,7 +90,7 @@
       "description": "Bazel Python Rules",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 696,
+      "stars": 695,
       "forks": 755,
       "added_stars": "3 stars this month"
     },

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
     {
       "title": "BaaRai / ARTEX",
@@ -10,9 +10,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 57041,
-      "forks": 20432,
-      "added_stars": "32,080 stars this month"
+      "stars": 58800,
+      "forks": 21117,
+      "added_stars": "32,580 stars this month"
     },
     {
       "title": "traefik / traefik",
@@ -20,9 +20,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 66240,
-      "forks": 6447,
-      "added_stars": "743 stars this month"
+      "stars": 66252,
+      "forks": 6446,
+      "added_stars": "733 stars this month"
     },
     {
       "title": "avelino / awesome-go",
@@ -30,19 +30,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 202589,
-      "forks": 13924,
-      "added_stars": "6,514 stars this month"
-    },
-    {
-      "title": "grafana / grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 78637,
-      "forks": 15134,
-      "added_stars": "871 stars this month"
+      "stars": 202806,
+      "forks": 13923,
+      "added_stars": "6,567 stars this month"
     },
     {
       "title": "tailscale / tailscale",
@@ -50,9 +40,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41955,
-      "forks": 3787,
-      "added_stars": "2,422 stars this month"
+      "stars": 42043,
+      "forks": 3799,
+      "added_stars": "2,463 stars this month"
     },
     {
       "title": "gofiber / fiber",
@@ -60,9 +50,19 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41231,
-      "forks": 2231,
+      "stars": 41243,
+      "forks": 2229,
       "added_stars": "1,074 stars this month"
+    },
+    {
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78638,
+      "forks": 15137,
+      "added_stars": "795 stars this month"
     },
     {
       "title": "multica-ai / multica",
@@ -70,9 +70,9 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62179,
-      "forks": 8175,
-      "added_stars": "4,053 stars this month"
+      "stars": 62382,
+      "forks": 8192,
+      "added_stars": "4,127 stars this month"
     },
     {
       "title": "syncthing / syncthing",
@@ -80,9 +80,9 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 92297,
-      "forks": 5734,
-      "added_stars": "1,692 stars this month"
+      "stars": 92326,
+      "forks": 5733,
+      "added_stars": "1,676 stars this month"
     },
     {
       "title": "k3s-io / k3s",
@@ -91,68 +91,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": 34866,
-      "forks": 2854,
-      "added_stars": "444 stars this month"
-    },
-    {
-      "title": "aquasecurity / trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41476,
-      "forks": 1144,
-      "added_stars": "1,696 stars this month"
-    },
-    {
-      "title": "GopeedLab / gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30630,
-      "forks": 2008,
-      "added_stars": "2,629 stars this month"
-    },
-    {
-      "title": "rclone / rclone",
-      "url": "https://github.com/rclone/rclone",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 62026,
-      "forks": 5970,
-      "added_stars": "859 stars this month"
-    },
-    {
-      "title": "rancher / rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26507,
-      "forks": 3277,
-      "added_stars": "480 stars this month"
-    },
-    {
-      "title": "istio / istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 38651,
-      "forks": 8533,
-      "added_stars": "151 stars this month"
-    },
-    {
-      "title": "t8y2 / motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5950,
-      "forks": 565,
-      "added_stars": "3,497 stars this month"
+      "forks": 2848,
+      "added_stars": "439 stars this month"
     },
     {
       "title": "RuoJi6 / ARTEX",
@@ -160,9 +100,59 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4525,
-      "forks": 2597,
-      "added_stars": "1,789 stars this month"
+      "stars": 4598,
+      "forks": 2645,
+      "added_stars": "1,834 stars this month"
+    },
+    {
+      "title": "rancher / rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26504,
+      "forks": 3271,
+      "added_stars": "476 stars this month"
+    },
+    {
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41505,
+      "forks": 1150,
+      "added_stars": "1,701 stars this month"
+    },
+    {
+      "title": "rclone / rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 62045,
+      "forks": 5975,
+      "added_stars": "858 stars this month"
+    },
+    {
+      "title": "GopeedLab / gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30674,
+      "forks": 2011,
+      "added_stars": "2,621 stars this month"
+    },
+    {
+      "title": "istio / istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38646,
+      "forks": 8523,
+      "added_stars": "155 stars this month"
     },
     {
       "title": "juanfont / headscale",
@@ -170,39 +160,9 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47509,
+      "stars": 47546,
       "forks": 2703,
-      "added_stars": "1,399 stars this month"
-    },
-    {
-      "title": "fluxcd / flux2",
-      "url": "https://github.com/fluxcd/flux2",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8885,
-      "forks": 864,
-      "added_stars": "365 stars this month"
-    },
-    {
-      "title": "cli / cli",
-      "url": "https://github.com/cli/cli",
-      "description": "GitHub’s official command line tool",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 47894,
-      "forks": 9509,
-      "added_stars": "904 stars this month"
-    },
-    {
-      "title": "ollama / ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 191786,
-      "forks": 19982,
-      "added_stars": "4,122 stars this month"
+      "added_stars": "1,402 stars this month"
     },
     {
       "title": "restic / restic",
@@ -210,9 +170,9 @@
       "description": "Fast, secure, efficient backup program",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 38327,
-      "forks": 2081,
-      "added_stars": "936 stars this month"
+      "stars": 38375,
+      "forks": 2083,
+      "added_stars": "950 stars this month"
     },
     {
       "title": "navidrome / navidrome",
@@ -220,9 +180,49 @@
       "description": "🎧 Your Personal Streaming Service",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 25633,
+      "stars": 25662,
       "forks": 1934,
-      "added_stars": "701 stars this month"
+      "added_stars": "680 stars this month"
+    },
+    {
+      "title": "ollama / ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 191910,
+      "forks": 20014,
+      "added_stars": "4,139 stars this month"
+    },
+    {
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 96911,
+      "forks": 11880,
+      "added_stars": "1,815 stars this month"
+    },
+    {
+      "title": "cli / cli",
+      "url": "https://github.com/cli/cli",
+      "description": "GitHub’s official command line tool",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47912,
+      "forks": 9507,
+      "added_stars": "905 stars this month"
+    },
+    {
+      "title": "fluxcd / flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8879,
+      "forks": 861,
+      "added_stars": "362 stars this month"
     },
     {
       "title": "gohugoio / hugo",
@@ -230,19 +230,19 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 91106,
-      "forks": 8495,
-      "added_stars": "635 stars this month"
+      "stars": 91110,
+      "forks": 8498,
+      "added_stars": "634 stars this month"
     },
     {
-      "title": "pocket-id / pocket-id",
-      "url": "https://github.com/pocket-id/pocket-id",
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "title": "prometheus / prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11321,
-      "forks": 397,
-      "added_stars": "820 stars this month"
+      "stars": 68536,
+      "forks": 11235,
+      "added_stars": "1,032 stars this month"
     }
   ]
 }

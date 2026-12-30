@@ -2,27 +2,27 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
-    {
-      "title": "matter-labs / era-contracts",
-      "url": "https://github.com/matter-labs/era-contracts",
-      "description": "Smart Contract Submodule For zkSync Era",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 538,
-      "forks": 429,
-      "added_stars": "0 stars today"
-    },
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
       "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 27401,
+      "stars": 27400,
       "forks": 12435,
       "added_stars": "1 star today"
+    },
+    {
+      "title": "morpho-org / morpho-optimizers",
+      "url": "https://github.com/morpho-org/morpho-optimizers",
+      "description": "Core contracts of Morpho Optimizers.",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 141,
+      "forks": 24,
+      "added_stars": "0 stars today"
     },
     {
       "title": "foundry-rs / forge-std",
@@ -50,19 +50,9 @@
       "description": "ERC4626 Property Tests",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 229,
+      "stars": 230,
       "forks": 49,
       "added_stars": "1 star today"
-    },
-    {
-      "title": "Vectorized / solady",
-      "url": "https://github.com/Vectorized/solady",
-      "description": "Optimized Solidity snippets.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 3401,
-      "forks": 509,
-      "added_stars": "0 stars today"
     },
     {
       "title": "transmissions11 / solmate",
@@ -72,7 +62,7 @@
       "languageColor": "#AA6746",
       "stars": 4290,
       "forks": 701,
-      "added_stars": "0 stars today"
+      "added_stars": "1 star today"
     },
     {
       "title": "OpenZeppelin / openzeppelin-foundry-upgrades",
@@ -82,16 +72,16 @@
       "languageColor": "#AA6746",
       "stars": 260,
       "forks": 45,
-      "added_stars": "2 stars today"
+      "added_stars": "1 star today"
     },
     {
-      "title": "celo-org / celo-monorepo",
-      "url": "https://github.com/celo-org/celo-monorepo",
-      "description": "Official repository for core projects comprising the Celo platform",
+      "title": "Vectorized / solady",
+      "url": "https://github.com/Vectorized/solady",
+      "description": "Optimized Solidity snippets.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 827,
-      "forks": 481,
+      "stars": 3400,
+      "forks": 509,
       "added_stars": "0 stars today"
     },
     {
@@ -102,6 +92,16 @@
       "languageColor": "#AA6746",
       "stars": 960,
       "forks": 312,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Uniswap / v4-core",
+      "url": "https://github.com/Uniswap/v4-core",
+      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 2564,
+      "forks": 1356,
       "added_stars": "0 stars today"
     }
   ]

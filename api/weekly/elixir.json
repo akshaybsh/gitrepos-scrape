@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "elixir-lang / elixir",
@@ -10,19 +10,9 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 26843,
-      "forks": 3573,
-      "added_stars": "59 stars this week"
-    },
-    {
-      "title": "livebook-dev / livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6134,
-      "forks": 552,
-      "added_stars": "85 stars this week"
+      "stars": 26836,
+      "forks": 3569,
+      "added_stars": "25 stars this week"
     },
     {
       "title": "plausible / analytics",
@@ -30,19 +20,19 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30262,
-      "forks": 1993,
-      "added_stars": "82 stars this week"
+      "stars": 30264,
+      "forks": 1992,
+      "added_stars": "63 stars this week"
     },
     {
-      "title": "tuist / tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "title": "livebook-dev / livebook",
+      "url": "https://github.com/livebook-dev/livebook",
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5897,
-      "forks": 792,
-      "added_stars": "14 stars this week"
+      "stars": 6142,
+      "forks": 554,
+      "added_stars": "72 stars this week"
     },
     {
       "title": "teslamate-org / teslamate",
@@ -50,9 +40,19 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9462,
-      "forks": 1066,
-      "added_stars": "37 stars this week"
+      "stars": 9468,
+      "forks": 1068,
+      "added_stars": "35 stars this week"
+    },
+    {
+      "title": "tuist / tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 5900,
+      "forks": 792,
+      "added_stars": "15 stars this week"
     },
     {
       "title": "firezone / firezone",
@@ -61,8 +61,18 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 9233,
-      "forks": 473,
-      "added_stars": "12 stars this week"
+      "forks": 472,
+      "added_stars": "9 stars this week"
+    },
+    {
+      "title": "AFK-surf / Comma",
+      "url": "https://github.com/AFK-surf/Comma",
+      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 866,
+      "forks": 77,
+      "added_stars": "15 stars this week"
     },
     {
       "title": "blockscout / blockscout",
@@ -70,9 +80,19 @@
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 4805,
-      "forks": 3251,
-      "added_stars": "6 stars this week"
+      "stars": 4807,
+      "forks": 3249,
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "phoenixframework / phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 23245,
+      "forks": 3153,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "glific / glific",
@@ -85,46 +105,6 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "AFK-surf / Comma",
-      "url": "https://github.com/AFK-surf/Comma",
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 866,
-      "forks": 77,
-      "added_stars": "14 stars this week"
-    },
-    {
-      "title": "supabase / realtime",
-      "url": "https://github.com/supabase/realtime",
-      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 7713,
-      "forks": 505,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "phoenixframework / phoenix",
-      "url": "https://github.com/phoenixframework/phoenix",
-      "description": "Peace of mind from prototype to production",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 23245,
-      "forks": 3153,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "operately / operately",
-      "url": "https://github.com/operately/operately",
-      "description": "Open source company operating system that brings goals, projects, and KPIs together.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 643,
-      "forks": 88,
-      "added_stars": "6 stars this week"
-    },
-    {
       "title": "phoenixframework / phoenix_live_view",
       "url": "https://github.com/phoenixframework/phoenix_live_view",
       "description": "Rich, real-time user experiences with server-rendered HTML",
@@ -135,14 +115,34 @@
       "added_stars": "3 stars this week"
     },
     {
+      "title": "supabase / realtime",
+      "url": "https://github.com/supabase/realtime",
+      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 7715,
+      "forks": 506,
+      "added_stars": "3 stars this week"
+    },
+    {
       "title": "mtrudel / bandit",
       "url": "https://github.com/mtrudel/bandit",
       "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 1943,
-      "forks": 139,
+      "forks": 140,
       "added_stars": "2 stars this week"
+    },
+    {
+      "title": "operately / operately",
+      "url": "https://github.com/operately/operately",
+      "description": "Open source company operating system that brings goals, projects, and KPIs together.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 643,
+      "forks": 88,
+      "added_stars": "5 stars this week"
     }
   ]
 }

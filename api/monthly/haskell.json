@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
     {
       "title": "simplex-chat / simplex-chat",
@@ -10,9 +10,9 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 19972,
-      "forks": 1293,
-      "added_stars": "250 stars this month"
+      "stars": 19975,
+      "forks": 1294,
+      "added_stars": "246 stars this month"
     },
     {
       "title": "hadolint / hadolint",
@@ -20,9 +20,9 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 12612,
+      "stars": 12622,
       "forks": 528,
-      "added_stars": "72 stars this month"
+      "added_stars": "82 stars this month"
     },
     {
       "title": "koalaman / shellcheck",
@@ -30,19 +30,9 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 40631,
-      "forks": 2011,
-      "added_stars": "269 stars this month"
-    },
-    {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 27808,
-      "forks": 1251,
-      "added_stars": "59 stars this month"
+      "stars": 40652,
+      "forks": 2012,
+      "added_stars": "285 stars this month"
     },
     {
       "title": "monoscope-tech / monoscope",
@@ -50,9 +40,19 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2311,
+      "stars": 2316,
       "forks": 97,
-      "added_stars": "165 stars this month"
+      "added_stars": "169 stars this month"
+    },
+    {
+      "title": "PostgREST / postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 27809,
+      "forks": 1250,
+      "added_stars": "62 stars this month"
     },
     {
       "title": "IntersectMBO / cardano-node",
@@ -70,9 +70,9 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47439,
-      "forks": 4097,
-      "added_stars": "517 stars this month"
+      "stars": 47449,
+      "forks": 4099,
+      "added_stars": "513 stars this month"
     },
     {
       "title": "hledgerorg / hledger",
@@ -82,17 +82,17 @@
       "languageColor": "#5e5086",
       "stars": 4883,
       "forks": 436,
-      "added_stars": "54 stars this month"
+      "added_stars": "53 stars this month"
     },
     {
-      "title": "reanimate / reanimate",
-      "url": "https://github.com/reanimate/reanimate",
-      "description": "Haskell library for building declarative animations based on SVG graphics",
+      "title": "unisonweb / unison",
+      "url": "https://github.com/unisonweb/unison",
+      "description": "A friendly programming language from the future",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 1550,
-      "forks": 106,
-      "added_stars": "108 stars this month"
+      "stars": 6856,
+      "forks": 315,
+      "added_stars": "56 stars this month"
     },
     {
       "title": "mtolly / onyx",
@@ -105,14 +105,14 @@
       "added_stars": "7 stars this month"
     },
     {
-      "title": "unisonweb / unison",
-      "url": "https://github.com/unisonweb/unison",
-      "description": "A friendly programming language from the future",
+      "title": "reanimate / reanimate",
+      "url": "https://github.com/reanimate/reanimate",
+      "description": "Haskell library for building declarative animations based on SVG graphics",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 6856,
-      "forks": 315,
-      "added_stars": "57 stars this month"
+      "stars": 1551,
+      "forks": 106,
+      "added_stars": "106 stars this month"
     },
     {
       "title": "purescript / purescript",
@@ -120,7 +120,7 @@
       "description": "A strongly-typed language that compiles to JavaScript",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 8943,
+      "stars": 8945,
       "forks": 578,
       "added_stars": "13 stars this month"
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
     {
       "title": "triton-lang / triton",
@@ -10,9 +10,19 @@
       "description": "Development repository for the Triton language and compiler",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 20837,
-      "forks": 3568,
-      "added_stars": "201 stars this month"
+      "stars": 20841,
+      "forks": 3574,
+      "added_stars": "202 stars this month"
+    },
+    {
+      "title": "facebookexperimental / triton",
+      "url": "https://github.com/facebookexperimental/triton",
+      "description": "Github mirror of trition-lang/triton repo.",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": 215,
+      "forks": 99,
+      "added_stars": "4 stars this month"
     },
     {
       "title": "triton-lang / triton-ascend",
@@ -20,19 +30,9 @@
       "description": "Triton language and compiler for Huawei Ascend NPU",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 244,
-      "forks": 362,
-      "added_stars": "19 stars this month"
-    },
-    {
-      "title": "ROCm / rocMLIR",
-      "url": "https://github.com/ROCm/rocMLIR",
-      "description": "",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": 201,
-      "forks": 66,
-      "added_stars": "2 stars this month"
+      "stars": 246,
+      "forks": 364,
+      "added_stars": "21 stars this month"
     }
   ]
 }

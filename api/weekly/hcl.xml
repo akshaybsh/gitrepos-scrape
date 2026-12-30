@@ -4,16 +4,11 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
   <item>
     <title>terraform-aws-modules / terraform-aws-vpc</title>
     <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
     <description>Terraform module to create AWS VPC resources 🇺🇦</description>
-  </item>
-  <item>
-    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
-    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
-    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
     <title>bridgecrewio / checkov-action</title>
@@ -26,9 +21,19 @@
     <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
   </item>
   <item>
+    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
+    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
+  </item>
+  <item>
     <title>GoogleCloudPlatform / terraform-google-cloud-armor</title>
     <link>https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor</link>
     <description>Deploy Cloud Armor security policy</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-network</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-network</link>
+    <description>Sets up a new VPC network on Google Cloud</description>
   </item>
   <item>
     <title>piyushsachdeva / Terraform-Full-Course-Aws</title>
@@ -41,19 +46,14 @@
     <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-network</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-network</link>
-    <description>Sets up a new VPC network on Google Cloud</description>
+    <title>terraform-google-modules / terraform-google-log-export</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
+    <description>Creates log exports at the project, folder, or organization level</description>
   </item>
   <item>
-    <title>RaJiska / terraform-aws-fck-nat</title>
-    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
-    <description>Terraform module for fck-nat</description>
-  </item>
-  <item>
-    <title>ministryofjustice / modernisation-platform-environments</title>
-    <link>https://github.com/ministryofjustice/modernisation-platform-environments</link>
-    <description>Modernisation platform environments • This repository is defined and managed in Terraform</description>
+    <title>sidpalas / devops-directive-terraform-course</title>
+    <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
+    <description>Companion repo for complete Terraform course</description>
   </item>
   <item>
     <title>cloudposse / terraform-aws-vpc</title>

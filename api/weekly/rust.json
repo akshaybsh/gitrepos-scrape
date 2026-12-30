@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "fastrepl / anarlog",
@@ -10,19 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15239,
-      "forks": 1108,
-      "added_stars": "2,923 stars this week"
-    },
-    {
-      "title": "Ray-lea / Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 42672,
-      "forks": 1370,
-      "added_stars": "10,904 stars this week"
+      "stars": 15401,
+      "forks": 1117,
+      "added_stars": "2,379 stars this week"
     },
     {
       "title": "pydantic / monty",
@@ -30,19 +20,19 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 10499,
-      "forks": 631,
+      "stars": 10515,
+      "forks": 634,
       "added_stars": "1,132 stars this week"
     },
     {
-      "title": "ZSeven-W / op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "title": "Ray-lea / Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8143,
-      "forks": 701,
-      "added_stars": "335 stars this week"
+      "stars": 44406,
+      "forks": 1412,
+      "added_stars": "10,896 stars this week"
     },
     {
       "title": "rust-lang / rust",
@@ -50,29 +40,9 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 122423,
-      "forks": 16275,
-      "added_stars": "717 stars this week"
-    },
-    {
-      "title": "1jehuang / jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 24243,
-      "forks": 2835,
-      "added_stars": "935 stars this week"
-    },
-    {
-      "title": "oven-sh / bun",
-      "url": "https://github.com/oven-sh/bun",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 97640,
-      "forks": 5306,
-      "added_stars": "289 stars this week"
+      "stars": 122502,
+      "forks": 16272,
+      "added_stars": "702 stars this week"
     },
     {
       "title": "nautechsystems / nautilus_trader",
@@ -80,29 +50,9 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 32951,
-      "forks": 4599,
-      "added_stars": "426 stars this week"
-    },
-    {
-      "title": "anomalyco / rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15268,
-      "forks": 721,
-      "added_stars": "1,708 stars this week"
-    },
-    {
-      "title": "fabio-rovai / open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3615,
-      "forks": 411,
-      "added_stars": "205 stars this week"
+      "stars": 32988,
+      "forks": 4603,
+      "added_stars": "432 stars this week"
     },
     {
       "title": "thisnick / agent-wechat",
@@ -110,19 +60,29 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 4504,
-      "forks": 1928,
-      "added_stars": "2,478 stars this week"
+      "stars": 5598,
+      "forks": 2246,
+      "added_stars": "4,352 stars this week"
     },
     {
-      "title": "ruvnet / RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "title": "qarmin / czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 110754,
-      "forks": 14254,
-      "added_stars": "2,819 stars this week"
+      "stars": 36851,
+      "forks": 1347,
+      "added_stars": "364 stars this week"
+    },
+    {
+      "title": "NVIDIA / cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 4503,
+      "forks": 439,
+      "added_stars": "100 stars this week"
     },
     {
       "title": "opengeos / RustGIS",
@@ -130,9 +90,9 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 3778,
-      "forks": 580,
-      "added_stars": "371 stars this week"
+      "stars": 3814,
+      "forks": 585,
+      "added_stars": "374 stars this week"
     },
     {
       "title": "pnpm / pnpm",
@@ -140,9 +100,59 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 37400,
-      "forks": 2072,
-      "added_stars": "109 stars this week"
+      "stars": 37394,
+      "forks": 2075,
+      "added_stars": "85 stars this week"
+    },
+    {
+      "title": "anomalyco / rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15404,
+      "forks": 736,
+      "added_stars": "1,424 stars this week"
+    },
+    {
+      "title": "ruvnet / RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 110844,
+      "forks": 14262,
+      "added_stars": "1,485 stars this week"
+    },
+    {
+      "title": "oven-sh / bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 97660,
+      "forks": 5306,
+      "added_stars": "268 stars this week"
+    },
+    {
+      "title": "influxdata / influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31924,
+      "forks": 3780,
+      "added_stars": "33 stars this week"
+    },
+    {
+      "title": "servo / servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 39276,
+      "forks": 4025,
+      "added_stars": "188 stars this week"
     }
   ]
 }

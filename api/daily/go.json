@@ -2,47 +2,17 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
     {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12753,
-      "forks": 4703,
-      "added_stars": "15 stars today"
-    },
-    {
-      "title": "2hjaito / davish",
-      "url": "https://github.com/2hjaito/davish",
-      "description": "Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 980,
-      "forks": 84,
-      "added_stars": "26 stars today"
-    },
-    {
-      "title": "danielmiessler / Fabric",
-      "url": "https://github.com/danielmiessler/Fabric",
-      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 45043,
-      "forks": 4468,
-      "added_stars": "15 stars today"
-    },
-    {
-      "title": "margbug01 / OpenBar",
-      "url": "https://github.com/margbug01/OpenBar",
-      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1209,
-      "forks": 225,
-      "added_stars": "82 stars today"
+      "stars": 96910,
+      "forks": 11880,
+      "added_stars": "280 stars today"
     },
     {
       "title": "BaaRai / ARTEX",
@@ -50,109 +20,169 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 57036,
-      "forks": 20427,
-      "added_stars": "1,411 stars today"
+      "stars": 58796,
+      "forks": 21114,
+      "added_stars": "1,666 stars today"
     },
     {
-      "title": "bettercap / bettercap",
-      "url": "https://github.com/bettercap/bettercap",
-      "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
+      "title": "TencentCloud / CubeSandbox",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 20535,
-      "forks": 1781,
+      "stars": 13781,
+      "forks": 1293,
       "added_stars": "9 stars today"
     },
     {
-      "title": "zzet / gortex",
-      "url": "https://github.com/zzet/gortex",
-      "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.",
+      "title": "vxcontrol / pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3085,
-      "forks": 442,
-      "added_stars": "11 stars today"
+      "stars": 37246,
+      "forks": 6233,
+      "added_stars": "92 stars today"
     },
     {
-      "title": "strelov1 / freehire",
-      "url": "https://github.com/strelov1/freehire",
-      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "title": "RuoJi6 / ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4263,
-      "forks": 451,
-      "added_stars": "23 stars today"
+      "stars": 4598,
+      "forks": 2645,
+      "added_stars": "71 stars today"
     },
     {
-      "title": "projectdiscovery / katana",
-      "url": "https://github.com/projectdiscovery/katana",
-      "description": "A next-generation crawling and spidering framework.",
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18065,
-      "forks": 1293,
+      "stars": 6124,
+      "forks": 578,
+      "added_stars": "151 stars today"
+    },
+    {
+      "title": "sqlc-dev / sqlc",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "description": "Generate type-safe code from SQL",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18704,
+      "forks": 1167,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "runkids / skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3910,
+      "forks": 293,
       "added_stars": "12 stars today"
     },
     {
-      "title": "Silo-Server / silo-server",
-      "url": "https://github.com/Silo-Server/silo-server",
-      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1621,
-      "forks": 159,
-      "added_stars": "18 stars today"
+      "stars": 12788,
+      "forks": 4718,
+      "added_stars": "43 stars today"
     },
     {
-      "title": "charmbracelet / vhs",
-      "url": "https://github.com/charmbracelet/vhs",
-      "description": "Your CLI home video recorder 📼",
+      "title": "binwiederhier / ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 21701,
-      "forks": 528,
-      "added_stars": "15 stars today"
+      "stars": 36443,
+      "forks": 1854,
+      "added_stars": "37 stars today"
     },
     {
-      "title": "charmbracelet / gum",
-      "url": "https://github.com/charmbracelet/gum",
-      "description": "A tool for glamorous shell scripts 🎀",
+      "title": "jesseduffield / lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 24827,
-      "forks": 673,
-      "added_stars": "3 stars today"
+      "stars": 84831,
+      "forks": 3262,
+      "added_stars": "35 stars today"
     },
     {
-      "title": "kubeflow / pipelines",
-      "url": "https://github.com/kubeflow/pipelines",
-      "description": "Machine Learning Pipelines for Kubeflow",
+      "title": "Tencent / WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4306,
-      "forks": 2307,
-      "added_stars": "2 stars today"
+      "stars": 40288,
+      "forks": 5818,
+      "added_stars": "54 stars today"
     },
     {
-      "title": "oapi-codegen / oapi-codegen",
-      "url": "https://github.com/oapi-codegen/oapi-codegen",
-      "description": "Generate Go client and server boilerplate from OpenAPI 3 specifications",
+      "title": "gastownhall / beads",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8719,
-      "forks": 1093,
-      "added_stars": "2 stars today"
+      "stars": 29959,
+      "forks": 2024,
+      "added_stars": "28 stars today"
     },
     {
-      "title": "gotenberg / gotenberg",
-      "url": "https://github.com/gotenberg/gotenberg",
-      "description": "A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.",
+      "title": "projectdiscovery / nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 13868,
-      "forks": 932,
-      "added_stars": "3 stars today"
+      "stars": 34137,
+      "forks": 4128,
+      "added_stars": "29 stars today"
+    },
+    {
+      "title": "schollz / croc",
+      "url": "https://github.com/schollz/croc",
+      "description": "Easily and securely send things from one computer to another 🐊 📦",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41302,
+      "forks": 1701,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "netbirdio / netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32351,
+      "forks": 1995,
+      "added_stars": "45 stars today"
+    },
+    {
+      "title": "egoist / mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9104,
+      "forks": 688,
+      "added_stars": "65 stars today"
+    },
+    {
+      "title": "chu0119 / Pojun",
+      "url": "https://github.com/chu0119/Pojun",
+      "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1019,
+      "forks": 555,
+      "added_stars": "12 stars today"
     }
   ]
 }

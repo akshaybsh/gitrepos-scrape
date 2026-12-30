@@ -2,37 +2,27 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:01:38 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
   "items": [
-    {
-      "title": "flashinfer-ai / flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 7193,
-      "forks": 2060,
-      "added_stars": "171 stars this month"
-    },
     {
       "title": "karpathy / llm.c",
       "url": "https://github.com/karpathy/llm.c",
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31809,
-      "forks": 3875,
-      "added_stars": "264 stars this month"
+      "stars": 31818,
+      "forks": 3880,
+      "added_stars": "269 stars this month"
     },
     {
-      "title": "HenryNdubuaku / intelligent-systems-compendium",
-      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
-      "description": "Textbook for Members of Technical staff in AI research.",
+      "title": "flashinfer-ai / flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7892,
-      "forks": 986,
-      "added_stars": "156 stars this month"
+      "stars": 7197,
+      "forks": 2073,
+      "added_stars": "170 stars this month"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -42,7 +32,7 @@
       "languageColor": "#3A4E3A",
       "stars": 924,
       "forks": 288,
-      "added_stars": "17 stars this month"
+      "added_stars": "18 stars this month"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -50,9 +40,9 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1226,
+      "stars": 1227,
       "forks": 288,
-      "added_stars": "84 stars this month"
+      "added_stars": "92 stars this month"
     },
     {
       "title": "deepseek-ai / DeepEP",
@@ -60,9 +50,9 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 10560,
-      "forks": 1600,
-      "added_stars": "88 stars this month"
+      "stars": 10561,
+      "forks": 1603,
+      "added_stars": "86 stars this month"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -72,7 +62,17 @@
       "languageColor": "#3A4E3A",
       "stars": 9306,
       "forks": 1633,
-      "added_stars": "85 stars this month"
+      "added_stars": "82 stars this month"
+    },
+    {
+      "title": "thu-ml / SageAttention",
+      "url": "https://github.com/thu-ml/SageAttention",
+      "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 4059,
+      "forks": 592,
+      "added_stars": "35 stars this month"
     },
     {
       "title": "NVlabs / instant-ngp",
@@ -80,9 +80,9 @@
       "description": "Instant neural graphics primitives: lightning fast NeRF and more",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 17650,
+      "stars": 17652,
       "forks": 2066,
-      "added_stars": "53 stars this month"
+      "added_stars": "55 stars this month"
     },
     {
       "title": "NVIDIA / nccl-tests",
@@ -91,8 +91,18 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 1728,
-      "forks": 418,
+      "forks": 419,
       "added_stars": "19 stars this month"
+    },
+    {
+      "title": "HenryNdubuaku / intelligent-systems-compendium",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "description": "Textbook for Members of Technical staff in AI research.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7894,
+      "forks": 986,
+      "added_stars": "134 stars this month"
     }
   ]
 }

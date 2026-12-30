@@ -2,47 +2,17 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
     {
-      "title": "blockscout / blockscout",
-      "url": "https://github.com/blockscout/blockscout",
-      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "title": "teslamate-org / teslamate",
+      "url": "https://github.com/teslamate-org/teslamate",
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 4805,
-      "forks": 3251,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "livebook-dev / livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6134,
-      "forks": 552,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "firezone / firezone",
-      "url": "https://github.com/firezone/firezone",
-      "description": "Blazing-fast remote access",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 9233,
-      "forks": 473,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "tuist / tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 5897,
-      "forks": 792,
-      "added_stars": "1 star today"
+      "stars": 9468,
+      "forks": 1068,
+      "added_stars": "5 stars today"
     },
     {
       "title": "phoenixframework / phoenix",
@@ -52,27 +22,7 @@
       "languageColor": "#8847B9",
       "stars": 23245,
       "forks": 3153,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "elixir-ecto / ecto",
-      "url": "https://github.com/elixir-ecto/ecto",
-      "description": "A toolkit for data mapping and language integrated query.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6516,
-      "forks": 1496,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "elixir-lang / elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 26843,
-      "forks": 3573,
-      "added_stars": "4 stars today"
+      "added_stars": "2 stars today"
     },
     {
       "title": "plausible / analytics",
@@ -80,19 +30,79 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30262,
-      "forks": 1993,
-      "added_stars": "9 stars today"
+      "stars": 30264,
+      "forks": 1992,
+      "added_stars": "10 stars today"
     },
     {
-      "title": "teslamate-org / teslamate",
-      "url": "https://github.com/teslamate-org/teslamate",
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
+      "title": "elixir-lang / elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9462,
-      "forks": 1066,
-      "added_stars": "6 stars today"
+      "stars": 26836,
+      "forks": 3569,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "firezone / firezone",
+      "url": "https://github.com/firezone/firezone",
+      "description": "Blazing-fast remote access",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 9233,
+      "forks": 472,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "tuist / tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 5900,
+      "forks": 792,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "elixir-lsp / elixir_sense",
+      "url": "https://github.com/elixir-lsp/elixir_sense",
+      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 348,
+      "forks": 47,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "elixir-lsp / elixir-ls",
+      "url": "https://github.com/elixir-lsp/elixir-ls",
+      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 1792,
+      "forks": 234,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "blockscout / blockscout",
+      "url": "https://github.com/blockscout/blockscout",
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 4807,
+      "forks": 3249,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "supabase / realtime",
+      "url": "https://github.com/supabase/realtime",
+      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 7715,
+      "forks": 506,
+      "added_stars": "1 star today"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:01:38 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:53:51 GMT</pubDate>
   <item>
     <title>BaaRai / ARTEX</title>
     <link>https://github.com/BaaRai/ARTEX</link>
@@ -21,11 +21,6 @@
     <description>A curated list of awesome Go frameworks, libraries and software</description>
   </item>
   <item>
-    <title>grafana / grafana</title>
-    <link>https://github.com/grafana/grafana</link>
-    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
-  </item>
-  <item>
     <title>tailscale / tailscale</title>
     <link>https://github.com/tailscale/tailscale</link>
     <description>The easiest, most secure way to use WireGuard and 2FA.</description>
@@ -34,6 +29,11 @@
     <title>gofiber / fiber</title>
     <link>https://github.com/gofiber/fiber</link>
     <description>⚡️ Express inspired web framework written in Go</description>
+  </item>
+  <item>
+    <title>grafana / grafana</title>
+    <link>https://github.com/grafana/grafana</link>
+    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
   </item>
   <item>
     <title>multica-ai / multica</title>
@@ -51,19 +51,9 @@
     <description>Lightweight Kubernetes</description>
   </item>
   <item>
-    <title>aquasecurity / trivy</title>
-    <link>https://github.com/aquasecurity/trivy</link>
-    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-  </item>
-  <item>
-    <title>GopeedLab / gopeed</title>
-    <link>https://github.com/GopeedLab/gopeed</link>
-    <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
-  </item>
-  <item>
-    <title>rclone / rclone</title>
-    <link>https://github.com/rclone/rclone</link>
-    <description>&quot;rsync for cloud storage&quot; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files</description>
+    <title>RuoJi6 / ARTEX</title>
+    <link>https://github.com/RuoJi6/ARTEX</link>
+    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
   </item>
   <item>
     <title>rancher / rancher</title>
@@ -71,39 +61,29 @@
     <description>Complete container management platform</description>
   </item>
   <item>
+    <title>aquasecurity / trivy</title>
+    <link>https://github.com/aquasecurity/trivy</link>
+    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+  </item>
+  <item>
+    <title>rclone / rclone</title>
+    <link>https://github.com/rclone/rclone</link>
+    <description>&quot;rsync for cloud storage&quot; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files</description>
+  </item>
+  <item>
+    <title>GopeedLab / gopeed</title>
+    <link>https://github.com/GopeedLab/gopeed</link>
+    <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
+  </item>
+  <item>
     <title>istio / istio</title>
     <link>https://github.com/istio/istio</link>
     <description>Connect, secure, control, and observe services.</description>
   </item>
   <item>
-    <title>t8y2 / motty</title>
-    <link>https://github.com/t8y2/motty</link>
-    <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
-  </item>
-  <item>
-    <title>RuoJi6 / ARTEX</title>
-    <link>https://github.com/RuoJi6/ARTEX</link>
-    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
-  </item>
-  <item>
     <title>juanfont / headscale</title>
     <link>https://github.com/juanfont/headscale</link>
     <description>An open source, self-hosted implementation of the Tailscale control server</description>
-  </item>
-  <item>
-    <title>fluxcd / flux2</title>
-    <link>https://github.com/fluxcd/flux2</link>
-    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
-  </item>
-  <item>
-    <title>cli / cli</title>
-    <link>https://github.com/cli/cli</link>
-    <description>GitHub’s official command line tool</description>
-  </item>
-  <item>
-    <title>ollama / ollama</title>
-    <link>https://github.com/ollama/ollama</link>
-    <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
   </item>
   <item>
     <title>restic / restic</title>
@@ -116,14 +96,34 @@
     <description>🎧 Your Personal Streaming Service</description>
   </item>
   <item>
+    <title>ollama / ollama</title>
+    <link>https://github.com/ollama/ollama</link>
+    <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+  </item>
+  <item>
+    <title>infiniflow / ragflow</title>
+    <link>https://github.com/infiniflow/ragflow</link>
+    <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
+  </item>
+  <item>
+    <title>cli / cli</title>
+    <link>https://github.com/cli/cli</link>
+    <description>GitHub’s official command line tool</description>
+  </item>
+  <item>
+    <title>fluxcd / flux2</title>
+    <link>https://github.com/fluxcd/flux2</link>
+    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
+  </item>
+  <item>
     <title>gohugoio / hugo</title>
     <link>https://github.com/gohugoio/hugo</link>
     <description>The world’s fastest framework for building websites.</description>
   </item>
   <item>
-    <title>pocket-id / pocket-id</title>
-    <link>https://github.com/pocket-id/pocket-id</link>
-    <description>The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.</description>
+    <title>prometheus / prometheus</title>
+    <link>https://github.com/prometheus/prometheus</link>
+    <description>The Prometheus monitoring system and time series database.</description>
   </item>
 </channel>
 </rss>

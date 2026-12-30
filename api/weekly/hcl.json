@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -12,17 +12,7 @@
       "languageColor": "#844FBA",
       "stars": 3291,
       "forks": 4622,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
-      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
-      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 2173,
-      "forks": 1307,
-      "added_stars": "3 stars this week"
+      "added_stars": "0 stars this week"
     },
     {
       "title": "bridgecrewio / checkov-action",
@@ -41,8 +31,18 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 1347,
-      "forks": 661,
+      "forks": 663,
       "added_stars": "10 stars this week"
+    },
+    {
+      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
+      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 2174,
+      "forks": 1308,
+      "added_stars": "4 stars this week"
     },
     {
       "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
@@ -52,26 +52,6 @@
       "languageColor": "#844FBA",
       "stars": 56,
       "forks": 47,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
-      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
-      "description": "",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 627,
-      "forks": 966,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "cloudposse / terraform-aws-ecs-container-definition",
-      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
-      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 350,
-      "forks": 237,
       "added_stars": "0 stars this week"
     },
     {
@@ -85,24 +65,44 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "RaJiska / terraform-aws-fck-nat",
-      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
-      "description": "Terraform module for fck-nat",
+      "title": "piyushsachdeva / Terraform-Full-Course-Aws",
+      "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
+      "description": "",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 177,
-      "forks": 82,
+      "stars": 628,
+      "forks": 969,
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 350,
+      "forks": 236,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "ministryofjustice / modernisation-platform-environments",
-      "url": "https://github.com/ministryofjustice/modernisation-platform-environments",
-      "description": "Modernisation platform environments • This repository is defined and managed in Terraform",
+      "title": "terraform-google-modules / terraform-google-log-export",
+      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
+      "description": "Creates log exports at the project, folder, or organization level",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 52,
-      "forks": 25,
+      "stars": 107,
+      "forks": 92,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "sidpalas / devops-directive-terraform-course",
+      "url": "https://github.com/sidpalas/devops-directive-terraform-course",
+      "description": "Companion repo for complete Terraform course",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1515,
+      "forks": 2502,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "cloudposse / terraform-aws-vpc",

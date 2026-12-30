@@ -4,7 +4,12 @@
   <title>GitHub Javascript Languages Daily Trending</title>
   <description>Daily Trending of Javascript Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
+  <item>
+    <title>google-gemini / demolab</title>
+    <link>https://github.com/google-gemini/demolab</link>
+    <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+  </item>
   <item>
     <title>mrdoob / three.js</title>
     <link>https://github.com/mrdoob/three.js</link>
@@ -16,9 +21,9 @@
     <description>web development for the rest of us</description>
   </item>
   <item>
-    <title>google-gemini / demolab</title>
-    <link>https://github.com/google-gemini/demolab</link>
-    <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+    <title>webpack / webpack</title>
+    <link>https://github.com/webpack/webpack</link>
+    <description>A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &quot;loaders&quot;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.</description>
   </item>
   <item>
     <title>mui / material-ui</title>
@@ -26,9 +31,9 @@
     <description>Material UI: Comprehensive React component library that implements Google&#x27;s Material Design. Free forever.</description>
   </item>
   <item>
-    <title>webpack / webpack</title>
-    <link>https://github.com/webpack/webpack</link>
-    <description>A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &quot;loaders&quot;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.</description>
+    <title>HeyPuter / everything</title>
+    <link>https://github.com/HeyPuter/everything</link>
+    <description>We&#x27;re rebuilding and open-sourcing the world’s software from scratch.</description>
   </item>
   <item>
     <title>chartjs / Chart.js</title>
@@ -36,39 +41,14 @@
     <description>Simple HTML5 Charts using the &lt;canvas&gt; tag</description>
   </item>
   <item>
-    <title>twbs / bootstrap</title>
-    <link>https://github.com/twbs/bootstrap</link>
-    <description>The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
-  </item>
-  <item>
-    <title>HeyPuter / everything</title>
-    <link>https://github.com/HeyPuter/everything</link>
-    <description>We&#x27;re rebuilding and open-sourcing the world’s software from scratch.</description>
-  </item>
-  <item>
-    <title>HiveForensics-AI / knolo-core</title>
-    <link>https://github.com/HiveForensics-AI/knolo-core</link>
-    <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
-  </item>
-  <item>
-    <title>greensock / GSAP</title>
-    <link>https://github.com/greensock/GSAP</link>
-    <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
-  </item>
-  <item>
     <title>vercel / next.js</title>
     <link>https://github.com/vercel/next.js</link>
     <description>The React Framework</description>
   </item>
   <item>
-    <title>fastify / fastify</title>
-    <link>https://github.com/fastify/fastify</link>
-    <description>Fast and low overhead web framework, for Node.js</description>
-  </item>
-  <item>
-    <title>eslint / eslint</title>
-    <link>https://github.com/eslint/eslint</link>
-    <description>Find and fix problems in your JavaScript code.</description>
+    <title>axios / axios</title>
+    <link>https://github.com/axios/axios</link>
+    <description>Promise based HTTP client for the browser and node.js</description>
   </item>
   <item>
     <title>open-gsd / gsd-core</title>
@@ -76,9 +56,24 @@
     <description>Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.</description>
   </item>
   <item>
-    <title>axios / axios</title>
-    <link>https://github.com/axios/axios</link>
-    <description>Promise based HTTP client for the browser and node.js</description>
+    <title>eslint / eslint</title>
+    <link>https://github.com/eslint/eslint</link>
+    <description>Find and fix problems in your JavaScript code.</description>
+  </item>
+  <item>
+    <title>playcanvas / engine</title>
+    <link>https://github.com/playcanvas/engine</link>
+    <description>Open-source web graphics engine built on WebGPU and WebGL2</description>
+  </item>
+  <item>
+    <title>jaisurya-dev-art / rigby2d</title>
+    <link>https://github.com/jaisurya-dev-art/rigby2d</link>
+    <description>Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs</description>
+  </item>
+  <item>
+    <title>greensock / GSAP</title>
+    <link>https://github.com/greensock/GSAP</link>
+    <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
   </item>
 </channel>
 </rss>

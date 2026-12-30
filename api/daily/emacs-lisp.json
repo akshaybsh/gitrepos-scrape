@@ -2,47 +2,17 @@
   "title": "GitHub Emacs-lisp Languages Daily Trending",
   "description": "Daily Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 08:58:04 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
   "items": [
     {
-      "title": "syl20bnr / spacemacs",
-      "url": "https://github.com/syl20bnr/spacemacs",
-      "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
+      "title": "xenodium / agent-shell",
+      "url": "https://github.com/xenodium/agent-shell",
+      "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 24560,
-      "forks": 4802,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "remacs / remacs",
-      "url": "https://github.com/remacs/remacs",
-      "description": "Rust ❤️ Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 4604,
-      "forks": 301,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "magit / magit",
-      "url": "https://github.com/magit/magit",
-      "description": "It's Magit! A Git Porcelain inside Emacs.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 7271,
-      "forks": 878,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "karthink / gptel",
-      "url": "https://github.com/karthink/gptel",
-      "description": "A simple, extensible LLM client for Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 3591,
-      "forks": 470,
-      "added_stars": "3 stars today"
+      "stars": 2208,
+      "forks": 285,
+      "added_stars": "7 stars today"
     },
     {
       "title": "google / styleguide",
@@ -50,19 +20,19 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 40000,
-      "forks": 12896,
-      "added_stars": "3 stars today"
+      "stars": 40005,
+      "forks": 12894,
+      "added_stars": "7 stars today"
     },
     {
-      "title": "emacs-lsp / lsp-mode",
-      "url": "https://github.com/emacs-lsp/lsp-mode",
-      "description": "Emacs client/library for the Language Server Protocol",
+      "title": "karthink / gptel",
+      "url": "https://github.com/karthink/gptel",
+      "description": "A simple, extensible LLM client for Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 5143,
-      "forks": 990,
-      "added_stars": "1 star today"
+      "stars": 3593,
+      "forks": 471,
+      "added_stars": "2 stars today"
     }
   ]
 }

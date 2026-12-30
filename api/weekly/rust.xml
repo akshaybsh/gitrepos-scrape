@@ -4,16 +4,11 @@
   <title>GitHub Rust Languages Daily Trending</title>
   <description>Daily Trending of Rust Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
   <item>
     <title>fastrepl / anarlog</title>
     <link>https://github.com/fastrepl/anarlog</link>
     <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-  </item>
-  <item>
-    <title>Ray-lea / Argus</title>
-    <link>https://github.com/Ray-lea/Argus</link>
-    <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
   </item>
   <item>
     <title>pydantic / monty</title>
@@ -21,9 +16,9 @@
     <description>A secure Python sandbox, written in Rust, for code written by AI.</description>
   </item>
   <item>
-    <title>ZSeven-W / op-studio</title>
-    <link>https://github.com/ZSeven-W/op-studio</link>
-    <description>OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.</description>
+    <title>Ray-lea / Argus</title>
+    <link>https://github.com/Ray-lea/Argus</link>
+    <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
   </item>
   <item>
     <title>rust-lang / rust</title>
@@ -31,29 +26,9 @@
     <description>Empowering everyone to build reliable and efficient software.</description>
   </item>
   <item>
-    <title>1jehuang / jcode</title>
-    <link>https://github.com/1jehuang/jcode</link>
-    <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-  </item>
-  <item>
-    <title>oven-sh / bun</title>
-    <link>https://github.com/oven-sh/bun</link>
-    <description>Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</description>
-  </item>
-  <item>
     <title>nautechsystems / nautilus_trader</title>
     <link>https://github.com/nautechsystems/nautilus_trader</link>
     <description>Production-grade Rust-native trading engine with deterministic event-driven architecture</description>
-  </item>
-  <item>
-    <title>anomalyco / rune</title>
-    <link>https://github.com/anomalyco/rune</link>
-    <description>Rune: Native UI framework</description>
-  </item>
-  <item>
-    <title>fabio-rovai / open-ontologies</title>
-    <link>https://github.com/fabio-rovai/open-ontologies</link>
-    <description>Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.</description>
   </item>
   <item>
     <title>thisnick / agent-wechat</title>
@@ -61,9 +36,14 @@
     <description>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
   </item>
   <item>
-    <title>ruvnet / RuView</title>
-    <link>https://github.com/ruvnet/RuView</link>
-    <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
+    <title>qarmin / czkawka</title>
+    <link>https://github.com/qarmin/czkawka</link>
+    <description>Multi functional app to find duplicates, empty folders, similar images etc.</description>
+  </item>
+  <item>
+    <title>NVIDIA / cuda-rust</title>
+    <link>https://github.com/NVIDIA/cuda-rust</link>
+    <description>NVIDIA&#x27;s CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.</description>
   </item>
   <item>
     <title>opengeos / RustGIS</title>
@@ -74,6 +54,31 @@
     <title>pnpm / pnpm</title>
     <link>https://github.com/pnpm/pnpm</link>
     <description>Fast, disk space efficient package manager</description>
+  </item>
+  <item>
+    <title>anomalyco / rune</title>
+    <link>https://github.com/anomalyco/rune</link>
+    <description>Rune: Native UI framework</description>
+  </item>
+  <item>
+    <title>ruvnet / RuView</title>
+    <link>https://github.com/ruvnet/RuView</link>
+    <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
+  </item>
+  <item>
+    <title>oven-sh / bun</title>
+    <link>https://github.com/oven-sh/bun</link>
+    <description>Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</description>
+  </item>
+  <item>
+    <title>influxdata / influxdb</title>
+    <link>https://github.com/influxdata/influxdb</link>
+    <description>Scalable datastore for metrics, events, and real-time analytics</description>
+  </item>
+  <item>
+    <title>servo / servo</title>
+    <link>https://github.com/servo/servo</link>
+    <description>Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.</description>
   </item>
 </channel>
 </rss>

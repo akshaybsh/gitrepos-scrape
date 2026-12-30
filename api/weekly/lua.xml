@@ -4,7 +4,7 @@
   <title>GitHub Lua Languages Daily Trending</title>
   <description>Daily Trending of Lua Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 29 Dec 2026 09:00:19 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
   <item>
     <title>apache / apisix</title>
     <link>https://github.com/apache/apisix</link>
@@ -21,29 +21,9 @@
     <description></description>
   </item>
   <item>
-    <title>folke / lazy.nvim</title>
-    <link>https://github.com/folke/lazy.nvim</link>
-    <description>💤 A modern plugin manager for Neovim</description>
-  </item>
-  <item>
-    <title>nvim-treesitter / nvim-treesitter</title>
-    <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
-    <description>Nvim Treesitter configurations and abstraction layer</description>
-  </item>
-  <item>
-    <title>tarantool / tarantool</title>
-    <link>https://github.com/tarantool/tarantool</link>
-    <description>Get your data in RAM. Get compute close to data. Enjoy the performance.</description>
-  </item>
-  <item>
     <title>Kong / kong</title>
     <link>https://github.com/Kong/kong</link>
     <description>🦍 The API and AI Gateway</description>
-  </item>
-  <item>
-    <title>neovim / nvim-lspconfig</title>
-    <link>https://github.com/neovim/nvim-lspconfig</link>
-    <description>Quickstart configs for Nvim LSP</description>
   </item>
   <item>
     <title>xmake-io / xmake</title>
@@ -51,19 +31,24 @@
     <description>🔥 A cross-platform build utility based on Lua</description>
   </item>
   <item>
+    <title>tarantool / tarantool</title>
+    <link>https://github.com/tarantool/tarantool</link>
+    <description>Get your data in RAM. Get compute close to data. Enjoy the performance.</description>
+  </item>
+  <item>
+    <title>nvim-treesitter / nvim-treesitter</title>
+    <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
+    <description>Nvim Treesitter configurations and abstraction layer</description>
+  </item>
+  <item>
+    <title>folke / lazy.nvim</title>
+    <link>https://github.com/folke/lazy.nvim</link>
+    <description>💤 A modern plugin manager for Neovim</description>
+  </item>
+  <item>
     <title>folke / snacks.nvim</title>
     <link>https://github.com/folke/snacks.nvim</link>
     <description>🍿 A collection of QoL plugins for Neovim</description>
-  </item>
-  <item>
-    <title>Flowseal / zapret-discord-youtube</title>
-    <link>https://github.com/Flowseal/zapret-discord-youtube</link>
-    <description></description>
-  </item>
-  <item>
-    <title>catppuccin / nvim</title>
-    <link>https://github.com/catppuccin/nvim</link>
-    <description>🍨 Soothing pastel theme for Neovim</description>
   </item>
   <item>
     <title>folke / lazydev.nvim</title>
@@ -76,9 +61,9 @@
     <description></description>
   </item>
   <item>
-    <title>saecki / crates.nvim</title>
-    <link>https://github.com/saecki/crates.nvim</link>
-    <description>A neovim plugin that helps managing crates.io dependencies</description>
+    <title>Flowseal / zapret-discord-youtube</title>
+    <link>https://github.com/Flowseal/zapret-discord-youtube</link>
+    <description></description>
   </item>
   <item>
     <title>MagicDuck / grug-far.nvim</title>
@@ -86,24 +71,29 @@
     <description>Find And Replace plugin for neovim</description>
   </item>
   <item>
-    <title>iDvel / rime-ice</title>
-    <link>https://github.com/iDvel/rime-ice</link>
-    <description>Rime 配置：雾凇拼音 | 长期维护的简体词库</description>
+    <title>saecki / crates.nvim</title>
+    <link>https://github.com/saecki/crates.nvim</link>
+    <description>A neovim plugin that helps managing crates.io dependencies</description>
   </item>
   <item>
-    <title>nvim-neo-tree / neo-tree.nvim</title>
-    <link>https://github.com/nvim-neo-tree/neo-tree.nvim</link>
-    <description>Neovim plugin to manage the file system and other tree like structures.</description>
+    <title>catppuccin / nvim</title>
+    <link>https://github.com/catppuccin/nvim</link>
+    <description>🍨 Soothing pastel theme for Neovim</description>
   </item>
   <item>
-    <title>windwp / nvim-autopairs</title>
-    <link>https://github.com/windwp/nvim-autopairs</link>
-    <description>autopairs for neovim written in lua</description>
+    <title>MunifTanjim / nui.nvim</title>
+    <link>https://github.com/MunifTanjim/nui.nvim</link>
+    <description>UI Component Library for Neovim.</description>
   </item>
   <item>
-    <title>rittermod / FS25_RealisticLivestockRM</title>
-    <link>https://github.com/rittermod/FS25_RealisticLivestockRM</link>
-    <description>FS25_RealisticLivestock - Ritter version</description>
+    <title>dchinmay2 / clangd_extensions.nvim</title>
+    <link>https://github.com/dchinmay2/clangd_extensions.nvim</link>
+    <description>Clangd&#x27;s off-spec features for neovim&#x27;s LSP client. Use https://sr.ht/~chinmay/clangd_extensions.nvim instead</description>
+  </item>
+  <item>
+    <title>beyond-all-reason / Beyond-All-Reason</title>
+    <link>https://github.com/beyond-all-reason/Beyond-All-Reason</link>
+    <description>Main game repository for Beyond All Reason.</description>
   </item>
   <item>
     <title>id577 / FS25_AdvancedDamageSystem</title>
@@ -111,9 +101,19 @@
     <description>Advanced Damage System mod for Farming Simulator 25</description>
   </item>
   <item>
-    <title>yuhonas / awesome-job-seeking</title>
-    <link>https://github.com/yuhonas/awesome-job-seeking</link>
-    <description>A curated awesome list of job seeking resources. Feel free to contribute! 🔍</description>
+    <title>rittermod / FS25_RealisticLivestockRM</title>
+    <link>https://github.com/rittermod/FS25_RealisticLivestockRM</link>
+    <description>FS25_RealisticLivestock - Ritter version</description>
+  </item>
+  <item>
+    <title>LuaLS / lua-language-server</title>
+    <link>https://github.com/LuaLS/lua-language-server</link>
+    <description>A language server that offers Lua language support - programmed in Lua</description>
+  </item>
+  <item>
+    <title>nvim-neo-tree / neo-tree.nvim</title>
+    <link>https://github.com/nvim-neo-tree/neo-tree.nvim</link>
+    <description>Neovim plugin to manage the file system and other tree like structures.</description>
   </item>
 </channel>
 </rss>

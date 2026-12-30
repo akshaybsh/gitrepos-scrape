@@ -2,7 +2,7 @@
   "title": "GitHub Llvm Languages Daily Trending",
   "description": "Daily Trending of Llvm Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "llvm / llvm-project",
@@ -10,9 +10,19 @@
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "languageColor": "#185619",
-      "stars": 42025,
-      "forks": 20484,
-      "added_stars": "124 stars this week"
+      "stars": 42029,
+      "forks": 20509,
+      "added_stars": "112 stars this week"
+    },
+    {
+      "title": "steelbrain / metal2vulkan",
+      "url": "https://github.com/steelbrain/metal2vulkan",
+      "description": "Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan",
+      "language": "LLVM",
+      "languageColor": "#185619",
+      "stars": 445,
+      "forks": 130,
+      "added_stars": "27 stars this week"
     },
     {
       "title": "intel / llvm",
@@ -21,7 +31,17 @@
       "language": "LLVM",
       "languageColor": "#185619",
       "stars": 1568,
-      "forks": 894,
+      "forks": 895,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "KhronosGroup / SPIRV-LLVM-Translator",
+      "url": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
+      "description": "A tool and a library for bi-directional translation between SPIR-V and LLVM IR",
+      "language": "LLVM",
+      "languageColor": "#185619",
+      "stars": 640,
+      "forks": 292,
       "added_stars": "3 stars this week"
     }
   ]

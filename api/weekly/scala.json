@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "NVIDIA / cudf-spark",
@@ -12,27 +12,7 @@
       "languageColor": "#c22d40",
       "stars": 1026,
       "forks": 335,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "apache / spark",
-      "url": "https://github.com/apache/spark",
-      "description": "Apache Spark - A unified analytics engine for large-scale data processing",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 44870,
-      "forks": 29588,
-      "added_stars": "84 stars this week"
-    },
-    {
-      "title": "apache / gluten",
-      "url": "https://github.com/apache/gluten",
-      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 1648,
-      "forks": 704,
-      "added_stars": "5 stars this week"
+      "added_stars": "0 stars this week"
     },
     {
       "title": "OpenXiangShan / XiangShan",
@@ -40,29 +20,29 @@
       "description": "Open-source high-performance RISC-V processor",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 7500,
-      "forks": 1021,
-      "added_stars": "12 stars this week"
+      "stars": 7502,
+      "forks": 1023,
+      "added_stars": "11 stars this week"
     },
     {
-      "title": "apache / datafusion-comet",
-      "url": "https://github.com/apache/datafusion-comet",
-      "description": "Apache DataFusion Comet Spark Accelerator",
+      "title": "apache / spark",
+      "url": "https://github.com/apache/spark",
+      "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 1335,
-      "forks": 439,
-      "added_stars": "1 star this week"
+      "stars": 44874,
+      "forks": 29589,
+      "added_stars": "57 stars this week"
     },
     {
-      "title": "apache / texera",
-      "url": "https://github.com/apache/texera",
-      "description": "Human-AI Collaborative Data Science Using Visual Workflows",
+      "title": "apache / gluten",
+      "url": "https://github.com/apache/gluten",
+      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 345,
-      "forks": 205,
-      "added_stars": "0 stars this week"
+      "stars": 1649,
+      "forks": 705,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "akka / akka-core",
@@ -72,6 +52,26 @@
       "languageColor": "#c22d40",
       "stars": 13297,
       "forks": 3523,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "llm4s / llm4s",
+      "url": "https://github.com/llm4s/llm4s",
+      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 302,
+      "forks": 204,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "apache / texera",
+      "url": "https://github.com/apache/texera",
+      "description": "Human-AI Collaborative Data Science Using Visual Workflows",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 345,
+      "forks": 206,
       "added_stars": "0 stars this week"
     },
     {
@@ -80,19 +80,9 @@
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 9118,
-      "forks": 2252,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "lichess-org / lila",
-      "url": "https://github.com/lichess-org/lila",
-      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 19222,
-      "forks": 2886,
-      "added_stars": "42 stars this week"
+      "stars": 9116,
+      "forks": 2254,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "apache / kyuubi",
@@ -100,8 +90,8 @@
       "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 2387,
-      "forks": 1062,
+      "stars": 2388,
+      "forks": 1064,
       "added_stars": "3 stars this week"
     },
     {
@@ -112,7 +102,37 @@
       "languageColor": "#c22d40",
       "stars": 166,
       "forks": 14,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "lichess-org / lila",
+      "url": "https://github.com/lichess-org/lila",
+      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 19230,
+      "forks": 2887,
+      "added_stars": "44 stars this week"
+    },
+    {
+      "title": "scala / scala3",
+      "url": "https://github.com/scala/scala3",
+      "description": "The Scala 3 compiler, also known as Dotty.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 6351,
+      "forks": 1209,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "orbeon / orbeon-forms",
+      "url": "https://github.com/orbeon/orbeon-forms",
+      "description": "Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 543,
+      "forks": 213,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "TheHive-Project / TheHive",
@@ -125,24 +145,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "scala / scala3",
-      "url": "https://github.com/scala/scala3",
-      "description": "The Scala 3 compiler, also known as Dotty.",
+      "title": "apache / datafusion-comet",
+      "url": "https://github.com/apache/datafusion-comet",
+      "description": "Apache DataFusion Comet Spark Accelerator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 6348,
-      "forks": 1208,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "orbeon / orbeon-forms",
-      "url": "https://github.com/orbeon/orbeon-forms",
-      "description": "Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 543,
-      "forks": 213,
-      "added_stars": "0 stars this week"
+      "stars": 1335,
+      "forks": 441,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "scala-native / scala-native",
@@ -160,18 +170,8 @@
       "description": "A minimal, idiomatic Scala interface for HTTP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 2630,
+      "stars": 2629,
       "forks": 821,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "llm4s / llm4s",
-      "url": "https://github.com/llm4s/llm4s",
-      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 302,
-      "forks": 199,
       "added_stars": "3 stars this week"
     },
     {
@@ -180,9 +180,9 @@
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 1237,
-      "forks": 173,
-      "added_stars": "48 stars this week"
+      "stars": 1243,
+      "forks": 175,
+      "added_stars": "47 stars this week"
     },
     {
       "title": "twitter / the-algorithm",
@@ -190,9 +190,9 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 74165,
-      "forks": 13195,
-      "added_stars": "43 stars this week"
+      "stars": 74162,
+      "forks": 13194,
+      "added_stars": "41 stars this week"
     },
     {
       "title": "zio / zio",
@@ -200,19 +200,9 @@
       "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 4450,
-      "forks": 1608,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "gatling / gatling",
-      "url": "https://github.com/gatling/gatling",
-      "description": "Modern Load Testing as Code",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 6980,
-      "forks": 1209,
-      "added_stars": "3 stars this week"
+      "stars": 4451,
+      "forks": 1607,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "chipsalliance / chisel",
@@ -225,24 +215,34 @@
       "added_stars": "7 stars this week"
     },
     {
+      "title": "gatling / gatling",
+      "url": "https://github.com/gatling/gatling",
+      "description": "Modern Load Testing as Code",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 6981,
+      "forks": 1209,
+      "added_stars": "3 stars this week"
+    },
+    {
       "title": "chipsalliance / rocket-chip",
       "url": "https://github.com/chipsalliance/rocket-chip",
       "description": "Rocket Chip Generator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 3933,
-      "forks": 1329,
-      "added_stars": "5 stars this week"
+      "stars": 3934,
+      "forks": 1328,
+      "added_stars": "6 stars this week"
     },
     {
-      "title": "NeverBlink-OSS / ohi",
-      "url": "https://github.com/NeverBlink-OSS/ohi",
-      "description": "Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS and Windows, with libraries for Python, JS, the JVM and native code.",
+      "title": "MightyPirates / OpenComputers",
+      "url": "https://github.com/MightyPirates/OpenComputers",
+      "description": "Home of the OpenComputers mod for Minecraft.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 171,
-      "forks": 14,
-      "added_stars": "25 stars this week"
+      "stars": 1753,
+      "forks": 528,
+      "added_stars": "3 stars this week"
     }
   ]
 }

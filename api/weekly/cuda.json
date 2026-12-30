@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "flashinfer-ai / flashinfer",
@@ -10,9 +10,9 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7193,
-      "forks": 2060,
-      "added_stars": "40 stars this week"
+      "stars": 7197,
+      "forks": 2073,
+      "added_stars": "43 stars this week"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -22,27 +22,7 @@
       "languageColor": "#3A4E3A",
       "stars": 924,
       "forks": 288,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 10560,
-      "forks": 1600,
-      "added_stars": "22 stars this week"
-    },
-    {
-      "title": "karpathy / llm.c",
-      "url": "https://github.com/karpathy/llm.c",
-      "description": "LLM training in simple, raw C/CUDA",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 31809,
-      "forks": 3875,
-      "added_stars": "59 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -52,17 +32,27 @@
       "languageColor": "#3A4E3A",
       "stars": 9306,
       "forks": 1633,
+      "added_stars": "22 stars this week"
+    },
+    {
+      "title": "deepseek-ai / DeepEP",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "description": "DeepEP: an efficient expert-parallel communication library",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 10561,
+      "forks": 1603,
       "added_stars": "19 stars this week"
     },
     {
-      "title": "NVlabs / instant-ngp",
-      "url": "https://github.com/NVlabs/instant-ngp",
-      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
+      "title": "karpathy / llm.c",
+      "url": "https://github.com/karpathy/llm.c",
+      "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 17650,
-      "forks": 2066,
-      "added_stars": "11 stars this week"
+      "stars": 31818,
+      "forks": 3880,
+      "added_stars": "62 stars this week"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -70,9 +60,19 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1226,
+      "stars": 1227,
       "forks": 288,
-      "added_stars": "51 stars this week"
+      "added_stars": "60 stars this week"
+    },
+    {
+      "title": "NVlabs / instant-ngp",
+      "url": "https://github.com/NVlabs/instant-ngp",
+      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 17652,
+      "forks": 2066,
+      "added_stars": "11 stars this week"
     }
   ]
 }

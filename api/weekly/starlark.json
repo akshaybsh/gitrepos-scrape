@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 29 Dec 2026 09:00:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
   "items": [
     {
       "title": "bazelbuild / rules_rust",
@@ -12,7 +12,7 @@
       "languageColor": "#76d275",
       "stars": 864,
       "forks": 709,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "tronbyt / apps",
@@ -21,17 +21,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 74,
-      "forks": 189,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 696,
-      "forks": 755,
+      "forks": 191,
       "added_stars": "1 star this week"
     },
     {
@@ -40,9 +30,29 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8883,
+      "stars": 8884,
       "forks": 2644,
-      "added_stars": "15 stars this week"
+      "added_stars": "12 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 695,
+      "forks": 755,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / toolchains_llvm",
+      "url": "https://github.com/bazel-contrib/toolchains_llvm",
+      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 375,
+      "forks": 294,
+      "added_stars": "1 star this week"
     }
   ]
 }
