@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
   "items": [
     {
       "title": "lightpanda-io / browser",
@@ -10,19 +10,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 44086,
-      "forks": 2275,
-      "added_stars": "397 stars this week"
-    },
-    {
-      "title": "ziglang / zig",
-      "url": "https://github.com/ziglang/zig",
-      "description": "Moved to Codeberg",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 43382,
-      "forks": 3050,
-      "added_stars": "29 stars this week"
+      "stars": 44131,
+      "forks": 2281,
+      "added_stars": "372 stars this week"
     },
     {
       "title": "roc-lang / roc",
@@ -30,9 +20,9 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 6395,
+      "stars": 6399,
       "forks": 442,
-      "added_stars": "25 stars this week"
+      "added_stars": "24 stars this week"
     },
     {
       "title": "beamivalice / sushi",
@@ -40,39 +30,9 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 806,
-      "forks": 96,
-      "added_stars": "51 stars this week"
-    },
-    {
-      "title": "tigerbeetle / tigerbeetle",
-      "url": "https://github.com/tigerbeetle/tigerbeetle",
-      "description": "The financial transactions database designed for mission critical safety and performance.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 17687,
-      "forks": 964,
-      "added_stars": "40 stars this week"
-    },
-    {
-      "title": "vercel-labs / fx",
-      "url": "https://github.com/vercel-labs/fx",
-      "description": "Unix like coding agent",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 4440,
-      "forks": 521,
-      "added_stars": "40 stars this week"
-    },
-    {
-      "title": "ghostty-org / ghostty",
-      "url": "https://github.com/ghostty-org/ghostty",
-      "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 65581,
-      "forks": 4140,
-      "added_stars": "209 stars this week"
+      "stars": 819,
+      "forks": 99,
+      "added_stars": "60 stars this week"
     },
     {
       "title": "ddalcu / mlx-serve",
@@ -80,9 +40,39 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 3053,
-      "forks": 345,
-      "added_stars": "92 stars this week"
+      "stars": 3068,
+      "forks": 349,
+      "added_stars": "107 stars this week"
+    },
+    {
+      "title": "vercel-labs / fx",
+      "url": "https://github.com/vercel-labs/fx",
+      "description": "Unix like coding agent",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 4450,
+      "forks": 523,
+      "added_stars": "47 stars this week"
+    },
+    {
+      "title": "tigerbeetle / tigerbeetle",
+      "url": "https://github.com/tigerbeetle/tigerbeetle",
+      "description": "The financial transactions database designed for mission critical safety and performance.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 17692,
+      "forks": 963,
+      "added_stars": "46 stars this week"
+    },
+    {
+      "title": "ziglang / zig",
+      "url": "https://github.com/ziglang/zig",
+      "description": "Moved to Codeberg",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 43374,
+      "forks": 3048,
+      "added_stars": "31 stars this week"
     },
     {
       "title": "blackboardsh / electrobun",
@@ -90,29 +80,19 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 13169,
+      "stars": 13172,
       "forks": 398,
-      "added_stars": "19 stars this week"
+      "added_stars": "17 stars this week"
     },
     {
-      "title": "ashhart / TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "title": "ghostty-org / ghostty",
+      "url": "https://github.com/ghostty-org/ghostty",
+      "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2915,
-      "forks": 633,
-      "added_stars": "80 stars this week"
-    },
-    {
-      "title": "zigtools / zls",
-      "url": "https://github.com/zigtools/zls",
-      "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 5444,
-      "forks": 491,
-      "added_stars": "6 stars this week"
+      "stars": 65621,
+      "forks": 4143,
+      "added_stars": "225 stars this week"
     },
     {
       "title": "evmts / guillotine",
@@ -125,14 +105,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "Loongphy / codex-auth",
-      "url": "https://github.com/Loongphy/codex-auth",
-      "description": "A CLI tool to switch and manage Codex accounts",
+      "title": "zigtools / zls",
+      "url": "https://github.com/zigtools/zls",
+      "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2966,
-      "forks": 171,
-      "added_stars": "20 stars this week"
+      "stars": 5442,
+      "forks": 491,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "ashhart / TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 2921,
+      "forks": 636,
+      "added_stars": "77 stars this week"
     },
     {
       "title": "zml / zml",
@@ -140,19 +130,9 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 4562,
+      "stars": 4564,
       "forks": 227,
-      "added_stars": "16 stars this week"
-    },
-    {
-      "title": "Seafoam-Labs / Shelly-ALPM",
-      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 1348,
-      "forks": 126,
-      "added_stars": "10 stars this week"
+      "added_stars": "18 stars this week"
     }
   ]
 }

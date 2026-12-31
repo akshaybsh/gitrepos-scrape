@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "plausible / analytics",
@@ -10,9 +10,9 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30264,
-      "forks": 1992,
-      "added_stars": "363 stars this month"
+      "stars": 30274,
+      "forks": 1993,
+      "added_stars": "374 stars this month"
     },
     {
       "title": "elixir-lang / elixir",
@@ -21,8 +21,8 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 26836,
-      "forks": 3569,
-      "added_stars": "212 stars this month"
+      "forks": 3567,
+      "added_stars": "213 stars this month"
     },
     {
       "title": "teslamate-org / teslamate",
@@ -30,9 +30,9 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9468,
-      "forks": 1068,
-      "added_stars": "156 stars this month"
+      "stars": 9474,
+      "forks": 1071,
+      "added_stars": "164 stars this month"
     },
     {
       "title": "tuist / tuist",
@@ -42,7 +42,7 @@
       "languageColor": "#8847B9",
       "stars": 5900,
       "forks": 792,
-      "added_stars": "43 stars this month"
+      "added_stars": "45 stars this month"
     },
     {
       "title": "livebook-dev / livebook",
@@ -50,9 +50,9 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6142,
-      "forks": 554,
-      "added_stars": "169 stars this month"
+      "stars": 6148,
+      "forks": 557,
+      "added_stars": "176 stars this month"
     },
     {
       "title": "blockscout / blockscout",
@@ -60,29 +60,9 @@
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 4807,
+      "stars": 4808,
       "forks": 3249,
-      "added_stars": "34 stars this month"
-    },
-    {
-      "title": "phoenixframework / phoenix_live_view",
-      "url": "https://github.com/phoenixframework/phoenix_live_view",
-      "description": "Rich, real-time user experiences with server-rendered HTML",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6843,
-      "forks": 1080,
-      "added_stars": "14 stars this month"
-    },
-    {
-      "title": "supabase / supavisor",
-      "url": "https://github.com/supabase/supavisor",
-      "description": "A cloud-native, multi-tenant Postgres connection pooler.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 2305,
-      "forks": 136,
-      "added_stars": "14 stars this month"
+      "added_stars": "35 stars this month"
     },
     {
       "title": "supabase / realtime",
@@ -92,7 +72,7 @@
       "languageColor": "#8847B9",
       "stars": 7715,
       "forks": 506,
-      "added_stars": "26 stars this month"
+      "added_stars": "27 stars this month"
     },
     {
       "title": "elixir-ecto / ecto",
@@ -101,8 +81,8 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 6517,
-      "forks": 1496,
-      "added_stars": "14 stars this month"
+      "forks": 1497,
+      "added_stars": "15 stars this month"
     },
     {
       "title": "elixir-lsp / elixir-ls",
@@ -115,6 +95,16 @@
       "added_stars": "9 stars this month"
     },
     {
+      "title": "kieraneglin / pinchflat",
+      "url": "https://github.com/kieraneglin/pinchflat",
+      "description": "Your next YouTube media manager",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 5522,
+      "forks": 185,
+      "added_stars": "58 stars this month"
+    },
+    {
       "title": "elixir-lsp / elixir_sense",
       "url": "https://github.com/elixir-lsp/elixir_sense",
       "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
@@ -125,24 +115,34 @@
       "added_stars": "4 stars this month"
     },
     {
-      "title": "kieraneglin / pinchflat",
-      "url": "https://github.com/kieraneglin/pinchflat",
-      "description": "Your next YouTube media manager",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 5523,
-      "forks": 186,
-      "added_stars": "57 stars this month"
-    },
-    {
       "title": "ash-project / ash",
       "url": "https://github.com/ash-project/ash",
       "description": "A declarative, extensible framework for building Elixir applications.",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 2586,
-      "forks": 483,
+      "forks": 484,
       "added_stars": "15 stars this month"
+    },
+    {
+      "title": "glific / glific",
+      "url": "https://github.com/glific/glific",
+      "description": "The Main application that provides the core interface via the glific APIs",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 226,
+      "forks": 100,
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "phoenixframework / phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 23246,
+      "forks": 3153,
+      "added_stars": "110 stars this month"
     },
     {
       "title": "hexpm / hex",
@@ -155,24 +155,14 @@
       "added_stars": "5 stars this month"
     },
     {
-      "title": "glific / glific",
-      "url": "https://github.com/glific/glific",
-      "description": "The Main application that provides the core interface via the glific APIs",
+      "title": "phoenixframework / phoenix_live_view",
+      "url": "https://github.com/phoenixframework/phoenix_live_view",
+      "description": "Rich, real-time user experiences with server-rendered HTML",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 225,
-      "forks": 99,
-      "added_stars": "2 stars this month"
-    },
-    {
-      "title": "phoenixframework / phoenix",
-      "url": "https://github.com/phoenixframework/phoenix",
-      "description": "Peace of mind from prototype to production",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 23245,
-      "forks": 3153,
-      "added_stars": "109 stars this month"
+      "stars": 6844,
+      "forks": 1080,
+      "added_stars": "15 stars this month"
     }
   ]
 }

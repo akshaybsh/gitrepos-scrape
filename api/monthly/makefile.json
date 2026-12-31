@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "LibreELEC / LibreELEC.tv",
@@ -11,8 +11,8 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 2920,
-      "forks": 1238,
-      "added_stars": "50 stars this month"
+      "forks": 1239,
+      "added_stars": "51 stars this month"
     },
     {
       "title": "openwrt / packages",
@@ -20,8 +20,8 @@
       "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4700,
-      "forks": 4092,
+      "stars": 4698,
+      "forks": 4094,
       "added_stars": "20 stars this month"
     },
     {
@@ -30,9 +30,19 @@
       "description": "FreeBSD ports tree (read-only mirror)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1248,
-      "forks": 921,
+      "stars": 1247,
+      "forks": 923,
       "added_stars": "16 stars this month"
+    },
+    {
+      "title": "ashishb / android-security-awesome",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "description": "A collection of android security related resources",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 9948,
+      "forks": 1615,
+      "added_stars": "95 stars this month"
     },
     {
       "title": "geneontology / go-ontology",
@@ -45,14 +55,14 @@
       "added_stars": "5 stars this month"
     },
     {
-      "title": "ashishb / android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
+      "title": "adriannovegil / awesome-observability",
+      "url": "https://github.com/adriannovegil/awesome-observability",
+      "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 9946,
-      "forks": 1615,
-      "added_stars": "94 stars this month"
+      "stars": 757,
+      "forks": 335,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "open-telemetry / opentelemetry-proto",
@@ -60,29 +70,9 @@
       "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 839,
+      "stars": 840,
       "forks": 332,
-      "added_stars": "9 stars this month"
-    },
-    {
-      "title": "adriannovegil / awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 758,
-      "forks": 331,
-      "added_stars": "5 stars this month"
-    },
-    {
-      "title": "dbt-labs / dbt-utils",
-      "url": "https://github.com/dbt-labs/dbt-utils",
-      "description": "Utility functions for dbt projects.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1850,
-      "forks": 654,
-      "added_stars": "14 stars this month"
+      "added_stars": "10 stars this month"
     },
     {
       "title": "awesome-selfhosted / awesome-selfhosted-data",
@@ -90,9 +80,19 @@
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1298,
-      "forks": 1633,
-      "added_stars": "48 stars this month"
+      "stars": 1300,
+      "forks": 1638,
+      "added_stars": "49 stars this month"
+    },
+    {
+      "title": "dbt-labs / dbt-utils",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "description": "Utility functions for dbt projects.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1852,
+      "forks": 656,
+      "added_stars": "15 stars this month"
     },
     {
       "title": "ROCKNIX / distribution",
@@ -100,7 +100,7 @@
       "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1720,
+      "stars": 1721,
       "forks": 454,
       "added_stars": "44 stars this month"
     },
@@ -115,24 +115,14 @@
       "added_stars": "7 stars this month"
     },
     {
-      "title": "SynoCommunity / spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 3243,
-      "forks": 1301,
-      "added_stars": "19 stars this month"
-    },
-    {
       "title": "shaaravraghu / ClipWallet",
       "url": "https://github.com/shaaravraghu/ClipWallet",
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 288,
+      "stars": 290,
       "forks": 26,
-      "added_stars": "83 stars this month"
+      "added_stars": "82 stars this month"
     },
     {
       "title": "duhow / xiaoai-patch",
@@ -140,9 +130,19 @@
       "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 825,
+      "stars": 827,
       "forks": 90,
-      "added_stars": "27 stars this month"
+      "added_stars": "29 stars this month"
+    },
+    {
+      "title": "SynoCommunity / spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 3243,
+      "forks": 1304,
+      "added_stars": "19 stars this month"
     },
     {
       "title": "cncf / people",
@@ -155,24 +155,14 @@
       "added_stars": "4 stars this month"
     },
     {
-      "title": "open-telemetry / opentelemetry-specification",
-      "url": "https://github.com/open-telemetry/opentelemetry-specification",
-      "description": "Specifications for OpenTelemetry",
+      "title": "sidpalas / devops-directive-docker-course",
+      "url": "https://github.com/sidpalas/devops-directive-docker-course",
+      "description": "Companion repo for complete Docker course",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4419,
-      "forks": 1018,
-      "added_stars": "22 stars this month"
-    },
-    {
-      "title": "reportportal / reportportal",
-      "url": "https://github.com/reportportal/reportportal",
-      "description": "Main Repository. ReportPortal starts here - see readme below.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 2048,
-      "forks": 505,
-      "added_stars": "10 stars this month"
+      "stars": 3409,
+      "forks": 2583,
+      "added_stars": "16 stars this month"
     },
     {
       "title": "thenullastris / Zenith-Launcher",
@@ -181,8 +171,28 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 22,
-      "forks": 34,
+      "forks": 36,
       "added_stars": "7 stars this month"
+    },
+    {
+      "title": "qmk / qmk_userspace",
+      "url": "https://github.com/qmk/qmk_userspace",
+      "description": "Userspace for the open-source QMK keyboard firmware.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 197,
+      "forks": 2883,
+      "added_stars": "2 stars this month"
+    },
+    {
+      "title": "liberationfonts / liberation-fonts",
+      "url": "https://github.com/liberationfonts/liberation-fonts",
+      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 623,
+      "forks": 35,
+      "added_stars": "16 stars this month"
     }
   ]
 }

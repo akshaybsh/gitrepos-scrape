@@ -2,97 +2,57 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
-    {
-      "title": "JustVugg / colibri",
-      "url": "https://github.com/JustVugg/colibri",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 57990,
-      "forks": 6980,
-      "added_stars": "84 stars today"
-    },
-    {
-      "title": "LiberNT / LiberNT",
-      "url": "https://github.com/LiberNT/LiberNT",
-      "description": "A free Windows-compatible Operating System",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 3559,
-      "forks": 270,
-      "added_stars": "64 stars today"
-    },
-    {
-      "title": "EchoStretch / ps5-app-dumper",
-      "url": "https://github.com/EchoStretch/ps5-app-dumper",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 258,
-      "forks": 47,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "luka-dev / mib2q-carplay-rgi",
-      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
-      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 858,
-      "forks": 120,
-      "added_stars": "23 stars today"
-    },
     {
       "title": "curl / curl",
       "url": "https://github.com/curl/curl",
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 43938,
-      "forks": 7625,
-      "added_stars": "14 stars today"
+      "stars": 43948,
+      "forks": 7628,
+      "added_stars": "21 stars today"
     },
     {
-      "title": "vladelaina / BongoCat",
-      "url": "https://github.com/vladelaina/BongoCat",
-      "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
+      "title": "FreeRDP / FreeRDP",
+      "url": "https://github.com/FreeRDP/FreeRDP",
+      "description": "FreeRDP is a free remote desktop protocol library and clients",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4467,
-      "forks": 135,
-      "added_stars": "30 stars today"
+      "stars": 14230,
+      "forks": 15660,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "espressif / esp-idf",
-      "url": "https://github.com/espressif/esp-idf",
-      "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
+      "title": "nothings / stb",
+      "url": "https://github.com/nothings/stb",
+      "description": "stb single-file public domain libraries for C/C++",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 19881,
-      "forks": 8716,
-      "added_stars": "15 stars today"
+      "stars": 35324,
+      "forks": 8135,
+      "added_stars": "11 stars today"
     },
     {
-      "title": "effekseer / Effekseer",
-      "url": "https://github.com/effekseer/Effekseer",
-      "description": "",
+      "title": "Zagitta / gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 3012,
-      "forks": 514,
-      "added_stars": "33 stars today"
+      "stars": 25372,
+      "forks": 2592,
+      "added_stars": "79 stars today"
     },
     {
-      "title": "Revivedx / SavageWindRecomp",
-      "url": "https://github.com/Revivedx/SavageWindRecomp",
-      "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
+      "title": "matz / spinel",
+      "url": "https://github.com/matz/spinel",
+      "description": "Ruby AOT compiler",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 6340,
-      "forks": 371,
-      "added_stars": "28 stars today"
+      "stars": 2435,
+      "forks": 203,
+      "added_stars": "3 stars today"
     },
     {
       "title": "zephyrproject-rtos / zephyr",
@@ -100,29 +60,49 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 17463,
-      "forks": 10871,
-      "added_stars": "13 stars today"
+      "stars": 17464,
+      "forks": 10881,
+      "added_stars": "9 stars today"
     },
     {
-      "title": "drakmor / nanoDNS",
-      "url": "https://github.com/drakmor/nanoDNS",
-      "description": "Playstation 4/5 DNS proxy server",
+      "title": "apache / nuttx",
+      "url": "https://github.com/apache/nuttx",
+      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 941,
-      "forks": 45,
-      "added_stars": "21 stars today"
+      "stars": 4195,
+      "forks": 1869,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "flipperdevices / flipperzero-firmware",
-      "url": "https://github.com/flipperdevices/flipperzero-firmware",
-      "description": "Flipper Zero firmware source code",
+      "title": "pjsip / pjproject",
+      "url": "https://github.com/pjsip/pjproject",
+      "description": "PJSIP project",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 17304,
-      "forks": 3614,
-      "added_stars": "17 stars today"
+      "stars": 2730,
+      "forks": 1044,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "FRRouting / frr",
+      "url": "https://github.com/FRRouting/frr",
+      "description": "The FRRouting Protocol Suite",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4445,
+      "forks": 1750,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "vladelaina / BongoCat",
+      "url": "https://github.com/vladelaina/BongoCat",
+      "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4486,
+      "forks": 136,
+      "added_stars": "22 stars today"
     }
   ]
 }

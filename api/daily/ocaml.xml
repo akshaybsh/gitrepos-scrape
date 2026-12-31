@@ -4,21 +4,11 @@
   <title>GitHub Ocaml Languages Daily Trending</title>
   <description>Daily Trending of Ocaml Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 30 Dec 2026 08:48:41 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 08:48:10 GMT</pubDate>
   <item>
-    <title>AeneasVerif / aeneas</title>
-    <link>https://github.com/AeneasVerif/aeneas</link>
-    <description>A verification toolchain for Rust programs</description>
-  </item>
-  <item>
-    <title>janestreet / magic-trace</title>
-    <link>https://github.com/janestreet/magic-trace</link>
-    <description>magic-trace collects and displays high-resolution traces of what a process is doing</description>
-  </item>
-  <item>
-    <title>oxcaml / oxcaml</title>
-    <link>https://github.com/oxcaml/oxcaml</link>
-    <description>OCaml - Oxidized!</description>
+    <title>janestreet / hardcaml</title>
+    <link>https://github.com/janestreet/hardcaml</link>
+    <description>Hardcaml is an OCaml library for designing hardware.</description>
   </item>
   <item>
     <title>opengrep / opengrep</title>
@@ -26,9 +16,19 @@
     <description>🔎 Static code analysis engine to find security issues in code.</description>
   </item>
   <item>
-    <title>janestreet / hardcaml</title>
-    <link>https://github.com/janestreet/hardcaml</link>
-    <description>Hardcaml is an OCaml library for designing hardware.</description>
+    <title>janestreet / magic-trace</title>
+    <link>https://github.com/janestreet/magic-trace</link>
+    <description>magic-trace collects and displays high-resolution traces of what a process is doing</description>
+  </item>
+  <item>
+    <title>ocaml / opam</title>
+    <link>https://github.com/ocaml/opam</link>
+    <description>opam is a source-based package manager. It supports multiple simultaneous compiler installations, flexible package constraints, and a Git-friendly development workflow.</description>
+  </item>
+  <item>
+    <title>AeneasVerif / aeneas</title>
+    <link>https://github.com/AeneasVerif/aeneas</link>
+    <description>A verification toolchain for Rust programs</description>
   </item>
 </channel>
 </rss>

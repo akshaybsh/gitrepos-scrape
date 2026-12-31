@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Daily Trending",
   "description": "Daily Trending of Cmake Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
       "title": "microsoft / vcpkg",
@@ -10,29 +10,39 @@
       "description": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": 27698,
-      "forks": 7882,
-      "added_stars": "3 stars today"
+      "stars": 27700,
+      "forks": 7883,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "arsenm / sanitizers-cmake",
-      "url": "https://github.com/arsenm/sanitizers-cmake",
-      "description": "CMake modules to help use sanitizers",
+      "title": "corrosion-rs / corrosion",
+      "url": "https://github.com/corrosion-rs/corrosion",
+      "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": 413,
-      "forks": 74,
+      "stars": 1527,
+      "forks": 160,
       "added_stars": "0 stars today"
     },
     {
-      "title": "KiCad / kicad-footprints",
-      "url": "https://github.com/KiCad/kicad-footprints",
-      "description": "Official KiCad Footprint Libraries for Kicad version 5",
+      "title": "steinbergmedia / vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": 697,
-      "forks": 704,
+      "stars": 2436,
+      "forks": 242,
       "added_stars": "1 star today"
+    },
+    {
+      "title": "shinchiro / mpv-winbuild-cmake",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
+      "description": "CMake-based MinGW-w64 Cross Toolchain",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": 1976,
+      "forks": 302,
+      "added_stars": "4 stars today"
     }
   ]
 }

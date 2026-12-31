@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Daily Trending",
   "description": "Daily Trending of Erlang Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
       "title": "erlang / otp",
@@ -12,27 +12,7 @@
       "languageColor": "#B83998",
       "stars": 12349,
       "forks": 3202,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "apache / couchdb",
-      "url": "https://github.com/apache/couchdb",
-      "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 7033,
-      "forks": 1101,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "vernemq / vernemq",
-      "url": "https://github.com/vernemq/vernemq",
-      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 3672,
-      "forks": 442,
-      "added_stars": "1 star today"
     },
     {
       "title": "emqx / emqx",
@@ -41,8 +21,18 @@
       "language": "Erlang",
       "languageColor": "#B83998",
       "stars": 17038,
-      "forks": 2608,
-      "added_stars": "2 stars today"
+      "forks": 2611,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "vernemq / vernemq",
+      "url": "https://github.com/vernemq/vernemq",
+      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": 3671,
+      "forks": 441,
+      "added_stars": "0 stars today"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <title>GitHub Scala Languages Daily Trending</title>
   <description>Daily Trending of Scala Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 30 Dec 2026 08:53:51 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 08:52:36 GMT</pubDate>
   <item>
     <title>apache / spark</title>
     <link>https://github.com/apache/spark</link>
@@ -46,14 +46,19 @@
     <description>Mirror of Apache S2Graph (Incubating)</description>
   </item>
   <item>
+    <title>delta-io / delta</title>
+    <link>https://github.com/delta-io/delta</link>
+    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+  </item>
+  <item>
     <title>apache / kyuubi</title>
     <link>https://github.com/apache/kyuubi</link>
     <description>Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.</description>
   </item>
   <item>
-    <title>apache / carbondata</title>
-    <link>https://github.com/apache/carbondata</link>
-    <description>High performance data store solution</description>
+    <title>zio / zio</title>
+    <link>https://github.com/zio/zio</link>
+    <description>ZIO — A type-safe, composable library for async and concurrent programming in Scala</description>
   </item>
   <item>
     <title>TheHive-Project / TheHive</title>
@@ -61,19 +66,14 @@
     <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
   </item>
   <item>
-    <title>delta-io / delta</title>
-    <link>https://github.com/delta-io/delta</link>
-    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+    <title>apache / carbondata</title>
+    <link>https://github.com/apache/carbondata</link>
+    <description>High performance data store solution</description>
   </item>
   <item>
-    <title>twitter / the-algorithm</title>
-    <link>https://github.com/twitter/the-algorithm</link>
-    <description>Source code for the X Recommendation Algorithm</description>
-  </item>
-  <item>
-    <title>zio / zio</title>
-    <link>https://github.com/zio/zio</link>
-    <description>ZIO — A type-safe, composable library for async and concurrent programming in Scala</description>
+    <title>lampepfl / atc</title>
+    <link>https://github.com/lampepfl/atc</link>
+    <description>A Safe Agent With Tracked Capabilities</description>
   </item>
   <item>
     <title>joernio / joern</title>
@@ -86,6 +86,11 @@
     <description>Apache OpenWhisk is an open source serverless cloud platform</description>
   </item>
   <item>
+    <title>twitter / the-algorithm</title>
+    <link>https://github.com/twitter/the-algorithm</link>
+    <description>Source code for the X Recommendation Algorithm</description>
+  </item>
+  <item>
     <title>NVIDIA / cudf-spark</title>
     <link>https://github.com/NVIDIA/cudf-spark</link>
     <description>NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs</description>
@@ -94,11 +99,6 @@
     <title>ucb-bar / gemmini</title>
     <link>https://github.com/ucb-bar/gemmini</link>
     <description>Berkeley&#x27;s Spatial Array Generator</description>
-  </item>
-  <item>
-    <title>scala-js / scala-js</title>
-    <link>https://github.com/scala-js/scala-js</link>
-    <description>Scala.js, the Scala to JavaScript compiler</description>
   </item>
   <item>
     <title>chipsalliance / chisel</title>

@@ -4,16 +4,21 @@
   <title>GitHub Makefile Languages Daily Trending</title>
   <description>Daily Trending of Makefile Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 08:50:22 GMT</pubDate>
+  <item>
+    <title>openwrt / packages</title>
+    <link>https://github.com/openwrt/packages</link>
+    <description>Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md</description>
+  </item>
   <item>
     <title>freebsd / freebsd-ports</title>
     <link>https://github.com/freebsd/freebsd-ports</link>
     <description>FreeBSD ports tree (read-only mirror)</description>
   </item>
   <item>
-    <title>openwrt / packages</title>
-    <link>https://github.com/openwrt/packages</link>
-    <description>Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md</description>
+    <title>ashishb / android-security-awesome</title>
+    <link>https://github.com/ashishb/android-security-awesome</link>
+    <description>A collection of android security related resources</description>
   </item>
   <item>
     <title>mozilla / addons</title>
@@ -21,19 +26,14 @@
     <description>☂ Umbrella repository for Mozilla Addons ✨</description>
   </item>
   <item>
-    <title>geneontology / go-ontology</title>
-    <link>https://github.com/geneontology/go-ontology</link>
-    <description>Source ontology files for the Gene Ontology</description>
-  </item>
-  <item>
     <title>theos / theos</title>
     <link>https://github.com/theos/theos</link>
     <description>A cross-platform suite of tools for building and deploying software for iOS and other platforms.</description>
   </item>
   <item>
-    <title>mindsdb / mindshub</title>
-    <link>https://github.com/mindsdb/mindshub</link>
-    <description>The unified workspace where open-source models get things done for you.</description>
+    <title>geneontology / go-ontology</title>
+    <link>https://github.com/geneontology/go-ontology</link>
+    <description>Source ontology files for the Gene Ontology</description>
   </item>
   <item>
     <title>adriannovegil / awesome-observability</title>
@@ -51,9 +51,9 @@
     <description>Ontology for the description of human clinical features</description>
   </item>
   <item>
-    <title>ashishb / android-security-awesome</title>
-    <link>https://github.com/ashishb/android-security-awesome</link>
-    <description>A collection of android security related resources</description>
+    <title>mindsdb / mindshub</title>
+    <link>https://github.com/mindsdb/mindshub</link>
+    <description>The unified workspace where open-source models get things done for you.</description>
   </item>
   <item>
     <title>open-telemetry / opentelemetry-proto</title>
@@ -61,9 +61,9 @@
     <description>OpenTelemetry protocol (OTLP) specification and Protobuf definitions</description>
   </item>
   <item>
-    <title>HaveAGitGat / Tdarr</title>
-    <link>https://github.com/HaveAGitGat/Tdarr</link>
-    <description>Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux &amp; Docker)</description>
+    <title>awesome-selfhosted / awesome-selfhosted-data</title>
+    <link>https://github.com/awesome-selfhosted/awesome-selfhosted-data</link>
+    <description>machine-readable data for https://awesome-selfhosted.net</description>
   </item>
   <item>
     <title>LibreELEC / LibreELEC.tv</title>
@@ -81,9 +81,14 @@
     <description>Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A</description>
   </item>
   <item>
-    <title>awesome-selfhosted / awesome-selfhosted-data</title>
-    <link>https://github.com/awesome-selfhosted/awesome-selfhosted-data</link>
-    <description>machine-readable data for https://awesome-selfhosted.net</description>
+    <title>HaveAGitGat / Tdarr</title>
+    <link>https://github.com/HaveAGitGat/Tdarr</link>
+    <description>Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux &amp; Docker)</description>
+  </item>
+  <item>
+    <title>shaaravraghu / ClipWallet</title>
+    <link>https://github.com/shaaravraghu/ClipWallet</link>
+    <description>Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!</description>
   </item>
   <item>
     <title>ROCKNIX / distribution</title>
@@ -96,14 +101,9 @@
     <description>OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt</description>
   </item>
   <item>
-    <title>libretro-thumbnails / libretro-thumbnails</title>
-    <link>https://github.com/libretro-thumbnails/libretro-thumbnails</link>
-    <description>Thumbnails for RetroArch</description>
-  </item>
-  <item>
-    <title>itchio / itch.io</title>
-    <link>https://github.com/itchio/itch.io</link>
-    <description>🐛 Public itch.io issues tracker and documentation - use support instead for private information!</description>
+    <title>qmk / qmk_userspace</title>
+    <link>https://github.com/qmk/qmk_userspace</link>
+    <description>Userspace for the open-source QMK keyboard firmware.</description>
   </item>
 </channel>
 </rss>

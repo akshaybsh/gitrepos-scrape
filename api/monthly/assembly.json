@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "aws / aws-lc",
@@ -10,9 +10,9 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 914,
+      "stars": 928,
       "forks": 268,
-      "added_stars": "44 stars this month"
+      "added_stars": "52 stars this month"
     },
     {
       "title": "apache / arrow-go",
@@ -21,7 +21,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 434,
-      "forks": 228,
+      "forks": 231,
       "added_stars": "13 stars this month"
     },
     {
@@ -31,18 +31,8 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 3271,
-      "forks": 1095,
-      "added_stars": "58 stars this month"
-    },
-    {
-      "title": "ROCm / rocm-libraries",
-      "url": "https://github.com/ROCm/rocm-libraries",
-      "description": "super repo for rocm libraries",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 503,
-      "forks": 527,
-      "added_stars": "23 stars this month"
+      "forks": 1097,
+      "added_stars": "60 stars this month"
     },
     {
       "title": "apple / swift-crypto",
@@ -55,34 +45,24 @@
       "added_stars": "13 stars this month"
     },
     {
+      "title": "ROCm / rocm-libraries",
+      "url": "https://github.com/ROCm/rocm-libraries",
+      "description": "super repo for rocm libraries",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 505,
+      "forks": 528,
+      "added_stars": "25 stars this month"
+    },
+    {
       "title": "BLAKE3-team / BLAKE3",
       "url": "https://github.com/BLAKE3-team/BLAKE3",
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 6598,
+      "stars": 6599,
       "forks": 512,
-      "added_stars": "70 stars this month"
-    },
-    {
-      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 3887,
-      "forks": 145,
-      "added_stars": "195 stars this month"
-    },
-    {
-      "title": "ebitengine / purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 4223,
-      "forks": 151,
-      "added_stars": "87 stars this month"
+      "added_stars": "72 stars this month"
     },
     {
       "title": "fdemusso / OpenCarin",
@@ -90,9 +70,19 @@
       "description": "Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 20,
+      "stars": 21,
       "forks": 5,
-      "added_stars": "8 stars this month"
+      "added_stars": "9 stars this month"
+    },
+    {
+      "title": "ebitengine / purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 4226,
+      "forks": 151,
+      "added_stars": "89 stars this month"
     },
     {
       "title": "Rangi42 / polishedcrystal",
@@ -100,9 +90,9 @@
       "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1723,
-      "forks": 349,
-      "added_stars": "21 stars this month"
+      "stars": 1724,
+      "forks": 348,
+      "added_stars": "23 stars this month"
     },
     {
       "title": "pret / pokecrystal",
@@ -115,13 +105,23 @@
       "added_stars": "30 stars this month"
     },
     {
+      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
+      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 3892,
+      "forks": 145,
+      "added_stars": "198 stars this month"
+    },
+    {
       "title": "riscv-software-src / riscv-tests",
       "url": "https://github.com/riscv-software-src/riscv-tests",
       "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 1283,
-      "forks": 576,
+      "forks": 578,
       "added_stars": "17 stars this month"
     },
     {
@@ -131,7 +131,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 774,
-      "forks": 175,
+      "forks": 176,
       "added_stars": "17 stars this month"
     },
     {
@@ -141,7 +141,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 552,
-      "forks": 1777,
+      "forks": 1776,
       "added_stars": "5 stars this month"
     },
     {
@@ -150,9 +150,9 @@
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 19028,
-      "forks": 2103,
-      "added_stars": "86 stars this month"
+      "stars": 19031,
+      "forks": 2105,
+      "added_stars": "88 stars this month"
     },
     {
       "title": "RibShark / OmniDrive",
@@ -160,9 +160,9 @@
       "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1350,
+      "stars": 1351,
       "forks": 67,
-      "added_stars": "78 stars this month"
+      "added_stars": "79 stars this month"
     }
   ]
 }

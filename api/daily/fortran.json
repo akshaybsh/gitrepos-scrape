@@ -2,56 +2,56 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
-    {
-      "title": "Reference-LAPACK / lapack",
-      "url": "https://github.com/Reference-LAPACK/lapack",
-      "description": "LAPACK development repository",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1935,
-      "forks": 534,
-      "added_stars": "0 stars today"
-    },
     {
       "title": "ElmerCSC / elmerfem",
       "url": "https://github.com/ElmerCSC/elmerfem",
       "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1862,
+      "stars": 1866,
       "forks": 431,
-      "added_stars": "7 stars today"
+      "added_stars": "3 stars today"
     },
     {
-      "title": "firemodels / fds",
-      "url": "https://github.com/firemodels/fds",
-      "description": "Fire Dynamics Simulator",
+      "title": "spacepy / spacepy",
+      "url": "https://github.com/spacepy/spacepy",
+      "description": "Space Science library for Python - contains superposed epoch classes, drift shell tracing, access to magnetic field models, streamline tracing, bootstrap confidence limits, time and coordinate conversions, etc.",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 934,
-      "forks": 703,
+      "stars": 273,
+      "forks": 95,
       "added_stars": "0 stars today"
     },
     {
-      "title": "JuliaPackaging / Yggdrasil",
-      "url": "https://github.com/JuliaPackaging/Yggdrasil",
-      "description": "Collection of builder repositories for BinaryBuilder.jl",
+      "title": "fortran-lang / stdlib",
+      "url": "https://github.com/fortran-lang/stdlib",
+      "description": "Fortran Standard Library",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 411,
-      "forks": 826,
+      "stars": 1381,
+      "forks": 259,
       "added_stars": "0 stars today"
     },
     {
-      "title": "fortran-lang / fpm",
-      "url": "https://github.com/fortran-lang/fpm",
-      "description": "Fortran Package Manager (fpm)",
+      "title": "Dhondtguido / CalculiX",
+      "url": "https://github.com/Dhondtguido/CalculiX",
+      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1096,
-      "forks": 167,
+      "stars": 304,
+      "forks": 110,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "OpenFAST / openfast",
+      "url": "https://github.com/OpenFAST/openfast",
+      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1009,
+      "forks": 566,
       "added_stars": "0 stars today"
     }
   ]

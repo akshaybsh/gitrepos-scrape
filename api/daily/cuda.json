@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
       "title": "karpathy / llm.c",
@@ -10,9 +10,9 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31818,
-      "forks": 3880,
-      "added_stars": "14 stars today"
+      "stars": 31828,
+      "forks": 3883,
+      "added_stars": "11 stars today"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -20,8 +20,18 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 9306,
-      "forks": 1633,
+      "stars": 9305,
+      "forks": 1635,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "flashinfer-ai / flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7202,
+      "forks": 2082,
       "added_stars": "5 stars today"
     },
     {
@@ -30,9 +40,9 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 10561,
+      "stars": 10563,
       "forks": 1603,
-      "added_stars": "2 stars today"
+      "added_stars": "4 stars today"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -41,28 +51,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 1227,
-      "forks": 288,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "flashinfer-ai / flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 7197,
-      "forks": 2073,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "seanyourhighness / L0xRE-Runtime",
-      "url": "https://github.com/seanyourhighness/L0xRE-Runtime",
-      "description": "Run Inkling and Qwen4 locally on NVIDIA RTX 30, 40 and 50 series GPUs. Linux and Windows installers, 512K and 1M context profiles, vision and an OpenAI-compatible API.",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 79,
-      "forks": 5,
-      "added_stars": "3 stars today"
+      "forks": 290,
+      "added_stars": "0 stars today"
     }
   ]
 }

@@ -2,16 +2,26 @@
   "title": "GitHub Ocaml Languages Daily Trending",
   "description": "Daily Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
-      "title": "AeneasVerif / aeneas",
-      "url": "https://github.com/AeneasVerif/aeneas",
-      "description": "A verification toolchain for Rust programs",
+      "title": "janestreet / hardcaml",
+      "url": "https://github.com/janestreet/hardcaml",
+      "description": "Hardcaml is an OCaml library for designing hardware.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 1623,
-      "forks": 211,
+      "stars": 1299,
+      "forks": 87,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "opengrep / opengrep",
+      "url": "https://github.com/opengrep/opengrep",
+      "description": "🔎 Static code analysis engine to find security issues in code.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": 3581,
+      "forks": 317,
       "added_stars": "10 stars today"
     },
     {
@@ -20,39 +30,29 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 6620,
-      "forks": 273,
-      "added_stars": "25 stars today"
+      "stars": 6633,
+      "forks": 274,
+      "added_stars": "6 stars today"
     },
     {
-      "title": "oxcaml / oxcaml",
-      "url": "https://github.com/oxcaml/oxcaml",
-      "description": "OCaml - Oxidized!",
+      "title": "ocaml / opam",
+      "url": "https://github.com/ocaml/opam",
+      "description": "opam is a source-based package manager. It supports multiple simultaneous compiler installations, flexible package constraints, and a Git-friendly development workflow.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 1001,
-      "forks": 224,
+      "stars": 1395,
+      "forks": 414,
       "added_stars": "0 stars today"
     },
     {
-      "title": "opengrep / opengrep",
-      "url": "https://github.com/opengrep/opengrep",
-      "description": "🔎 Static code analysis engine to find security issues in code.",
+      "title": "AeneasVerif / aeneas",
+      "url": "https://github.com/AeneasVerif/aeneas",
+      "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 3573,
-      "forks": 317,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "janestreet / hardcaml",
-      "url": "https://github.com/janestreet/hardcaml",
-      "description": "Hardcaml is an OCaml library for designing hardware.",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": 1295,
-      "forks": 85,
-      "added_stars": "19 stars today"
+      "stars": 1628,
+      "forks": 214,
+      "added_stars": "5 stars today"
     }
   ]
 }

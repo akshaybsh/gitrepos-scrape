@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "realidkroo / Mochy-Music",
@@ -10,9 +10,9 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 12303,
-      "forks": 424,
-      "added_stars": "9,333 stars this month"
+      "stars": 12572,
+      "forks": 433,
+      "added_stars": "9,599 stars this month"
     },
     {
       "title": "RikkaApps / Shizuku",
@@ -20,9 +20,9 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 38283,
-      "forks": 4230,
-      "added_stars": "3,375 stars this month"
+      "stars": 38394,
+      "forks": 4240,
+      "added_stars": "3,493 stars this month"
     },
     {
       "title": "justshivv / Opentune",
@@ -30,9 +30,9 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 1762,
-      "forks": 154,
-      "added_stars": "1,245 stars this month"
+      "stars": 1785,
+      "forks": 156,
+      "added_stars": "1,273 stars this month"
     },
     {
       "title": "Mahmud0808 / TeleDrive",
@@ -40,9 +40,19 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 1446,
-      "forks": 166,
-      "added_stars": "857 stars this month"
+      "stars": 1458,
+      "forks": 168,
+      "added_stars": "863 stars this month"
+    },
+    {
+      "title": "SimonSchubert / omalauncher",
+      "url": "https://github.com/SimonSchubert/omalauncher",
+      "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 1874,
+      "forks": 301,
+      "added_stars": "1,142 stars this month"
     },
     {
       "title": "rushiranpise / Shizuku-Next",
@@ -50,19 +60,9 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 4490,
-      "forks": 171,
-      "added_stars": "1,917 stars this month"
-    },
-    {
-      "title": "RookieEnough / Orion-Store",
-      "url": "https://github.com/RookieEnough/Orion-Store",
-      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 5130,
-      "forks": 196,
-      "added_stars": "673 stars this month"
+      "stars": 4593,
+      "forks": 170,
+      "added_stars": "2,006 stars this month"
     },
     {
       "title": "deniscerri / ytdlnis",
@@ -70,89 +70,9 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 11943,
-      "forks": 601,
-      "added_stars": "632 stars this month"
-    },
-    {
-      "title": "breezy-weather / breezy-weather",
-      "url": "https://github.com/breezy-weather/breezy-weather",
-      "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 12619,
-      "forks": 480,
-      "added_stars": "497 stars this month"
-    },
-    {
-      "title": "maxrave-dev / SimpMusic",
-      "url": "https://github.com/maxrave-dev/SimpMusic",
-      "description": "A cross-platform music app using YouTube Music for backend",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 15345,
-      "forks": 922,
-      "added_stars": "1,381 stars this month"
-    },
-    {
-      "title": "thejaustin / ShizukuPlus",
-      "url": "https://github.com/thejaustin/ShizukuPlus",
-      "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 2346,
-      "forks": 132,
-      "added_stars": "428 stars this month"
-    },
-    {
-      "title": "pppscn / SmsForwarder",
-      "url": "https://github.com/pppscn/SmsForwarder",
-      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 29897,
-      "forks": 3652,
-      "added_stars": "865 stars this month"
-    },
-    {
-      "title": "MorpheApp / morphe-manager",
-      "url": "https://github.com/MorpheApp/morphe-manager",
-      "description": "Morphe app patcher for Android",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 12226,
-      "forks": 358,
-      "added_stars": "1,274 stars this month"
-    },
-    {
-      "title": "recloudstream / cloudstream",
-      "url": "https://github.com/recloudstream/cloudstream",
-      "description": "Android app for streaming and downloading media.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 11814,
-      "forks": 1349,
-      "added_stars": "395 stars this month"
-    },
-    {
-      "title": "JunkFood02 / Seal",
-      "url": "https://github.com/JunkFood02/Seal",
-      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 32143,
-      "forks": 1695,
-      "added_stars": "1,119 stars this month"
-    },
-    {
-      "title": "LUC4N3X / Levyra-deepsound",
-      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 4230,
-      "forks": 169,
-      "added_stars": "2,226 stars this month"
+      "stars": 11965,
+      "forks": 605,
+      "added_stars": "648 stars this month"
     },
     {
       "title": "tiann / KernelSU",
@@ -160,9 +80,99 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 22847,
-      "forks": 5858,
-      "added_stars": "1,705 stars this month"
+      "stars": 22888,
+      "forks": 5878,
+      "added_stars": "1,752 stars this month"
+    },
+    {
+      "title": "RookieEnough / Orion-Store",
+      "url": "https://github.com/RookieEnough/Orion-Store",
+      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 5153,
+      "forks": 197,
+      "added_stars": "698 stars this month"
+    },
+    {
+      "title": "breezy-weather / breezy-weather",
+      "url": "https://github.com/breezy-weather/breezy-weather",
+      "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 12636,
+      "forks": 480,
+      "added_stars": "513 stars this month"
+    },
+    {
+      "title": "maxrave-dev / SimpMusic",
+      "url": "https://github.com/maxrave-dev/SimpMusic",
+      "description": "A cross-platform music app using YouTube Music for backend",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 15384,
+      "forks": 930,
+      "added_stars": "1,425 stars this month"
+    },
+    {
+      "title": "thejaustin / ShizukuPlus",
+      "url": "https://github.com/thejaustin/ShizukuPlus",
+      "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 2356,
+      "forks": 133,
+      "added_stars": "436 stars this month"
+    },
+    {
+      "title": "sudiptacmd / homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 5593,
+      "forks": 542,
+      "added_stars": "5,372 stars this month"
+    },
+    {
+      "title": "pppscn / SmsForwarder",
+      "url": "https://github.com/pppscn/SmsForwarder",
+      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 29921,
+      "forks": 3652,
+      "added_stars": "888 stars this month"
+    },
+    {
+      "title": "recloudstream / cloudstream",
+      "url": "https://github.com/recloudstream/cloudstream",
+      "description": "Android app for streaming and downloading media.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 11831,
+      "forks": 1354,
+      "added_stars": "413 stars this month"
+    },
+    {
+      "title": "JunkFood02 / Seal",
+      "url": "https://github.com/JunkFood02/Seal",
+      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 32178,
+      "forks": 1700,
+      "added_stars": "1,153 stars this month"
+    },
+    {
+      "title": "MorpheApp / morphe-manager",
+      "url": "https://github.com/MorpheApp/morphe-manager",
+      "description": "Morphe app patcher for Android",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 12272,
+      "forks": 361,
+      "added_stars": "1,324 stars this month"
     }
   ]
 }

@@ -2,17 +2,17 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
-      "title": "LiveContainer / LiveContainer",
-      "url": "https://github.com/LiveContainer/LiveContainer",
-      "description": "Run iOS apps without actually installing them!",
+      "title": "sw33tLie / macshot",
+      "url": "https://github.com/sw33tLie/macshot",
+      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 16208,
-      "forks": 1561,
-      "added_stars": "87 stars today"
+      "stars": 4818,
+      "forks": 354,
+      "added_stars": "34 stars today"
     },
     {
       "title": "altstoreio / AltStore",
@@ -20,19 +20,19 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 15428,
-      "forks": 2048,
-      "added_stars": "19 stars today"
+      "stars": 15454,
+      "forks": 2063,
+      "added_stars": "34 stars today"
     },
     {
-      "title": "ProjectClash / Clash-Client",
-      "url": "https://github.com/ProjectClash/Clash-Client",
-      "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
+      "title": "tisfeng / Easydict",
+      "url": "https://github.com/tisfeng/Easydict",
+      "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 796,
-      "forks": 85,
-      "added_stars": "11 stars today"
+      "stars": 15852,
+      "forks": 866,
+      "added_stars": "41 stars today"
     },
     {
       "title": "fxgl / steamac",
@@ -40,19 +40,39 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 3916,
-      "forks": 176,
-      "added_stars": "39 stars today"
+      "stars": 3950,
+      "forks": 179,
+      "added_stars": "48 stars today"
     },
     {
-      "title": "sw33tLie / macshot",
-      "url": "https://github.com/sw33tLie/macshot",
-      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
+      "title": "LNPANDY / NX2Apple",
+      "url": "https://github.com/LNPANDY/NX2Apple",
+      "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 4800,
-      "forks": 348,
-      "added_stars": "49 stars today"
+      "stars": 11255,
+      "forks": 1319,
+      "added_stars": "55 stars today"
+    },
+    {
+      "title": "LiveContainer / LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 16266,
+      "forks": 1564,
+      "added_stars": "59 stars today"
+    },
+    {
+      "title": "airbnb / lottie-ios",
+      "url": "https://github.com/airbnb/lottie-ios",
+      "description": "An iOS library to natively render After Effects vector animations",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 26998,
+      "forks": 3858,
+      "added_stars": "1 star today"
     },
     {
       "title": "rooootdev / lara",
@@ -60,9 +80,19 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 1754,
+      "stars": 1761,
       "forks": 269,
-      "added_stars": "12 stars today"
+      "added_stars": "11 stars today"
+    },
+    {
+      "title": "omacom / try-omarchy",
+      "url": "https://github.com/omacom/try-omarchy",
+      "description": "Run Omarchy on MacOS without any setup.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": 3137,
+      "forks": 194,
+      "added_stars": "6 stars today"
     },
     {
       "title": "lingyired / status-trio",
@@ -70,59 +100,29 @@
       "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 2661,
+      "stars": 2674,
       "forks": 144,
-      "added_stars": "30 stars today"
+      "added_stars": "20 stars today"
     },
     {
-      "title": "gnachman / iTerm2",
-      "url": "https://github.com/gnachman/iTerm2",
-      "description": "iTerm2 is a terminal emulator for Mac OS X that does amazing things.",
+      "title": "jellyfin / Swiftfin",
+      "url": "https://github.com/jellyfin/Swiftfin",
+      "description": "Native Jellyfin Client for iOS and tvOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 18414,
-      "forks": 1624,
+      "stars": 4365,
+      "forks": 721,
       "added_stars": "3 stars today"
     },
     {
-      "title": "onehumanbeing / esp32-iphone-agent",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "title": "minh-ton / reynard-browser",
+      "url": "https://github.com/minh-ton/reynard-browser",
+      "description": "A Gecko-based web browser for iOS 13+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": 6529,
-      "forks": 895,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "openai / tart",
-      "url": "https://github.com/openai/tart",
-      "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 8520,
-      "forks": 486,
-      "added_stars": "18 stars today"
-    },
-    {
-      "title": "jaywcjlove / awesome-mac",
-      "url": "https://github.com/jaywcjlove/awesome-mac",
-      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 122082,
-      "forks": 12099,
-      "added_stars": "74 stars today"
-    },
-    {
-      "title": "FrizzleM / SideInstaller",
-      "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An iOS port of iLoader, but fully on-device on iOS 27",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 3376,
-      "forks": 266,
-      "added_stars": "46 stars today"
+      "stars": 2208,
+      "forks": 221,
+      "added_stars": "7 stars today"
     }
   ]
 }

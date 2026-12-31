@@ -4,7 +4,7 @@
   <title>GitHub Ruby Languages Daily Trending</title>
   <description>Daily Trending of Ruby Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 30 Dec 2026 08:53:51 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 08:52:36 GMT</pubDate>
   <item>
     <title>ruby / ruby</title>
     <link>https://github.com/ruby/ruby</link>
@@ -21,9 +21,9 @@
     <description>Language Savant. If your repository&#x27;s language is being reported incorrectly, send us a pull request!</description>
   </item>
   <item>
-    <title>Homebrew / homebrew-core</title>
-    <link>https://github.com/Homebrew/homebrew-core</link>
-    <description>🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere</description>
+    <title>fastlane / fastlane</title>
+    <link>https://github.com/fastlane/fastlane</link>
+    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
   </item>
   <item>
     <title>spree / spree</title>
@@ -36,14 +36,14 @@
     <description>OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub</description>
   </item>
   <item>
+    <title>Homebrew / homebrew-core</title>
+    <link>https://github.com/Homebrew/homebrew-core</link>
+    <description>🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere</description>
+  </item>
+  <item>
     <title>huginn / huginn</title>
     <link>https://github.com/huginn/huginn</link>
     <description>Create agents that monitor and act on your behalf. Your agents are standing by!</description>
-  </item>
-  <item>
-    <title>fastlane / fastlane</title>
-    <link>https://github.com/fastlane/fastlane</link>
-    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
   </item>
   <item>
     <title>mastodon / mastodon</title>
@@ -51,19 +51,14 @@
     <description>Your self-hosted, globally interconnected microblogging community</description>
   </item>
   <item>
-    <title>discourse / discourse</title>
-    <link>https://github.com/discourse/discourse</link>
-    <description>A platform for community discussion. Free, open, simple.</description>
-  </item>
-  <item>
     <title>rails / rails</title>
     <link>https://github.com/rails/rails</link>
     <description>Ruby on Rails</description>
   </item>
   <item>
-    <title>chatwoot / chatwoot</title>
-    <link>https://github.com/chatwoot/chatwoot</link>
-    <description>Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬</description>
+    <title>discourse / discourse</title>
+    <link>https://github.com/discourse/discourse</link>
+    <description>A platform for community discussion. Free, open, simple.</description>
   </item>
   <item>
     <title>DataDog / dd-trace-rb</title>
@@ -71,19 +66,24 @@
     <description>Datadog&#x27;s client library for Ruby</description>
   </item>
   <item>
-    <title>dependabot / dependabot-core</title>
-    <link>https://github.com/dependabot/dependabot-core</link>
-    <description>🤖 Dependabot&#x27;s core logic for creating update PRs.</description>
-  </item>
-  <item>
     <title>jekyll / jekyll</title>
     <link>https://github.com/jekyll/jekyll</link>
     <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
   </item>
   <item>
+    <title>dependabot / dependabot-core</title>
+    <link>https://github.com/dependabot/dependabot-core</link>
+    <description>🤖 Dependabot&#x27;s core logic for creating update PRs.</description>
+  </item>
+  <item>
     <title>Freika / dawarich</title>
     <link>https://github.com/Freika/dawarich</link>
     <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
+  </item>
+  <item>
+    <title>chatwoot / chatwoot</title>
+    <link>https://github.com/chatwoot/chatwoot</link>
+    <description>Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬</description>
   </item>
   <item>
     <title>docusealco / docuseal</title>
@@ -101,14 +101,14 @@
     <description>The Rails application that powers OpenStreetMap</description>
   </item>
   <item>
-    <title>otwcode / otwarchive</title>
-    <link>https://github.com/otwcode/otwarchive</link>
-    <description>The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project</description>
-  </item>
-  <item>
     <title>community / community</title>
     <link>https://github.com/community/community</link>
     <description>Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!</description>
+  </item>
+  <item>
+    <title>otwcode / otwarchive</title>
+    <link>https://github.com/otwcode/otwarchive</link>
+    <description>The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project</description>
   </item>
   <item>
     <title>rubocop / rubocop</title>
@@ -116,9 +116,14 @@
     <description>A Ruby static code analyzer and formatter, based on the community Ruby style guide.</description>
   </item>
   <item>
-    <title>instructure / canvas-lms</title>
-    <link>https://github.com/instructure/canvas-lms</link>
-    <description>The open LMS by Instructure, Inc.</description>
+    <title>rubygems / rubygems.org</title>
+    <link>https://github.com/rubygems/rubygems.org</link>
+    <description>The Ruby community&#x27;s gem hosting service.</description>
+  </item>
+  <item>
+    <title>basecamp / kamal</title>
+    <link>https://github.com/basecamp/kamal</link>
+    <description>Deploy web apps anywhere.</description>
   </item>
 </channel>
 </rss>

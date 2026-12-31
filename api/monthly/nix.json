@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "NixOS / nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 27443,
-      "forks": 21273,
-      "added_stars": "482 stars this month"
+      "stars": 27470,
+      "forks": 21281,
+      "added_stars": "508 stars this month"
     },
     {
       "title": "nix-community / home-manager",
@@ -20,9 +20,9 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10677,
-      "forks": 2556,
-      "added_stars": "132 stars this month"
+      "stars": 10678,
+      "forks": 2560,
+      "added_stars": "137 stars this month"
     },
     {
       "title": "nix-darwin / nix-darwin",
@@ -32,7 +32,17 @@
       "languageColor": "#7e7eff",
       "stars": 6186,
       "forks": 691,
-      "added_stars": "92 stars this month"
+      "added_stars": "95 stars this month"
+    },
+    {
+      "title": "nix-community / disko",
+      "url": "https://github.com/nix-community/disko",
+      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3544,
+      "forks": 354,
+      "added_stars": "91 stars this month"
     },
     {
       "title": "NixOS / nixos-hardware",
@@ -41,18 +51,8 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": 3401,
-      "forks": 1027,
+      "forks": 1029,
       "added_stars": "35 stars this month"
-    },
-    {
-      "title": "nix-community / disko",
-      "url": "https://github.com/nix-community/disko",
-      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3541,
-      "forks": 354,
-      "added_stars": "89 stars this month"
     },
     {
       "title": "numtide / llm-agents.nix",
@@ -60,9 +60,9 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 2451,
-      "forks": 383,
-      "added_stars": "116 stars this month"
+      "stars": 2456,
+      "forks": 387,
+      "added_stars": "123 stars this month"
     },
     {
       "title": "Mic92 / sops-nix",
@@ -70,9 +70,9 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3373,
+      "stars": 3375,
       "forks": 251,
-      "added_stars": "73 stars this month"
+      "added_stars": "77 stars this month"
     },
     {
       "title": "microvm-nix / microvm.nix",
@@ -80,9 +80,19 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3192,
-      "forks": 253,
-      "added_stars": "70 stars this month"
+      "stars": 3197,
+      "forks": 254,
+      "added_stars": "76 stars this month"
+    },
+    {
+      "title": "NixOS / infra",
+      "url": "https://github.com/NixOS/infra",
+      "description": "Infrastructure as Code for the NixOS.org ecosystem [maintainers=@mweinelt, @Mic92, @arianvp, @vcunat, @jfly]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 393,
+      "forks": 163,
+      "added_stars": "5 stars this month"
     }
   ]
 }

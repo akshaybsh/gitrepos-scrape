@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
       "title": "infiniflow / ragflow",
@@ -10,9 +10,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 96910,
-      "forks": 11880,
-      "added_stars": "280 stars today"
+      "stars": 97394,
+      "forks": 11936,
+      "added_stars": "635 stars today"
     },
     {
       "title": "BaaRai / ARTEX",
@@ -20,59 +20,19 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 58796,
-      "forks": 21114,
-      "added_stars": "1,666 stars today"
+      "stars": 60260,
+      "forks": 21715,
+      "added_stars": "1,678 stars today"
     },
     {
-      "title": "TencentCloud / CubeSandbox",
-      "url": "https://github.com/TencentCloud/CubeSandbox",
-      "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+      "title": "superplanehq / superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building your software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 13781,
-      "forks": 1293,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "vxcontrol / pentagi",
-      "url": "https://github.com/vxcontrol/pentagi",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 37246,
-      "forks": 6233,
-      "added_stars": "92 stars today"
-    },
-    {
-      "title": "RuoJi6 / ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4598,
-      "forks": 2645,
-      "added_stars": "71 stars today"
-    },
-    {
-      "title": "t8y2 / motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6124,
-      "forks": 578,
-      "added_stars": "151 stars today"
-    },
-    {
-      "title": "sqlc-dev / sqlc",
-      "url": "https://github.com/sqlc-dev/sqlc",
-      "description": "Generate type-safe code from SQL",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 18704,
-      "forks": 1167,
-      "added_stars": "4 stars today"
+      "stars": 11211,
+      "forks": 796,
+      "added_stars": "167 stars today"
     },
     {
       "title": "runkids / skillshare",
@@ -80,89 +40,19 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3910,
-      "forks": 293,
-      "added_stars": "12 stars today"
+      "stars": 3942,
+      "forks": 300,
+      "added_stars": "30 stars today"
     },
     {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "title": "Tencent / LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12788,
-      "forks": 4718,
-      "added_stars": "43 stars today"
-    },
-    {
-      "title": "binwiederhier / ntfy",
-      "url": "https://github.com/binwiederhier/ntfy",
-      "description": "Send push notifications to your phone or desktop using PUT/POST",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 36443,
-      "forks": 1854,
-      "added_stars": "37 stars today"
-    },
-    {
-      "title": "jesseduffield / lazygit",
-      "url": "https://github.com/jesseduffield/lazygit",
-      "description": "simple terminal UI for git commands",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 84831,
-      "forks": 3262,
-      "added_stars": "35 stars today"
-    },
-    {
-      "title": "Tencent / WeKnora",
-      "url": "https://github.com/Tencent/WeKnora",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40288,
-      "forks": 5818,
-      "added_stars": "54 stars today"
-    },
-    {
-      "title": "gastownhall / beads",
-      "url": "https://github.com/gastownhall/beads",
-      "description": "Beads - A memory upgrade for your coding agent",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 29959,
-      "forks": 2024,
-      "added_stars": "28 stars today"
-    },
-    {
-      "title": "projectdiscovery / nuclei",
-      "url": "https://github.com/projectdiscovery/nuclei",
-      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 34137,
-      "forks": 4128,
-      "added_stars": "29 stars today"
-    },
-    {
-      "title": "schollz / croc",
-      "url": "https://github.com/schollz/croc",
-      "description": "Easily and securely send things from one computer to another 🐊 📦",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41302,
-      "forks": 1701,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "netbirdio / netbird",
-      "url": "https://github.com/netbirdio/netbird",
-      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 32351,
-      "forks": 1995,
-      "added_stars": "45 stars today"
+      "stars": 7403,
+      "forks": 1077,
+      "added_stars": "48 stars today"
     },
     {
       "title": "egoist / mygo",
@@ -170,19 +60,139 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 9104,
-      "forks": 688,
-      "added_stars": "65 stars today"
+      "stars": 9170,
+      "forks": 698,
+      "added_stars": "57 stars today"
     },
     {
-      "title": "chu0119 / Pojun",
-      "url": "https://github.com/chu0119/Pojun",
-      "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "title": "RuoJi6 / ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1019,
-      "forks": 555,
-      "added_stars": "12 stars today"
+      "stars": 4669,
+      "forks": 2686,
+      "added_stars": "75 stars today"
+    },
+    {
+      "title": "charmbracelet / lipgloss",
+      "url": "https://github.com/charmbracelet/lipgloss",
+      "description": "Style definitions for nice terminal layouts 👄",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12185,
+      "forks": 497,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "open-telemetry / opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "description": "Contrib repository for the OpenTelemetry Collector",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5128,
+      "forks": 4302,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "Gentleman-Programming / engram",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8773,
+      "forks": 864,
+      "added_stars": "19 stars today"
+    },
+    {
+      "title": "trufflesecurity / trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30452,
+      "forks": 2933,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "jiwoochris / artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7049,
+      "forks": 4953,
+      "added_stars": "82 stars today"
+    },
+    {
+      "title": "multica-ai / multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 62554,
+      "forks": 8212,
+      "added_stars": "213 stars today"
+    },
+    {
+      "title": "usememos / memos",
+      "url": "https://github.com/usememos/memos",
+      "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 65406,
+      "forks": 5151,
+      "added_stars": "25 stars today"
+    },
+    {
+      "title": "JuliusBrussee / caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 129674,
+      "forks": 7612,
+      "added_stars": "197 stars today"
+    },
+    {
+      "title": "Azure / azure-sdk-for-go",
+      "url": "https://github.com/Azure/azure-sdk-for-go",
+      "description": "This repository is for active development of the Azure SDK for Go. For consumers of the SDK we recommend visiting our public developer docs at:",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1863,
+      "forks": 1040,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "go-gost / gost",
+      "url": "https://github.com/go-gost/gost",
+      "description": "GO Simple Tunnel - a simple tunnel written in golang",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8142,
+      "forks": 882,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "gastownhall / beads",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "Beads - A memory upgrade for your coding agent",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29974,
+      "forks": 2028,
+      "added_stars": "32 stars today"
+    },
+    {
+      "title": "skyhook-io / radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4603,
+      "forks": 316,
+      "added_stars": "15 stars today"
     }
   ]
 }

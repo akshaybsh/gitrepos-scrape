@@ -2,27 +2,17 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
-    {
-      "title": "anthropics / formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 2617,
-      "forks": 312,
-      "added_stars": "1,487 stars this month"
-    },
     {
       "title": "leanprover-community / mathlib4",
       "url": "https://github.com/leanprover-community/mathlib4",
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 4948,
-      "forks": 2156,
-      "added_stars": "242 stars this month"
+      "stars": 4962,
+      "forks": 2160,
+      "added_stars": "255 stars this month"
     },
     {
       "title": "leanprover / lean4",
@@ -30,9 +20,19 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 11297,
-      "forks": 1257,
-      "added_stars": "774 stars this month"
+      "stars": 11322,
+      "forks": 1266,
+      "added_stars": "802 stars this month"
+    },
+    {
+      "title": "anthropics / formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 2622,
+      "forks": 313,
+      "added_stars": "1,490 stars this month"
     },
     {
       "title": "google-deepmind / formal-conjectures",
@@ -40,9 +40,9 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1590,
-      "forks": 1002,
-      "added_stars": "158 stars this month"
+      "stars": 1594,
+      "forks": 1007,
+      "added_stars": "162 stars this month"
     },
     {
       "title": "leanprover-community / physlib",
@@ -50,9 +50,19 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1005,
-      "forks": 310,
-      "added_stars": "103 stars this month"
+      "stars": 1011,
+      "forks": 314,
+      "added_stars": "109 stars this month"
+    },
+    {
+      "title": "leanprover-community / mathlib3",
+      "url": "https://github.com/leanprover-community/mathlib3",
+      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1665,
+      "forks": 293,
+      "added_stars": "2 stars this month"
     },
     {
       "title": "leanprover-community / quote4",
@@ -60,7 +70,7 @@
       "description": "Intuitive, type-safe expression quotations for Lean 4.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 116,
+      "stars": 115,
       "forks": 28,
       "added_stars": "1 star this month"
     },
@@ -70,7 +80,7 @@
       "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 241,
+      "stars": 240,
       "forks": 50,
       "added_stars": "6 stars this month"
     },
@@ -80,8 +90,8 @@
       "description": "White-box automation for Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 429,
-      "forks": 65,
+      "stars": 430,
+      "forks": 66,
       "added_stars": "9 stars this month"
     },
     {
@@ -90,19 +100,9 @@
       "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 453,
+      "stars": 452,
       "forks": 185,
       "added_stars": "10 stars this month"
-    },
-    {
-      "title": "leanprover-community / mathlib3",
-      "url": "https://github.com/leanprover-community/mathlib3",
-      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 1666,
-      "forks": 293,
-      "added_stars": "2 stars this month"
     },
     {
       "title": "leanprover-community / LeanSearchClient",
@@ -112,6 +112,16 @@
       "languageColor": "#3d6ac9",
       "stars": 42,
       "forks": 15,
+      "added_stars": "1 star this month"
+    },
+    {
+      "title": "leanprover / lean4-cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 133,
+      "forks": 32,
       "added_stars": "1 star this month"
     },
     {
@@ -130,19 +140,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 133,
+      "stars": 132,
       "forks": 29,
       "added_stars": "3 stars this month"
-    },
-    {
-      "title": "leanprover / lean4-cli",
-      "url": "https://github.com/leanprover/lean4-cli",
-      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 133,
-      "forks": 32,
-      "added_stars": "1 star this month"
     },
     {
       "title": "leanprover / cslib",
@@ -150,9 +150,9 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 936,
-      "forks": 266,
-      "added_stars": "75 stars this month"
+      "stars": 938,
+      "forks": 269,
+      "added_stars": "78 stars this month"
     },
     {
       "title": "cslib-community / cslib-frontier",
@@ -160,9 +160,9 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 120,
+      "stars": 121,
       "forks": 97,
-      "added_stars": "45 stars this month"
+      "added_stars": "46 stars this month"
     }
   ]
 }

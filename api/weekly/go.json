@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
   "items": [
     {
       "title": "alibaba / open-code-review",
@@ -10,19 +10,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62358,
-      "forks": 4851,
-      "added_stars": "2,568 stars this week"
-    },
-    {
-      "title": "kubernetes / kubernetes",
-      "url": "https://github.com/kubernetes/kubernetes",
-      "description": "Production-Grade Container Scheduling and Management",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 128021,
-      "forks": 44653,
-      "added_stars": "323 stars this week"
+      "stars": 62420,
+      "forks": 4861,
+      "added_stars": "2,204 stars this week"
     },
     {
       "title": "HuskerMinion / techo5",
@@ -30,9 +20,9 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2500,
-      "forks": 286,
-      "added_stars": "584 stars this week"
+      "stars": 2533,
+      "forks": 302,
+      "added_stars": "574 stars this week"
     },
     {
       "title": "armanlife / arman-vpn-client",
@@ -40,49 +30,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3140,
-      "forks": 179,
-      "added_stars": "1,436 stars this week"
-    },
-    {
-      "title": "gin-gonic / gin",
-      "url": "https://github.com/gin-gonic/gin",
-      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 89892,
-      "forks": 8915,
-      "added_stars": "118 stars this week"
-    },
-    {
-      "title": "gohugoio / hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "description": "The world’s fastest framework for building websites.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 91110,
-      "forks": 8498,
-      "added_stars": "310 stars this week"
-    },
-    {
-      "title": "go-gitea / gitea",
-      "url": "https://github.com/go-gitea/gitea",
-      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 59926,
-      "forks": 7604,
-      "added_stars": "161 stars this week"
-    },
-    {
-      "title": "pingcap / tidb",
-      "url": "https://github.com/pingcap/tidb",
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40902,
-      "forks": 6372,
-      "added_stars": "42 stars this week"
+      "stars": 3210,
+      "forks": 184,
+      "added_stars": "1,496 stars this week"
     },
     {
       "title": "margbug01 / OpenBar",
@@ -90,49 +40,19 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1256,
-      "forks": 235,
-      "added_stars": "620 stars this week"
+      "stars": 1302,
+      "forks": 244,
+      "added_stars": "646 stars this week"
     },
     {
-      "title": "hashicorp / terraform",
-      "url": "https://github.com/hashicorp/terraform",
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 50680,
-      "forks": 10608,
-      "added_stars": "137 stars this week"
-    },
-    {
-      "title": "etcd-io / etcd",
-      "url": "https://github.com/etcd-io/etcd",
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 52906,
-      "forks": 10714,
-      "added_stars": "91 stars this week"
-    },
-    {
-      "title": "cockroachdb / cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 32754,
-      "forks": 4207,
-      "added_stars": "34 stars this week"
-    },
-    {
-      "title": "golang / go",
-      "url": "https://github.com/golang/go",
-      "description": "The Go programming language",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 138727,
-      "forks": 19619,
-      "added_stars": "471 stars this week"
+      "stars": 97395,
+      "forks": 11935,
+      "added_stars": "1,363 stars this week"
     },
     {
       "title": "misakano7545 / workbuddy2api-panel",
@@ -140,89 +60,149 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2526,
-      "forks": 612,
-      "added_stars": "318 stars this week"
+      "stars": 2555,
+      "forks": 618,
+      "added_stars": "315 stars this week"
     },
     {
-      "title": "jaegertracing / jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "title": "ethereum / go-ethereum",
+      "url": "https://github.com/ethereum/go-ethereum",
+      "description": "Go implementation of the Ethereum protocol",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 23584,
-      "forks": 3439,
-      "added_stars": "31 stars this week"
+      "stars": 51526,
+      "forks": 22103,
+      "added_stars": "34 stars this week"
     },
     {
-      "title": "go-gorm / gorm",
-      "url": "https://github.com/go-gorm/gorm",
-      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "title": "binwiederhier / ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40066,
-      "forks": 4283,
-      "added_stars": "20 stars this week"
+      "stars": 36478,
+      "forks": 1861,
+      "added_stars": "174 stars this week"
     },
     {
-      "title": "evanw / esbuild",
-      "url": "https://github.com/evanw/esbuild",
-      "description": "An extremely fast bundler for the web",
+      "title": "crowdsecurity / crowdsec",
+      "url": "https://github.com/crowdsecurity/crowdsec",
+      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40410,
-      "forks": 1448,
-      "added_stars": "126 stars this week"
+      "stars": 16459,
+      "forks": 833,
+      "added_stars": "156 stars this week"
     },
     {
-      "title": "Christ9038 / Ydisks-Xianyu-Helper",
-      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3228,
-      "forks": 799,
-      "added_stars": "257 stars this week"
+      "stars": 12813,
+      "forks": 4740,
+      "added_stars": "164 stars this week"
     },
     {
-      "title": "podman-container-tools / podman",
-      "url": "https://github.com/podman-container-tools/podman",
-      "description": "Podman: A tool for managing OCI containers and pods.",
+      "title": "netbirdio / netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 33638,
-      "forks": 3549,
-      "added_stars": "74 stars this week"
+      "stars": 32437,
+      "forks": 2000,
+      "added_stars": "372 stars this week"
     },
     {
-      "title": "rancher / rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
+      "title": "danielmiessler / Fabric",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26504,
-      "forks": 3271,
-      "added_stars": "29 stars this week"
+      "stars": 45049,
+      "forks": 4478,
+      "added_stars": "70 stars this week"
     },
     {
-      "title": "pulumi / pulumi",
-      "url": "https://github.com/pulumi/pulumi",
-      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
+      "title": "glanceapp / glance",
+      "url": "https://github.com/glanceapp/glance",
+      "description": "A self-hosted dashboard that puts all your feeds in one place",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26055,
-      "forks": 1563,
-      "added_stars": "25 stars this week"
+      "stars": 38883,
+      "forks": 1598,
+      "added_stars": "150 stars this week"
     },
     {
-      "title": "traefik / traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 66252,
-      "forks": 6446,
-      "added_stars": "147 stars this week"
+      "stars": 60263,
+      "forks": 21718,
+      "added_stars": "8,999 stars this week"
+    },
+    {
+      "title": "CarterPerez-dev / Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10628,
+      "forks": 1572,
+      "added_stars": "316 stars this week"
+    },
+    {
+      "title": "kubernetes / kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 128060,
+      "forks": 44660,
+      "added_stars": "329 stars this week"
+    },
+    {
+      "title": "superplanehq / superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building your software factory.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11212,
+      "forks": 796,
+      "added_stars": "580 stars this week"
+    },
+    {
+      "title": "gin-gonic / gin",
+      "url": "https://github.com/gin-gonic/gin",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 89901,
+      "forks": 8916,
+      "added_stars": "115 stars this week"
+    },
+    {
+      "title": "gastownhall / gascity",
+      "url": "https://github.com/gastownhall/gascity",
+      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1750,
+      "forks": 530,
+      "added_stars": "47 stars this week"
+    },
+    {
+      "title": "strelov1 / freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4311,
+      "forks": 456,
+      "added_stars": "205 stars this week"
     }
   ]
 }

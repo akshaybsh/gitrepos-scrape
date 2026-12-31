@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:53:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
   "items": [
     {
       "title": "neovim / neovim",
@@ -10,9 +10,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104654,
-      "forks": 7412,
-      "added_stars": "1,410 stars this month"
+      "stars": 104692,
+      "forks": 7413,
+      "added_stars": "1,459 stars this month"
     },
     {
       "title": "vim / vim",
@@ -20,9 +20,9 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41640,
+      "stars": 41654,
       "forks": 6272,
-      "added_stars": "516 stars this month"
+      "added_stars": "538 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -35,16 +35,6 @@
       "added_stars": "8 stars this month"
     },
     {
-      "title": "junegunn / vim-plug",
-      "url": "https://github.com/junegunn/vim-plug",
-      "description": "🌺 Minimalist Vim Plugin Manager",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 35787,
-      "forks": 1927,
-      "added_stars": "41 stars this month"
-    },
-    {
       "title": "mbbill / undotree",
       "url": "https://github.com/mbbill/undotree",
       "description": "The undo history visualizer for VIM",
@@ -55,14 +45,24 @@
       "added_stars": "8 stars this month"
     },
     {
+      "title": "junegunn / vim-plug",
+      "url": "https://github.com/junegunn/vim-plug",
+      "description": "🌺 Minimalist Vim Plugin Manager",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 35787,
+      "forks": 1927,
+      "added_stars": "44 stars this month"
+    },
+    {
       "title": "tpope / vim-fugitive",
       "url": "https://github.com/tpope/vim-fugitive",
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 21825,
-      "forks": 1091,
-      "added_stars": "18 stars this month"
+      "stars": 21824,
+      "forks": 1092,
+      "added_stars": "19 stars this month"
     },
     {
       "title": "fatih / vim-go",
@@ -70,8 +70,8 @@
       "description": "Go development plugin for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 16223,
-      "forks": 1419,
+      "stars": 16224,
+      "forks": 1418,
       "added_stars": "21 stars this month"
     },
     {
@@ -80,19 +80,9 @@
       "description": "Run your tests at the speed of thought",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 3168,
+      "stars": 3167,
       "forks": 414,
       "added_stars": "2 stars this month"
-    },
-    {
-      "title": "dense-analysis / ale",
-      "url": "https://github.com/dense-analysis/ale",
-      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 14026,
-      "forks": 1498,
-      "added_stars": "14 stars this month"
     },
     {
       "title": "junegunn / fzf.vim",
@@ -103,6 +93,26 @@
       "stars": 10290,
       "forks": 607,
       "added_stars": "13 stars this month"
+    },
+    {
+      "title": "dense-analysis / ale",
+      "url": "https://github.com/dense-analysis/ale",
+      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14025,
+      "forks": 1498,
+      "added_stars": "14 stars this month"
+    },
+    {
+      "title": "tpope / vim-surround",
+      "url": "https://github.com/tpope/vim-surround",
+      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14105,
+      "forks": 452,
+      "added_stars": "18 stars this month"
     },
     {
       "title": "tpope / vim-repeat",
@@ -120,39 +130,9 @@
       "description": "A tree explorer plugin for vim.",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 20091,
+      "stars": 20089,
       "forks": 1433,
-      "added_stars": "17 stars this month"
-    },
-    {
-      "title": "tpope / vim-surround",
-      "url": "https://github.com/tpope/vim-surround",
-      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 14105,
-      "forks": 452,
-      "added_stars": "17 stars this month"
-    },
-    {
-      "title": "vim-airline / vim-airline",
-      "url": "https://github.com/vim-airline/vim-airline",
-      "description": "lean & mean status/tabline for vim that's light as air",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 17951,
-      "forks": 1101,
-      "added_stars": "12 stars this month"
-    },
-    {
-      "title": "github / copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11735,
-      "forks": 857,
-      "added_stars": "28 stars this month"
+      "added_stars": "18 stars this month"
     },
     {
       "title": "morhetz / gruvbox",
@@ -160,9 +140,29 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 15882,
-      "forks": 1118,
-      "added_stars": "65 stars this month"
+      "stars": 15885,
+      "forks": 1117,
+      "added_stars": "67 stars this month"
+    },
+    {
+      "title": "github / copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 11737,
+      "forks": 857,
+      "added_stars": "30 stars this month"
+    },
+    {
+      "title": "vim-airline / vim-airline",
+      "url": "https://github.com/vim-airline/vim-airline",
+      "description": "lean & mean status/tabline for vim that's light as air",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 17953,
+      "forks": 1101,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "tpope / vim-dadbod",
@@ -180,9 +180,19 @@
       "description": "📝 Today I Learned",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14182,
+      "stars": 14183,
       "forks": 746,
       "added_stars": "26 stars this month"
+    },
+    {
+      "title": "macvim-dev / macvim",
+      "url": "https://github.com/macvim-dev/macvim",
+      "description": "Vim - the text editor - for macOS",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 7898,
+      "forks": 694,
+      "added_stars": "7 stars this month"
     },
     {
       "title": "derekhe / msfs2020-map-enhancement",

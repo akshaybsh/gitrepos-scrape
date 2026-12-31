@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
       "title": "open-telemetry / opentelemetry-proto",
@@ -10,9 +10,29 @@
       "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 839,
+      "stars": 840,
       "forks": 332,
-      "added_stars": "2 stars today"
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "ROCKNIX / distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1721,
+      "forks": 454,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "qmk / qmk_userspace",
+      "url": "https://github.com/qmk/qmk_userspace",
+      "description": "Userspace for the open-source QMK keyboard firmware.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 197,
+      "forks": 2883,
+      "added_stars": "0 stars today"
     },
     {
       "title": "freebsd / freebsd-ports",
@@ -20,48 +40,8 @@
       "description": "FreeBSD ports tree (read-only mirror)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1248,
-      "forks": 921,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "adriannovegil / awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 758,
-      "forks": 331,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ashishb / android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 9946,
-      "forks": 1615,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "shaaravraghu / ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 288,
-      "forks": 26,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "awesome-selfhosted / awesome-selfhosted-data",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "description": "machine-readable data for https://awesome-selfhosted.net",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1298,
-      "forks": 1633,
+      "stars": 1247,
+      "forks": 923,
       "added_stars": "0 stars today"
     },
     {
@@ -70,49 +50,39 @@
       "description": "Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 3335,
+      "stars": 3340,
       "forks": 152,
-      "added_stars": "2 stars today"
+      "added_stars": "5 stars today"
     },
     {
-      "title": "ROCKNIX / distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
+      "title": "adriannovegil / awesome-observability",
+      "url": "https://github.com/adriannovegil/awesome-observability",
+      "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1720,
-      "forks": 454,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "cristidclxvi / android_device_xiaomi_camellia",
-      "url": "https://github.com/cristidclxvi/android_device_xiaomi_camellia",
-      "description": "LineageOS 24 (Android 17) device tree for Xiaomi Redmi Note 10 5G / Redmi Note 10T 5G / POCO M3 Pro 5G (camellia)",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 31,
-      "forks": 11,
+      "stars": 757,
+      "forks": 335,
       "added_stars": "0 stars today"
     },
     {
-      "title": "open-telemetry / opentelemetry-specification",
-      "url": "https://github.com/open-telemetry/opentelemetry-specification",
-      "description": "Specifications for OpenTelemetry",
+      "title": "awesome-selfhosted / awesome-selfhosted-data",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
+      "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4419,
-      "forks": 1018,
-      "added_stars": "0 stars today"
+      "stars": 1300,
+      "forks": 1638,
+      "added_stars": "1 star today"
     },
     {
-      "title": "golang-standards / project-layout",
-      "url": "https://github.com/golang-standards/project-layout",
-      "description": "Standard Go Project Layout",
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 56765,
-      "forks": 5394,
-      "added_stars": "3 stars today"
+      "stars": 4698,
+      "forks": 4094,
+      "added_stars": "0 stars today"
     },
     {
       "title": "dbt-labs / dbt-utils",
@@ -120,29 +90,39 @@
       "description": "Utility functions for dbt projects.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1850,
-      "forks": 654,
-      "added_stars": "0 stars today"
+      "stars": 1852,
+      "forks": 656,
+      "added_stars": "1 star today"
     },
     {
-      "title": "duhow / xiaoai-patch",
-      "url": "https://github.com/duhow/xiaoai-patch",
-      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "title": "golang-standards / project-layout",
+      "url": "https://github.com/golang-standards/project-layout",
+      "description": "Standard Go Project Layout",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 825,
-      "forks": 90,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "theos / theos",
-      "url": "https://github.com/theos/theos",
-      "description": "A cross-platform suite of tools for building and deploying software for iOS and other platforms.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4982,
-      "forks": 1151,
+      "stars": 56764,
+      "forks": 5396,
       "added_stars": "2 stars today"
+    },
+    {
+      "title": "shaaravraghu / ClipWallet",
+      "url": "https://github.com/shaaravraghu/ClipWallet",
+      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 290,
+      "forks": 26,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "ashishb / android-security-awesome",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "description": "A collection of android security related resources",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 9948,
+      "forks": 1615,
+      "added_stars": "1 star today"
     }
   ]
 }

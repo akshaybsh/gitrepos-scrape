@@ -2,8 +2,18 @@
   "title": "GitHub Nextflow Languages Daily Trending",
   "description": "Daily Trending of Nextflow Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
   "items": [
+    {
+      "title": "nf-core / configs",
+      "url": "https://github.com/nf-core/configs",
+      "description": "Config files used to define parameters specific to compute environments at different Institutions",
+      "language": "Nextflow",
+      "languageColor": "#0DC09D",
+      "stars": 115,
+      "forks": 380,
+      "added_stars": "0 stars this week"
+    },
     {
       "title": "nf-core / modules",
       "url": "https://github.com/nf-core/modules",
@@ -12,7 +22,7 @@
       "languageColor": "#0DC09D",
       "stars": 445,
       "forks": 1175,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     }
   ]
 }

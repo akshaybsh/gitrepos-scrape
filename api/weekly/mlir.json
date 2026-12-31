@@ -2,18 +2,8 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
   "items": [
-    {
-      "title": "triton-lang / triton",
-      "url": "https://github.com/triton-lang/triton",
-      "description": "Development repository for the Triton language and compiler",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": 20841,
-      "forks": 3574,
-      "added_stars": "41 stars this week"
-    },
     {
       "title": "ROCm / rocMLIR",
       "url": "https://github.com/ROCm/rocMLIR",
@@ -22,7 +12,17 @@
       "languageColor": "#5EC8DB",
       "stars": 201,
       "forks": 66,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "triton-lang / triton",
+      "url": "https://github.com/triton-lang/triton",
+      "description": "Development repository for the Triton language and compiler",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": 20846,
+      "forks": 3581,
+      "added_stars": "37 stars this week"
     },
     {
       "title": "facebookexperimental / triton",
@@ -30,8 +30,8 @@
       "description": "Github mirror of trition-lang/triton repo.",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 215,
-      "forks": 99,
+      "stars": 216,
+      "forks": 100,
       "added_stars": "0 stars this week"
     },
     {
@@ -41,18 +41,8 @@
       "language": "MLIR",
       "languageColor": "#5EC8DB",
       "stars": 246,
-      "forks": 364,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "openxla / stablehlo",
-      "url": "https://github.com/openxla/stablehlo",
-      "description": "Backward compatible ML compute opset inspired by HLO/MHLO",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": 744,
-      "forks": 251,
-      "added_stars": "1 star this week"
+      "forks": 365,
+      "added_stars": "6 stars this week"
     },
     {
       "title": "intel / intel-xpu-backend-for-triton",
@@ -62,7 +52,17 @@
       "languageColor": "#5EC8DB",
       "stars": 284,
       "forks": 124,
-      "added_stars": "3 stars this week"
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "google / heir",
+      "url": "https://github.com/google/heir",
+      "description": "The compiler for homomorphic encryption",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": 966,
+      "forks": 184,
+      "added_stars": "1 star this week"
     }
   ]
 }

@@ -2,37 +2,27 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:48:41 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
   "items": [
     {
-      "title": "Perl / perl5",
-      "url": "https://github.com/Perl/perl5",
-      "description": "🐪 The Perl programming language",
+      "title": "glpi-project / glpi-agent",
+      "url": "https://github.com/glpi-project/glpi-agent",
+      "description": "GLPI Agent",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 2380,
-      "forks": 680,
+      "stars": 540,
+      "forks": 133,
       "added_stars": "0 stars today"
     },
     {
-      "title": "znuny / Znuny",
-      "url": "https://github.com/znuny/Znuny",
-      "description": "Znuny is a free, open-source, and versatile web-based ticketing system for Customer Service, Help Desk, IT Service Management, and more. It is built for transparency and long-term sustainability and is highly tailorable to your organization's needs.",
+      "title": "yaml / yaml-test-suite",
+      "url": "https://github.com/yaml/yaml-test-suite",
+      "description": "Comprehensive, language independent Test Suite for YAML",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 628,
-      "forks": 136,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "Difegue / LANraragi",
-      "url": "https://github.com/Difegue/LANraragi",
-      "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 3186,
-      "forks": 239,
-      "added_stars": "2 stars today"
+      "stars": 282,
+      "forks": 112,
+      "added_stars": "1 star today"
     },
     {
       "title": "os-autoinst / os-autoinst-distri-opensuse",
@@ -45,33 +35,43 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "glpi-project / glpi-agent",
-      "url": "https://github.com/glpi-project/glpi-agent",
-      "description": "GLPI Agent",
+      "title": "darold / ora2pg",
+      "url": "https://github.com/darold/ora2pg",
+      "description": "Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle database, scan it automatically and extracts its structure or data, it then generates SQL scripts that you can load into PostgreSQL.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 540,
-      "forks": 132,
+      "stars": 1248,
+      "forks": 391,
       "added_stars": "0 stars today"
     },
     {
-      "title": "LMS-Community / slimserver",
-      "url": "https://github.com/LMS-Community/slimserver",
-      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
+      "title": "holzschu / a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 1851,
-      "forks": 403,
-      "added_stars": "0 stars today"
+      "stars": 4124,
+      "forks": 253,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "inverse-inc / packetfence",
-      "url": "https://github.com/inverse-inc/packetfence",
-      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
+      "title": "exiftool / exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": 1763,
-      "forks": 349,
+      "stars": 5506,
+      "forks": 528,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "brendangregg / FlameGraph",
+      "url": "https://github.com/brendangregg/FlameGraph",
+      "description": "Stack trace visualizer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": 19896,
+      "forks": 2111,
       "added_stars": "1 star today"
     },
     {
@@ -81,48 +81,8 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": 23747,
-      "forks": 1138,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "brendangregg / FlameGraph",
-      "url": "https://github.com/brendangregg/FlameGraph",
-      "description": "Stack trace visualizer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 19896,
-      "forks": 2110,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "RotherOSS / otobo",
-      "url": "https://github.com/RotherOSS/otobo",
-      "description": "OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Desk, IT Service Management. https://otobo.io/",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 352,
-      "forks": 92,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "exiftool / exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 5501,
-      "forks": 527,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "holzschu / a-shell",
-      "url": "https://github.com/holzschu/a-shell",
-      "description": "A terminal for iOS, with multiple windows",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": 4120,
-      "forks": 252,
-      "added_stars": "3 stars today"
+      "forks": 1141,
+      "added_stars": "1 star today"
     }
   ]
 }

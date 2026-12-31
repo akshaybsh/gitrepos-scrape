@@ -4,26 +4,11 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 30 Dec 2026 08:51:51 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 08:50:22 GMT</pubDate>
   <item>
     <title>google / or-tools</title>
     <link>https://github.com/google/or-tools</link>
     <description>Google&#x27;s Operations Research tools:</description>
-  </item>
-  <item>
-    <title>deepseek-ai / 3FS</title>
-    <link>https://github.com/deepseek-ai/3FS</link>
-    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-  </item>
-  <item>
-    <title>godotengine / godot</title>
-    <link>https://github.com/godotengine/godot</link>
-    <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
-  </item>
-  <item>
-    <title>electron / electron</title>
-    <link>https://github.com/electron/electron</link>
-    <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
   </item>
   <item>
     <title>jrouwe / JoltPhysics</title>
@@ -36,39 +21,14 @@
     <description>Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2</description>
   </item>
   <item>
-    <title>mongodb / mongo</title>
-    <link>https://github.com/mongodb/mongo</link>
-    <description>The MongoDB Database</description>
+    <title>TokisanGames / Terrain3D</title>
+    <link>https://github.com/TokisanGames/Terrain3D</link>
+    <description>A high performance, editable terrain system for Godot 4.</description>
   </item>
   <item>
-    <title>0xShug0 / audio.cpp</title>
-    <link>https://github.com/0xShug0/audio.cpp</link>
-    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
-  </item>
-  <item>
-    <title>dmlc / xgboost</title>
-    <link>https://github.com/dmlc/xgboost</link>
-    <description>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
-  </item>
-  <item>
-    <title>IPADS-SAI / Mobiinfer-Android</title>
-    <link>https://github.com/IPADS-SAI/Mobiinfer-Android</link>
-    <description>An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.</description>
-  </item>
-  <item>
-    <title>react / react-native</title>
-    <link>https://github.com/react/react-native</link>
-    <description>A framework for building native applications using React</description>
-  </item>
-  <item>
-    <title>ClickHouse / ClickHouse</title>
-    <link>https://github.com/ClickHouse/ClickHouse</link>
-    <description>ClickHouse® is a real-time analytics database management system</description>
-  </item>
-  <item>
-    <title>microsoft / onnxruntime</title>
-    <link>https://github.com/microsoft/onnxruntime</link>
-    <description>ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator</description>
+    <title>deepseek-ai / 3FS</title>
+    <link>https://github.com/deepseek-ai/3FS</link>
+    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
   </item>
   <item>
     <title>incoai / splash</title>
@@ -76,14 +36,39 @@
     <description>A local inference engine for Apple silicon, built around the model.</description>
   </item>
   <item>
+    <title>78 / xiaozhi-esp32</title>
+    <link>https://github.com/78/xiaozhi-esp32</link>
+    <description>XiaoZhi AI · Real-time voice &amp; multimodal AI interaction system for smart hardware — open-source ESP32 implementation &amp; open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）</description>
+  </item>
+  <item>
     <title>k2-fsa / sherpa-onnx</title>
     <link>https://github.com/k2-fsa/sherpa-onnx</link>
     <description>Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages</description>
   </item>
   <item>
-    <title>telegramdesktop / tdesktop</title>
-    <link>https://github.com/telegramdesktop/tdesktop</link>
-    <description>Telegram Desktop messaging app</description>
+    <title>microsoft / onnxruntime</title>
+    <link>https://github.com/microsoft/onnxruntime</link>
+    <description>ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator</description>
+  </item>
+  <item>
+    <title>bpx03 / QEngine</title>
+    <link>https://github.com/bpx03/QEngine</link>
+    <description>Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.</description>
+  </item>
+  <item>
+    <title>ItsJokerZz / nexHEN</title>
+    <link>https://github.com/ItsJokerZz/nexHEN</link>
+    <description>A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.</description>
+  </item>
+  <item>
+    <title>elalish / manifold</title>
+    <link>https://github.com/elalish/manifold</link>
+    <description>Geometry library for topological robustness</description>
+  </item>
+  <item>
+    <title>godotengine / godot</title>
+    <link>https://github.com/godotengine/godot</link>
+    <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
   </item>
 </channel>
 </rss>

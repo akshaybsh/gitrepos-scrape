@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 30 Dec 2026 08:51:51 GMT",
+  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
   "items": [
     {
       "title": "apache / apisix",
@@ -10,9 +10,9 @@
       "description": "The Cloud-Native API Gateway and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 17493,
+      "stars": 17499,
       "forks": 3057,
-      "added_stars": "27 stars this week"
+      "added_stars": "32 stars this week"
     },
     {
       "title": "koreader / koreader",
@@ -20,9 +20,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 32169,
-      "forks": 2151,
-      "added_stars": "198 stars this week"
+      "stars": 32190,
+      "forks": 2156,
+      "added_stars": "193 stars this week"
     },
     {
       "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
@@ -30,9 +30,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2477,
-      "forks": 725,
-      "added_stars": "72 stars this week"
+      "stars": 2484,
+      "forks": 729,
+      "added_stars": "78 stars this week"
     },
     {
       "title": "Kong / kong",
@@ -40,9 +40,9 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 44580,
-      "forks": 5264,
-      "added_stars": "57 stars this week"
+      "stars": 44589,
+      "forks": 5266,
+      "added_stars": "61 stars this week"
     },
     {
       "title": "xmake-io / xmake",
@@ -50,19 +50,9 @@
       "description": "🔥 A cross-platform build utility based on Lua",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 12419,
-      "forks": 978,
-      "added_stars": "42 stars this week"
-    },
-    {
-      "title": "tarantool / tarantool",
-      "url": "https://github.com/tarantool/tarantool",
-      "description": "Get your data in RAM. Get compute close to data. Enjoy the performance.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 3693,
-      "forks": 454,
-      "added_stars": "2 stars this week"
+      "stars": 12424,
+      "forks": 981,
+      "added_stars": "41 stars this week"
     },
     {
       "title": "nvim-treesitter / nvim-treesitter",
@@ -70,9 +60,9 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 14732,
+      "stars": 14738,
       "forks": 1460,
-      "added_stars": "41 stars this week"
+      "added_stars": "34 stars this week"
     },
     {
       "title": "folke / lazy.nvim",
@@ -80,9 +70,69 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 21940,
+      "stars": 21946,
       "forks": 683,
-      "added_stars": "55 stars this week"
+      "added_stars": "56 stars this week"
+    },
+    {
+      "title": "Flowseal / zapret-discord-youtube",
+      "url": "https://github.com/Flowseal/zapret-discord-youtube",
+      "description": "",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 38519,
+      "forks": 2822,
+      "added_stars": "356 stars this week"
+    },
+    {
+      "title": "LazyVim / LazyVim",
+      "url": "https://github.com/LazyVim/LazyVim",
+      "description": "Neovim config for the lazy",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 28126,
+      "forks": 1839,
+      "added_stars": "76 stars this week"
+    },
+    {
+      "title": "tarantool / tarantool",
+      "url": "https://github.com/tarantool/tarantool",
+      "description": "Get your data in RAM. Get compute close to data. Enjoy the performance.",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 3694,
+      "forks": 454,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "RLS-Modding / rls_career_overhaul",
+      "url": "https://github.com/RLS-Modding/rls_career_overhaul",
+      "description": "A Career Overhaul mod for BeamNG.drive! Enhances various aspects of the game, including freeroam events, police interactions, the economy, deliveries, insurance, garage space, and dealerships. Dive into a more immersive and challenging career mode enriched with new features and improvements.",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 319,
+      "forks": 41,
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "rittermod / FS25_RealisticLivestockRM",
+      "url": "https://github.com/rittermod/FS25_RealisticLivestockRM",
+      "description": "FS25_RealisticLivestock - Ritter version",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 257,
+      "forks": 25,
+      "added_stars": "6 stars this week"
+    },
+    {
+      "title": "id577 / FS25_AdvancedDamageSystem",
+      "url": "https://github.com/id577/FS25_AdvancedDamageSystem",
+      "description": "Advanced Damage System mod for Farming Simulator 25",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 395,
+      "forks": 40,
+      "added_stars": "17 stars this week"
     },
     {
       "title": "folke / snacks.nvim",
@@ -90,9 +140,19 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 8290,
-      "forks": 549,
-      "added_stars": "8 stars this week"
+      "stars": 8291,
+      "forks": 550,
+      "added_stars": "9 stars this week"
+    },
+    {
+      "title": "ntop / ntopng",
+      "url": "https://github.com/ntop/ntopng",
+      "description": "Web-based Traffic and Cybersecurity Network Traffic Monitoring",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 8445,
+      "forks": 787,
+      "added_stars": "19 stars this week"
     },
     {
       "title": "folke / lazydev.nvim",
@@ -102,7 +162,7 @@
       "languageColor": "#000080",
       "stars": 1592,
       "forks": 50,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "nvim-treesitter / nvim-treesitter-textobjects",
@@ -111,18 +171,8 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": 2832,
-      "forks": 273,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "Flowseal / zapret-discord-youtube",
-      "url": "https://github.com/Flowseal/zapret-discord-youtube",
-      "description": "",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 38479,
-      "forks": 2819,
-      "added_stars": "356 stars this week"
+      "forks": 274,
+      "added_stars": "1 star this week"
     },
     {
       "title": "MagicDuck / grug-far.nvim",
@@ -132,27 +182,7 @@
       "languageColor": "#000080",
       "stars": 2042,
       "forks": 61,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "saecki / crates.nvim",
-      "url": "https://github.com/saecki/crates.nvim",
-      "description": "A neovim plugin that helps managing crates.io dependencies",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 1137,
-      "forks": 45,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "catppuccin / nvim",
-      "url": "https://github.com/catppuccin/nvim",
-      "description": "🍨 Soothing pastel theme for Neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 7693,
-      "forks": 342,
-      "added_stars": "6 stars this week"
+      "added_stars": "4 stars this week"
     },
     {
       "title": "MunifTanjim / nui.nvim",
@@ -165,64 +195,24 @@
       "added_stars": "3 stars this week"
     },
     {
+      "title": "saecki / crates.nvim",
+      "url": "https://github.com/saecki/crates.nvim",
+      "description": "A neovim plugin that helps managing crates.io dependencies",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 1137,
+      "forks": 45,
+      "added_stars": "3 stars this week"
+    },
+    {
       "title": "dchinmay2 / clangd_extensions.nvim",
       "url": "https://github.com/dchinmay2/clangd_extensions.nvim",
       "description": "Clangd's off-spec features for neovim's LSP client. Use https://sr.ht/~chinmay/clangd_extensions.nvim instead",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 586,
+      "stars": 585,
       "forks": 19,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "beyond-all-reason / Beyond-All-Reason",
-      "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
-      "description": "Main game repository for Beyond All Reason.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 4399,
-      "forks": 726,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "id577 / FS25_AdvancedDamageSystem",
-      "url": "https://github.com/id577/FS25_AdvancedDamageSystem",
-      "description": "Advanced Damage System mod for Farming Simulator 25",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 392,
-      "forks": 40,
-      "added_stars": "13 stars this week"
-    },
-    {
-      "title": "rittermod / FS25_RealisticLivestockRM",
-      "url": "https://github.com/rittermod/FS25_RealisticLivestockRM",
-      "description": "FS25_RealisticLivestock - Ritter version",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 255,
-      "forks": 25,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "LuaLS / lua-language-server",
-      "url": "https://github.com/LuaLS/lua-language-server",
-      "description": "A language server that offers Lua language support - programmed in Lua",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 4448,
-      "forks": 467,
-      "added_stars": "13 stars this week"
-    },
-    {
-      "title": "nvim-neo-tree / neo-tree.nvim",
-      "url": "https://github.com/nvim-neo-tree/neo-tree.nvim",
-      "description": "Neovim plugin to manage the file system and other tree like structures.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 5679,
-      "forks": 329,
-      "added_stars": "4 stars this week"
     }
   ]
 }
