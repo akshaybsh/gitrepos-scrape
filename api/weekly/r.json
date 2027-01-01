@@ -2,8 +2,18 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
+    {
+      "title": "Rdatatable / data.table",
+      "url": "https://github.com/Rdatatable/data.table",
+      "description": "R's data.table package extends data.frame:",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 3933,
+      "forks": 1072,
+      "added_stars": "1 star this week"
+    },
     {
       "title": "plotly / plotly.R",
       "url": "https://github.com/plotly/plotly.R",
@@ -12,16 +22,6 @@
       "languageColor": "#198CE7",
       "stars": 2682,
       "forks": 642,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "Rdatatable / data.table",
-      "url": "https://github.com/Rdatatable/data.table",
-      "description": "R's data.table package extends data.frame:",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 3932,
-      "forks": 1072,
       "added_stars": "0 stars this week"
     },
     {
@@ -35,14 +35,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "PecanProject / pecan",
-      "url": "https://github.com/PecanProject/pecan",
-      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
+      "title": "nmfs-ost / stockplotr",
+      "url": "https://github.com/nmfs-ost/stockplotr",
+      "description": "R package that contains general tables and figures such as standard objects in an assessment report, and other important visualizations to interpret results of stock assessment models.",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 260,
-      "forks": 359,
-      "added_stars": "1 star this week"
+      "stars": 24,
+      "forks": 11,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "benjjneb / dada2",
@@ -60,9 +60,19 @@
       "description": "Easy interactive web applications with R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 5710,
-      "forks": 1894,
+      "stars": 5709,
+      "forks": 1893,
       "added_stars": "3 stars this week"
+    },
+    {
+      "title": "PecanProject / pecan",
+      "url": "https://github.com/PecanProject/pecan",
+      "description": "The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 260,
+      "forks": 360,
+      "added_stars": "1 star this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
     {
       "title": "open-telemetry / opentelemetry-proto",
@@ -12,26 +12,6 @@
       "languageColor": "#427819",
       "stars": 840,
       "forks": 332,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ROCKNIX / distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1721,
-      "forks": 454,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "qmk / qmk_userspace",
-      "url": "https://github.com/qmk/qmk_userspace",
-      "description": "Userspace for the open-source QMK keyboard firmware.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 197,
-      "forks": 2883,
       "added_stars": "0 stars today"
     },
     {
@@ -45,14 +25,54 @@
       "added_stars": "0 stars today"
     },
     {
+      "title": "deepseek-ai / DeepSeek-LLM",
+      "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+      "description": "DeepSeek LLM: Let there be answers",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 7285,
+      "forks": 1151,
+      "added_stars": "0 stars today"
+    },
+    {
       "title": "PartialVolume / shredos.x86_64",
       "url": "https://github.com/PartialVolume/shredos.x86_64",
       "description": "Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 3340,
+      "stars": 3341,
       "forks": 152,
-      "added_stars": "5 stars today"
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "ROCKNIX / distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1723,
+      "forks": 456,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "golang-standards / project-layout",
+      "url": "https://github.com/golang-standards/project-layout",
+      "description": "Standard Go Project Layout",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 56766,
+      "forks": 5394,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4699,
+      "forks": 4095,
+      "added_stars": "1 star today"
     },
     {
       "title": "adriannovegil / awesome-observability",
@@ -61,27 +81,17 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": 757,
-      "forks": 335,
+      "forks": 340,
       "added_stars": "0 stars today"
     },
     {
-      "title": "awesome-selfhosted / awesome-selfhosted-data",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "description": "machine-readable data for https://awesome-selfhosted.net",
+      "title": "open-telemetry / opentelemetry-specification",
+      "url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "description": "Specifications for OpenTelemetry",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1300,
-      "forks": 1638,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "openwrt / packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 4698,
-      "forks": 4094,
+      "stars": 4419,
+      "forks": 1018,
       "added_stars": "0 stars today"
     },
     {
@@ -90,38 +100,8 @@
       "description": "Utility functions for dbt projects.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1852,
+      "stars": 1851,
       "forks": 656,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "golang-standards / project-layout",
-      "url": "https://github.com/golang-standards/project-layout",
-      "description": "Standard Go Project Layout",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 56764,
-      "forks": 5396,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "shaaravraghu / ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 290,
-      "forks": 26,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "ashishb / android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 9948,
-      "forks": 1615,
       "added_stars": "1 star today"
     }
   ]

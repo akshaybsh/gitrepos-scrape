@@ -4,7 +4,7 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 31 Dec 2026 08:52:36 GMT</pubDate>
+  <pubDate>Fri, 01 Jan 2027 09:06:15 GMT</pubDate>
   <item>
     <title>jesdga95 / basalt</title>
     <link>https://github.com/jesdga95/basalt</link>
@@ -21,19 +21,19 @@
     <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
   </item>
   <item>
+    <title>Niko1221 / Strata</title>
+    <link>https://github.com/Niko1221/Strata</link>
+    <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+  </item>
+  <item>
     <title>incoai / splash</title>
     <link>https://github.com/incoai/splash</link>
     <description>A local inference engine for Apple silicon, built around the model.</description>
   </item>
   <item>
-    <title>zeux / meshoptimizer</title>
-    <link>https://github.com/zeux/meshoptimizer</link>
-    <description>Mesh optimization library that makes meshes smaller and faster to render</description>
-  </item>
-  <item>
-    <title>Niko1221 / Strata</title>
-    <link>https://github.com/Niko1221/Strata</link>
-    <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+    <title>google / or-tools</title>
+    <link>https://github.com/google/or-tools</link>
+    <description>Google&#x27;s Operations Research tools:</description>
   </item>
   <item>
     <title>ClickHouse / ClickHouse</title>
@@ -51,14 +51,14 @@
     <description>A free and strong UCI chess engine</description>
   </item>
   <item>
+    <title>deepseek-ai / 3FS</title>
+    <link>https://github.com/deepseek-ai/3FS</link>
+    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+  </item>
+  <item>
     <title>ggml-org / llama.cpp</title>
     <link>https://github.com/ggml-org/llama.cpp</link>
     <description>LLM inference in C/C++</description>
-  </item>
-  <item>
-    <title>google / or-tools</title>
-    <link>https://github.com/google/or-tools</link>
-    <description>Google&#x27;s Operations Research tools:</description>
   </item>
   <item>
     <title>0xShug0 / audio.cpp</title>
@@ -66,14 +66,19 @@
     <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
   </item>
   <item>
+    <title>SunshineStream / Sunshine</title>
+    <link>https://github.com/SunshineStream/Sunshine</link>
+    <description>Self-hosted game stream host for Moonlight.</description>
+  </item>
+  <item>
+    <title>zeux / meshoptimizer</title>
+    <link>https://github.com/zeux/meshoptimizer</link>
+    <description>Mesh optimization library that makes meshes smaller and faster to render</description>
+  </item>
+  <item>
     <title>telegramdesktop / tdesktop</title>
     <link>https://github.com/telegramdesktop/tdesktop</link>
     <description>Telegram Desktop messaging app</description>
-  </item>
-  <item>
-    <title>kunkundi / crossdesk</title>
-    <link>https://github.com/kunkundi/crossdesk</link>
-    <description>A lightweight, cross-platform remote desktop software with support for Web Client access</description>
   </item>
   <item>
     <title>godotengine / godot</title>
@@ -81,19 +86,9 @@
     <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
   </item>
   <item>
-    <title>throneproj / Throne</title>
-    <link>https://github.com/throneproj/Throne</link>
-    <description>Cross-platform GUI proxy utility (Empowered by sing-box)</description>
-  </item>
-  <item>
-    <title>SunshineStream / Sunshine</title>
-    <link>https://github.com/SunshineStream/Sunshine</link>
-    <description>Self-hosted game stream host for Moonlight.</description>
-  </item>
-  <item>
-    <title>TokisanGames / Terrain3D</title>
-    <link>https://github.com/TokisanGames/Terrain3D</link>
-    <description>A high performance, editable terrain system for Godot 4.</description>
+    <title>kunkundi / crossdesk</title>
+    <link>https://github.com/kunkundi/crossdesk</link>
+    <description>A lightweight, cross-platform remote desktop software with support for Web Client access</description>
   </item>
   <item>
     <title>hrydgard / ppsspp</title>
@@ -101,9 +96,14 @@
     <description>A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.</description>
   </item>
   <item>
-    <title>qbittorrent / qBittorrent</title>
-    <link>https://github.com/qbittorrent/qBittorrent</link>
-    <description>qBittorrent BitTorrent client</description>
+    <title>TokisanGames / Terrain3D</title>
+    <link>https://github.com/TokisanGames/Terrain3D</link>
+    <description>A high performance, editable terrain system for Godot 4.</description>
+  </item>
+  <item>
+    <title>throneproj / Throne</title>
+    <link>https://github.com/throneproj/Throne</link>
+    <description>Cross-platform GUI proxy utility (Empowered by sing-box)</description>
   </item>
 </channel>
 </rss>

@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
     {
       "title": "googleapis / googleapis",
@@ -10,18 +10,18 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8885,
+      "stars": 8886,
       "forks": 2641,
-      "added_stars": "2 stars today"
+      "added_stars": "1 star today"
     },
     {
-      "title": "tilt-dev / tilt-extensions",
-      "url": "https://github.com/tilt-dev/tilt-extensions",
-      "description": "Extensions for Tilt",
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 245,
-      "forks": 196,
+      "stars": 74,
+      "forks": 191,
       "added_stars": "0 stars today"
     },
     {
@@ -45,14 +45,34 @@
       "added_stars": "0 stars today"
     },
     {
+      "title": "tilt-dev / tilt-extensions",
+      "url": "https://github.com/tilt-dev/tilt-extensions",
+      "description": "Extensions for Tilt",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 245,
+      "forks": 196,
+      "added_stars": "0 stars today"
+    },
+    {
       "title": "bazelbuild / bazel-central-registry",
       "url": "https://github.com/bazelbuild/bazel-central-registry",
       "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 407,
-      "forks": 1029,
+      "forks": 1030,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "GoogleContainerTools / distroless",
+      "url": "https://github.com/GoogleContainerTools/distroless",
+      "description": "🥑 Language focused docker images, minus the operating system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 23389,
+      "forks": 1452,
+      "added_stars": "3 stars today"
     }
   ]
 }

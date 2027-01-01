@@ -2,7 +2,7 @@
   "title": "GitHub Mustache Languages Daily Trending",
   "description": "Daily Trending of Mustache Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "argoproj / argo-helm",
@@ -13,6 +13,16 @@
       "stars": 2412,
       "forks": 2151,
       "added_stars": "16 stars this month"
+    },
+    {
+      "title": "prometheus-community / helm-charts",
+      "url": "https://github.com/prometheus-community/helm-charts",
+      "description": "Prometheus community Helm charts",
+      "language": "Mustache",
+      "languageColor": "#724b3b",
+      "stars": 6255,
+      "forks": 5430,
+      "added_stars": "25 stars this month"
     },
     {
       "title": "amzn / selling-partner-api-models",
@@ -35,24 +45,14 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "prometheus-community / helm-charts",
-      "url": "https://github.com/prometheus-community/helm-charts",
-      "description": "Prometheus community Helm charts",
-      "language": "Mustache",
-      "languageColor": "#724b3b",
-      "stars": 6255,
-      "forks": 5430,
-      "added_stars": "26 stars this month"
-    },
-    {
       "title": "goharbor / harbor-helm",
       "url": "https://github.com/goharbor/harbor-helm",
       "description": "The helm chart to deploy Harbor",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": 1545,
+      "stars": 1544,
       "forks": 884,
-      "added_stars": "6 stars this month"
+      "added_stars": "7 stars this month"
     }
   ]
 }

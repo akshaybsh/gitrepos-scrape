@@ -2,8 +2,18 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
+    {
+      "title": "aws / aws-lc",
+      "url": "https://github.com/aws/aws-lc",
+      "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 933,
+      "forks": 271,
+      "added_stars": "12 stars today"
+    },
     {
       "title": "ROCm / rocm-libraries",
       "url": "https://github.com/ROCm/rocm-libraries",
@@ -11,67 +21,27 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 505,
-      "forks": 528,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "apple / swift-crypto",
-      "url": "https://github.com/apple/swift-crypto",
-      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 1755,
-      "forks": 260,
+      "forks": 530,
       "added_stars": "0 stars today"
     },
     {
-      "title": "aws / aws-lc",
-      "url": "https://github.com/aws/aws-lc",
-      "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
+      "title": "Multicorewareinc / x265",
+      "url": "https://github.com/Multicorewareinc/x265",
+      "description": "Open Source H.265 / HEVC video encoder",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 928,
-      "forks": 268,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "riscv / riscv-arch-test",
-      "url": "https://github.com/riscv/riscv-arch-test",
-      "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 832,
-      "forks": 406,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "apache / arrow-go",
-      "url": "https://github.com/apache/arrow-go",
-      "description": "Official Go implementation of Apache Arrow",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 434,
-      "forks": 231,
+      "stars": 86,
+      "forks": 67,
       "added_stars": "0 stars today"
     },
     {
-      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "title": "riscv-software-src / riscv-tests",
+      "url": "https://github.com/riscv-software-src/riscv-tests",
+      "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 3892,
-      "forks": 145,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "hiteshchoudhary / open-source-contribution",
-      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
-      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 552,
-      "forks": 1776,
+      "stars": 1283,
+      "forks": 578,
       "added_stars": "0 stars today"
     },
     {
@@ -80,9 +50,9 @@
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 774,
-      "forks": 176,
-      "added_stars": "0 stars today"
+      "stars": 775,
+      "forks": 178,
+      "added_stars": "1 star today"
     },
     {
       "title": "vxunderground / MalwareSourceCode",
@@ -90,29 +60,19 @@
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 19031,
+      "stars": 19032,
       "forks": 2105,
-      "added_stars": "2 stars today"
+      "added_stars": "3 stars today"
     },
     {
-      "title": "chrislgarry / Apollo-11",
-      "url": "https://github.com/chrislgarry/Apollo-11",
-      "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
+      "title": "apple / swift-crypto",
+      "url": "https://github.com/apple/swift-crypto",
+      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 77796,
-      "forks": 8362,
-      "added_stars": "16 stars today"
-    },
-    {
-      "title": "ebitengine / purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 4226,
-      "forks": 151,
-      "added_stars": "2 stars today"
+      "stars": 1756,
+      "forks": 261,
+      "added_stars": "1 star today"
     },
     {
       "title": "joaorb64 / smashremix-plus-extra",
@@ -120,9 +80,29 @@
       "description": "Modding engine for Smash Remix",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 155,
-      "forks": 21,
+      "stars": 156,
+      "forks": 22,
       "added_stars": "1 star today"
+    },
+    {
+      "title": "ebitengine / purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 4227,
+      "forks": 151,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "chrislgarry / Apollo-11",
+      "url": "https://github.com/chrislgarry/Apollo-11",
+      "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 77810,
+      "forks": 8361,
+      "added_stars": "16 stars today"
     },
     {
       "title": "briansmith / ring",
@@ -130,9 +110,49 @@
       "description": "An experiment.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 4219,
+      "stars": 4218,
       "forks": 826,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "apache / arrow-go",
+      "url": "https://github.com/apache/arrow-go",
+      "description": "Official Go implementation of Apache Arrow",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 434,
+      "forks": 235,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "BLAKE3-team / BLAKE3",
+      "url": "https://github.com/BLAKE3-team/BLAKE3",
+      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 6601,
+      "forks": 512,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "cemu-project / cemu_graphic_packs",
+      "url": "https://github.com/cemu-project/cemu_graphic_packs",
+      "description": "Community Graphic Packs for Cemu",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 1488,
+      "forks": 605,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "JSsixtyfour / smashremix",
+      "url": "https://github.com/JSsixtyfour/smashremix",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 981,
+      "forks": 84,
+      "added_stars": "1 star today"
     }
   ]
 }

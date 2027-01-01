@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "apache / spark",
@@ -11,8 +11,8 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 44880,
-      "forks": 29592,
-      "added_stars": "330 stars this month"
+      "forks": 29595,
+      "added_stars": "320 stars this month"
     },
     {
       "title": "lichess-org / lila",
@@ -20,9 +20,9 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 19244,
-      "forks": 2891,
-      "added_stars": "222 stars this month"
+      "stars": 19251,
+      "forks": 2894,
+      "added_stars": "218 stars this month"
     },
     {
       "title": "OpenXiangShan / XiangShan",
@@ -32,7 +32,7 @@
       "languageColor": "#c22d40",
       "stars": 7505,
       "forks": 1024,
-      "added_stars": "69 stars this month"
+      "added_stars": "70 stars this month"
     },
     {
       "title": "apache / gluten",
@@ -41,7 +41,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 1649,
-      "forks": 706,
+      "forks": 707,
       "added_stars": "19 stars this month"
     },
     {
@@ -51,7 +51,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 4166,
-      "forks": 740,
+      "forks": 741,
       "added_stars": "10 stars this month"
     },
     {
@@ -61,8 +61,8 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 302,
-      "forks": 205,
-      "added_stars": "22 stars this month"
+      "forks": 206,
+      "added_stars": "21 stars this month"
     },
     {
       "title": "scala-native / scala-native",
@@ -72,7 +72,7 @@
       "languageColor": "#c22d40",
       "stars": 4728,
       "forks": 413,
-      "added_stars": "20 stars this month"
+      "added_stars": "19 stars this month"
     },
     {
       "title": "apache / incubator-s2graph",
@@ -85,14 +85,14 @@
       "added_stars": "0 stars this month"
     },
     {
-      "title": "delta-io / delta",
-      "url": "https://github.com/delta-io/delta",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "title": "zio / zio",
+      "url": "https://github.com/zio/zio",
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 9117,
-      "forks": 2254,
-      "added_stars": "39 stars this month"
+      "stars": 4455,
+      "forks": 1608,
+      "added_stars": "19 stars this month"
     },
     {
       "title": "apache / kyuubi",
@@ -101,28 +101,18 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 2388,
-      "forks": 1064,
+      "forks": 1065,
+      "added_stars": "7 stars this month"
+    },
+    {
+      "title": "apache / openwhisk",
+      "url": "https://github.com/apache/openwhisk",
+      "description": "Apache OpenWhisk is an open source serverless cloud platform",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 6810,
+      "forks": 1179,
       "added_stars": "9 stars this month"
-    },
-    {
-      "title": "zio / zio",
-      "url": "https://github.com/zio/zio",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 4451,
-      "forks": 1608,
-      "added_stars": "15 stars this month"
-    },
-    {
-      "title": "TheHive-Project / TheHive",
-      "url": "https://github.com/TheHive-Project/TheHive",
-      "description": "TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 3953,
-      "forks": 717,
-      "added_stars": "5 stars this month"
     },
     {
       "title": "apache / carbondata",
@@ -135,6 +125,16 @@
       "added_stars": "3 stars this month"
     },
     {
+      "title": "TheHive-Project / TheHive",
+      "url": "https://github.com/TheHive-Project/TheHive",
+      "description": "TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 3953,
+      "forks": 716,
+      "added_stars": "5 stars this month"
+    },
+    {
       "title": "lampepfl / atc",
       "url": "https://github.com/lampepfl/atc",
       "description": "A Safe Agent With Tracked Capabilities",
@@ -143,36 +143,6 @@
       "stars": 68,
       "forks": 11,
       "added_stars": "26 stars this month"
-    },
-    {
-      "title": "joernio / joern",
-      "url": "https://github.com/joernio/joern",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 3743,
-      "forks": 487,
-      "added_stars": "76 stars this month"
-    },
-    {
-      "title": "apache / openwhisk",
-      "url": "https://github.com/apache/openwhisk",
-      "description": "Apache OpenWhisk is an open source serverless cloud platform",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 6810,
-      "forks": 1180,
-      "added_stars": "9 stars this month"
-    },
-    {
-      "title": "twitter / the-algorithm",
-      "url": "https://github.com/twitter/the-algorithm",
-      "description": "Source code for the X Recommendation Algorithm",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 74162,
-      "forks": 13191,
-      "added_stars": "146 stars this month"
     },
     {
       "title": "NVIDIA / cudf-spark",
@@ -185,14 +155,44 @@
       "added_stars": "6 stars this month"
     },
     {
-      "title": "ucb-bar / gemmini",
-      "url": "https://github.com/ucb-bar/gemmini",
-      "description": "Berkeley's Spatial Array Generator",
+      "title": "twitter / the-algorithm",
+      "url": "https://github.com/twitter/the-algorithm",
+      "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 1664,
-      "forks": 321,
-      "added_stars": "64 stars this month"
+      "stars": 74163,
+      "forks": 13191,
+      "added_stars": "143 stars this month"
+    },
+    {
+      "title": "delta-io / delta",
+      "url": "https://github.com/delta-io/delta",
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 9117,
+      "forks": 2256,
+      "added_stars": "39 stars this month"
+    },
+    {
+      "title": "joernio / joern",
+      "url": "https://github.com/joernio/joern",
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 3743,
+      "forks": 489,
+      "added_stars": "71 stars this month"
+    },
+    {
+      "title": "canton-network / splice",
+      "url": "https://github.com/canton-network/splice",
+      "description": "Splice repository",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 128,
+      "forks": 141,
+      "added_stars": "4 stars this month"
     },
     {
       "title": "chipsalliance / chisel",
@@ -201,7 +201,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 4867,
-      "forks": 674,
+      "forks": 675,
       "added_stars": "25 stars this month"
     },
     {
@@ -210,9 +210,19 @@
       "description": "Modern Load Testing as Code",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 6980,
+      "stars": 6983,
       "forks": 1209,
-      "added_stars": "16 stars this month"
+      "added_stars": "17 stars this month"
+    },
+    {
+      "title": "ucb-bar / gemmini",
+      "url": "https://github.com/ucb-bar/gemmini",
+      "description": "Berkeley's Spatial Array Generator",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 1665,
+      "forks": 321,
+      "added_stars": "64 stars this month"
     },
     {
       "title": "apache / texera",
@@ -222,7 +232,7 @@
       "languageColor": "#c22d40",
       "stars": 347,
       "forks": 206,
-      "added_stars": "3 stars this month"
+      "added_stars": "5 stars this month"
     },
     {
       "title": "orbeon / orbeon-forms",
@@ -233,16 +243,6 @@
       "stars": 543,
       "forks": 213,
       "added_stars": "1 star this month"
-    },
-    {
-      "title": "ucb-bar / chipyard",
-      "url": "https://github.com/ucb-bar/chipyard",
-      "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 2520,
-      "forks": 965,
-      "added_stars": "52 stars this month"
     }
   ]
 }

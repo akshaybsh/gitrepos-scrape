@@ -2,87 +2,57 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
     {
-      "title": "curl / curl",
-      "url": "https://github.com/curl/curl",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "title": "FreeRTOS / FreeRTOS-Kernel",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel",
+      "description": "FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 43948,
-      "forks": 7628,
-      "added_stars": "21 stars today"
+      "stars": 4770,
+      "forks": 1688,
+      "added_stars": "1 star today"
     },
     {
-      "title": "FreeRDP / FreeRDP",
-      "url": "https://github.com/FreeRDP/FreeRDP",
-      "description": "FreeRDP is a free remote desktop protocol library and clients",
+      "title": "valkey-io / valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 14230,
-      "forks": 15660,
-      "added_stars": "4 stars today"
+      "stars": 28211,
+      "forks": 1657,
+      "added_stars": "15 stars today"
     },
     {
-      "title": "nothings / stb",
-      "url": "https://github.com/nothings/stb",
-      "description": "stb single-file public domain libraries for C/C++",
+      "title": "armory3d / armory",
+      "url": "https://github.com/armory3d/armory",
+      "description": "3D Graphics Creation Tools",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 35324,
-      "forks": 8135,
-      "added_stars": "11 stars today"
+      "stars": 5676,
+      "forks": 700,
+      "added_stars": "12 stars today"
     },
     {
-      "title": "Zagitta / gpu-unlock",
-      "url": "https://github.com/Zagitta/gpu-unlock",
-      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "title": "obsproject / obs-studio",
+      "url": "https://github.com/obsproject/obs-studio",
+      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 25372,
-      "forks": 2592,
-      "added_stars": "79 stars today"
+      "stars": 82092,
+      "forks": 11790,
+      "added_stars": "82 stars today"
     },
     {
-      "title": "matz / spinel",
-      "url": "https://github.com/matz/spinel",
-      "description": "Ruby AOT compiler",
+      "title": "opa334 / Dopamine",
+      "url": "https://github.com/opa334/Dopamine",
+      "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 2435,
-      "forks": 203,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "zephyrproject-rtos / zephyr",
-      "url": "https://github.com/zephyrproject-rtos/zephyr",
-      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 17464,
-      "forks": 10881,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "apache / nuttx",
-      "url": "https://github.com/apache/nuttx",
-      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 4195,
-      "forks": 1869,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "pjsip / pjproject",
-      "url": "https://github.com/pjsip/pjproject",
-      "description": "PJSIP project",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2730,
-      "forks": 1044,
-      "added_stars": "3 stars today"
+      "stars": 7856,
+      "forks": 6667,
+      "added_stars": "33 stars today"
     },
     {
       "title": "FRRouting / frr",
@@ -90,19 +60,49 @@
       "description": "The FRRouting Protocol Suite",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4445,
-      "forks": 1750,
-      "added_stars": "1 star today"
+      "stars": 4447,
+      "forks": 1755,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "vladelaina / BongoCat",
-      "url": "https://github.com/vladelaina/BongoCat",
-      "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
+      "title": "tmux / tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4486,
-      "forks": 136,
-      "added_stars": "22 stars today"
+      "stars": 51163,
+      "forks": 3142,
+      "added_stars": "28 stars today"
+    },
+    {
+      "title": "redis / redis",
+      "url": "https://github.com/redis/redis",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 78247,
+      "forks": 25014,
+      "added_stars": "31 stars today"
+    },
+    {
+      "title": "madler / zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 7483,
+      "forks": 2974,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "Genymobile / scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 159865,
+      "forks": 14622,
+      "added_stars": "142 stars today"
     }
   ]
 }

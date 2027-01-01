@@ -2,8 +2,18 @@
   "title": "GitHub Astro Languages Daily Trending",
   "description": "Daily Trending of Astro Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
+    {
+      "title": "ColorlibHQ / AdminLTE",
+      "url": "https://github.com/ColorlibHQ/AdminLTE",
+      "description": "AdminLTE - Free admin dashboard template based on Bootstrap 5",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 45722,
+      "forks": 18039,
+      "added_stars": "16 stars this week"
+    },
     {
       "title": "tortuvshin / open-apps",
       "url": "https://github.com/tortuvshin/open-apps",
@@ -11,8 +21,8 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": 4535,
-      "forks": 951,
-      "added_stars": "10 stars this week"
+      "forks": 953,
+      "added_stars": "8 stars this week"
     },
     {
       "title": "hilmanski / freeStuffDev",
@@ -20,9 +30,9 @@
       "description": "Complete list of free stuff for developer",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": 1987,
-      "forks": 1466,
-      "added_stars": "0 stars this week"
+      "stars": 1988,
+      "forks": 1471,
+      "added_stars": "1 star this week"
     },
     {
       "title": "RiccardoBiosas / awesome-MLSecOps",
@@ -31,8 +41,38 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": 505,
-      "forks": 170,
+      "forks": 172,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "getprobo / awesome-compliance",
+      "url": "https://github.com/getprobo/awesome-compliance",
+      "description": "A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 126,
+      "forks": 111,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "Agenta-AI / awesome-ai-agent-platforms",
+      "url": "https://github.com/Agenta-AI/awesome-ai-agent-platforms",
+      "description": "A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 194,
+      "forks": 92,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "Rvelamen / Awesome-AI-Tools",
+      "url": "https://github.com/Rvelamen/Awesome-AI-Tools",
+      "description": "🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 26,
+      "forks": 227,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "aliammari1 / awesome-ai-tools",
@@ -45,64 +85,14 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "Agenta-AI / awesome-ai-agent-platforms",
-      "url": "https://github.com/Agenta-AI/awesome-ai-agent-platforms",
-      "description": "A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 194,
-      "forks": 90,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "elie222 / botdirectory.ai",
-      "url": "https://github.com/elie222/botdirectory.ai",
-      "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 399,
-      "forks": 160,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "Rvelamen / Awesome-AI-Tools",
-      "url": "https://github.com/Rvelamen/Awesome-AI-Tools",
-      "description": "🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 26,
-      "forks": 229,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "getprobo / awesome-compliance",
-      "url": "https://github.com/getprobo/awesome-compliance",
-      "description": "A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 125,
-      "forks": 108,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "flick9000 / winscript",
-      "url": "https://github.com/flick9000/winscript",
-      "description": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 3199,
-      "forks": 197,
-      "added_stars": "36 stars this week"
-    },
-    {
       "title": "arthelokyo / astrowind",
       "url": "https://github.com/arthelokyo/astrowind",
       "description": "⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": 6228,
-      "forks": 1724,
-      "added_stars": "15 stars this week"
+      "stars": 6229,
+      "forks": 1725,
+      "added_stars": "16 stars this week"
     },
     {
       "title": "saicaca / fuwari",
@@ -110,9 +100,29 @@
       "description": "✨A static blog template built with Astro.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": 5238,
-      "forks": 1269,
+      "stars": 5237,
+      "forks": 1270,
       "added_stars": "16 stars this week"
+    },
+    {
+      "title": "flick9000 / winscript",
+      "url": "https://github.com/flick9000/winscript",
+      "description": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 3202,
+      "forks": 197,
+      "added_stars": "32 stars this week"
+    },
+    {
+      "title": "elie222 / botdirectory.ai",
+      "url": "https://github.com/elie222/botdirectory.ai",
+      "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 401,
+      "forks": 161,
+      "added_stars": "4 stars this week"
     }
   ]
 }

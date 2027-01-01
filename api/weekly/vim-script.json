@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
     {
       "title": "vim / vim",
@@ -10,19 +10,9 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41654,
-      "forks": 6272,
-      "added_stars": "189 stars this week"
-    },
-    {
-      "title": "neovim / neovim",
-      "url": "https://github.com/neovim/neovim",
-      "description": "Vim-fork focused on extensibility and usability",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 104692,
-      "forks": 7413,
-      "added_stars": "320 stars this week"
+      "stars": 41663,
+      "forks": 6273,
+      "added_stars": "146 stars this week"
     },
     {
       "title": "mbbill / undotree",
@@ -35,6 +25,16 @@
       "added_stars": "2 stars this week"
     },
     {
+      "title": "neovim / neovim",
+      "url": "https://github.com/neovim/neovim",
+      "description": "Vim-fork focused on extensibility and usability",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 104733,
+      "forks": 7415,
+      "added_stars": "308 stars this week"
+    },
+    {
       "title": "preservim / nerdtree",
       "url": "https://github.com/preservim/nerdtree",
       "description": "A tree explorer plugin for vim.",
@@ -42,7 +42,7 @@
       "languageColor": "#199f4b",
       "stars": 20089,
       "forks": 1433,
-      "added_stars": "4 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "preservim / tagbar",
@@ -50,7 +50,7 @@
       "description": "Vim plugin that displays tags in a window, ordered by scope",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 6215,
+      "stars": 6214,
       "forks": 476,
       "added_stars": "1 star this week"
     },
@@ -60,9 +60,19 @@
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14025,
+      "stars": 14024,
       "forks": 1498,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "vim-airline / vim-airline",
+      "url": "https://github.com/vim-airline/vim-airline",
+      "description": "lean & mean status/tabline for vim that's light as air",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 17952,
+      "forks": 1101,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "junegunn / vim-plug",
@@ -71,8 +81,8 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": 35787,
-      "forks": 1927,
-      "added_stars": "8 stars this week"
+      "forks": 1926,
+      "added_stars": "7 stars this week"
     },
     {
       "title": "github / copilot.vim",
@@ -80,19 +90,19 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 11737,
-      "forks": 857,
+      "stars": 11736,
+      "forks": 859,
       "added_stars": "5 stars this week"
     },
     {
-      "title": "vim-airline / vim-airline",
-      "url": "https://github.com/vim-airline/vim-airline",
-      "description": "lean & mean status/tabline for vim that's light as air",
+      "title": "kristijanhusak / vim-dadbod-ui",
+      "url": "https://github.com/kristijanhusak/vim-dadbod-ui",
+      "description": "Simple UI for https://github.com/tpope/vim-dadbod",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 17953,
-      "forks": 1101,
-      "added_stars": "3 stars this week"
+      "stars": 2064,
+      "forks": 144,
+      "added_stars": "1 star this week"
     },
     {
       "title": "tpope / vim-commentary",
@@ -122,7 +132,7 @@
       "languageColor": "#199f4b",
       "stars": 367,
       "forks": 44,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "vim-airline / vim-airline-themes",
@@ -135,13 +145,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "kristijanhusak / vim-dadbod-ui",
-      "url": "https://github.com/kristijanhusak/vim-dadbod-ui",
-      "description": "Simple UI for https://github.com/tpope/vim-dadbod",
+      "title": "VundleVim / Vundle.vim",
+      "url": "https://github.com/VundleVim/Vundle.vim",
+      "description": "Vundle, the plug-in manager for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 2064,
-      "forks": 144,
+      "stars": 23887,
+      "forks": 2516,
       "added_stars": "1 star this week"
     },
     {
@@ -150,8 +160,28 @@
       "description": "Vim plugin for intensely nerdy commenting powers",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 4999,
+      "stars": 4998,
       "forks": 441,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "vim-test / vim-test",
+      "url": "https://github.com/vim-test/vim-test",
+      "description": "Run your tests at the speed of thought",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 3167,
+      "forks": 414,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "godlygeek / tabular",
+      "url": "https://github.com/godlygeek/tabular",
+      "description": "Vim script for text filtering and alignment",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 2651,
+      "forks": 160,
       "added_stars": "0 stars this week"
     }
   ]

@@ -2,17 +2,17 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
     {
-      "title": "elixir-lang / elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
+      "title": "phoenixframework / phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 26836,
-      "forks": 3567,
-      "added_stars": "1 star today"
+      "stars": 23244,
+      "forks": 3154,
+      "added_stars": "3 stars today"
     },
     {
       "title": "plausible / analytics",
@@ -20,19 +20,9 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30274,
-      "forks": 1993,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "elixir-lsp / elixir-ls",
-      "url": "https://github.com/elixir-lsp/elixir-ls",
-      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 1792,
-      "forks": 234,
-      "added_stars": "0 stars today"
+      "stars": 30283,
+      "forks": 1995,
+      "added_stars": "8 stars today"
     },
     {
       "title": "livebook-dev / livebook",
@@ -40,18 +30,38 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6148,
-      "forks": 557,
-      "added_stars": "7 stars today"
+      "stars": 6150,
+      "forks": 558,
+      "added_stars": "3 stars today"
     },
     {
-      "title": "phoenixframework / phoenix_live_view",
-      "url": "https://github.com/phoenixframework/phoenix_live_view",
-      "description": "Rich, real-time user experiences with server-rendered HTML",
+      "title": "carverauto / serviceradar",
+      "url": "https://github.com/carverauto/serviceradar",
+      "description": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 6844,
-      "forks": 1080,
+      "stars": 947,
+      "forks": 8,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "teslamate-org / teslamate",
+      "url": "https://github.com/teslamate-org/teslamate",
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 9481,
+      "forks": 1073,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "elixir-lang / elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 26835,
+      "forks": 3568,
       "added_stars": "1 star today"
     },
     {
@@ -60,29 +70,29 @@
       "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 7715,
+      "stars": 7716,
       "forks": 506,
       "added_stars": "1 star today"
     },
     {
-      "title": "carverauto / serviceradar",
-      "url": "https://github.com/carverauto/serviceradar",
-      "description": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
+      "title": "rrrene / credo",
+      "url": "https://github.com/rrrene/credo",
+      "description": "A static code analysis tool for the Elixir language with a focus on code consistency and teaching.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 946,
-      "forks": 8,
-      "added_stars": "1 star today"
+      "stars": 5244,
+      "forks": 470,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "elixir-lsp / elixir_sense",
-      "url": "https://github.com/elixir-lsp/elixir_sense",
-      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
+      "title": "firezone / firezone",
+      "url": "https://github.com/firezone/firezone",
+      "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 348,
-      "forks": 47,
-      "added_stars": "0 stars today"
+      "stars": 9241,
+      "forks": 471,
+      "added_stars": "5 stars today"
     },
     {
       "title": "tuist / tuist",
@@ -91,38 +101,8 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": 5900,
-      "forks": 792,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "mtrudel / bandit",
-      "url": "https://github.com/mtrudel/bandit",
-      "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 1943,
-      "forks": 140,
+      "forks": 793,
       "added_stars": "0 stars today"
-    },
-    {
-      "title": "teslamate-org / teslamate",
-      "url": "https://github.com/teslamate-org/teslamate",
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 9474,
-      "forks": 1071,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "firezone / firezone",
-      "url": "https://github.com/firezone/firezone",
-      "description": "Blazing-fast remote access",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 9239,
-      "forks": 471,
-      "added_stars": "5 stars today"
     }
   ]
 }

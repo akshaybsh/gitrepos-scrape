@@ -2,7 +2,7 @@
   "title": "GitHub D Languages Daily Trending",
   "description": "Daily Trending of D Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "dlang / phobos",
@@ -10,9 +10,19 @@
       "description": "The standard library of the D programming language",
       "language": "D",
       "languageColor": "#ba595e",
-      "stars": 1271,
-      "forks": 784,
+      "stars": 1272,
+      "forks": 786,
       "added_stars": "5 stars this month"
+    },
+    {
+      "title": "Dadoum / anisette-v3-server",
+      "url": "https://github.com/Dadoum/anisette-v3-server",
+      "description": "sidestore's anisette-v3 compatible server",
+      "language": "D",
+      "languageColor": "#ba595e",
+      "stars": 705,
+      "forks": 3085,
+      "added_stars": "48 stars this month"
     },
     {
       "title": "abraunegg / onedrive",
@@ -20,9 +30,9 @@
       "description": "OneDrive Client for Linux",
       "language": "D",
       "languageColor": "#ba595e",
-      "stars": 13125,
+      "stars": 13127,
       "forks": 919,
-      "added_stars": "96 stars this month"
+      "added_stars": "94 stars this month"
     }
   ]
 }

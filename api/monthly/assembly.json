@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "aws / aws-lc",
@@ -10,9 +10,19 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 928,
-      "forks": 268,
-      "added_stars": "52 stars this month"
+      "stars": 933,
+      "forks": 271,
+      "added_stars": "63 stars this month"
+    },
+    {
+      "title": "openhwfoundation / cva6",
+      "url": "https://github.com/openhwfoundation/cva6",
+      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 3273,
+      "forks": 1097,
+      "added_stars": "58 stars this month"
     },
     {
       "title": "apache / arrow-go",
@@ -21,18 +31,8 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 434,
-      "forks": 231,
-      "added_stars": "13 stars this month"
-    },
-    {
-      "title": "openhwfoundation / cva6",
-      "url": "https://github.com/openhwfoundation/cva6",
-      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 3271,
-      "forks": 1097,
-      "added_stars": "60 stars this month"
+      "forks": 235,
+      "added_stars": "12 stars this month"
     },
     {
       "title": "apple / swift-crypto",
@@ -40,9 +40,9 @@
       "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1755,
-      "forks": 260,
-      "added_stars": "13 stars this month"
+      "stars": 1756,
+      "forks": 261,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "ROCm / rocm-libraries",
@@ -51,7 +51,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 505,
-      "forks": 528,
+      "forks": 530,
       "added_stars": "25 stars this month"
     },
     {
@@ -60,29 +60,19 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 6599,
+      "stars": 6601,
       "forks": 512,
       "added_stars": "72 stars this month"
     },
     {
-      "title": "fdemusso / OpenCarin",
-      "url": "https://github.com/fdemusso/OpenCarin",
-      "description": "Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)",
+      "title": "riscv / riscv-arch-test",
+      "url": "https://github.com/riscv/riscv-arch-test",
+      "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 21,
-      "forks": 5,
-      "added_stars": "9 stars this month"
-    },
-    {
-      "title": "ebitengine / purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 4226,
-      "forks": 151,
-      "added_stars": "89 stars this month"
+      "stars": 832,
+      "forks": 406,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "Rangi42 / polishedcrystal",
@@ -90,9 +80,19 @@
       "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1724,
-      "forks": 348,
+      "stars": 1723,
+      "forks": 349,
       "added_stars": "23 stars this month"
+    },
+    {
+      "title": "ebitengine / purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 4227,
+      "forks": 151,
+      "added_stars": "90 stars this month"
     },
     {
       "title": "pret / pokecrystal",
@@ -100,19 +100,9 @@
       "description": "Disassembly of Pokémon Crystal",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 2587,
-      "forks": 1020,
-      "added_stars": "30 stars this month"
-    },
-    {
-      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 3892,
-      "forks": 145,
-      "added_stars": "198 stars this month"
+      "stars": 2588,
+      "forks": 1021,
+      "added_stars": "28 stars this month"
     },
     {
       "title": "riscv-software-src / riscv-tests",
@@ -122,7 +112,7 @@
       "languageColor": "#6E4C13",
       "stars": 1283,
       "forks": 578,
-      "added_stars": "17 stars this month"
+      "added_stars": "16 stars this month"
     },
     {
       "title": "86Box / roms",
@@ -130,9 +120,29 @@
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 774,
-      "forks": 176,
-      "added_stars": "17 stars this month"
+      "stars": 775,
+      "forks": 178,
+      "added_stars": "18 stars this month"
+    },
+    {
+      "title": "vxunderground / MalwareSourceCode",
+      "url": "https://github.com/vxunderground/MalwareSourceCode",
+      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 19032,
+      "forks": 2105,
+      "added_stars": "90 stars this month"
+    },
+    {
+      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
+      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 3891,
+      "forks": 145,
+      "added_stars": "193 stars this month"
     },
     {
       "title": "hiteshchoudhary / open-source-contribution",
@@ -145,24 +155,24 @@
       "added_stars": "5 stars this month"
     },
     {
-      "title": "vxunderground / MalwareSourceCode",
-      "url": "https://github.com/vxunderground/MalwareSourceCode",
-      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 19031,
-      "forks": 2105,
-      "added_stars": "88 stars this month"
-    },
-    {
       "title": "RibShark / OmniDrive",
       "url": "https://github.com/RibShark/OmniDrive",
       "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 1351,
+      "stars": 1352,
       "forks": 67,
-      "added_stars": "79 stars this month"
+      "added_stars": "80 stars this month"
+    },
+    {
+      "title": "leachim6 / hello-world",
+      "url": "https://github.com/leachim6/hello-world",
+      "description": "Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 12086,
+      "forks": 2129,
+      "added_stars": "47 stars this month"
     }
   ]
 }

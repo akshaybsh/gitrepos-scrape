@@ -2,18 +2,8 @@
   "title": "GitHub Julia Languages Daily Trending",
   "description": "Daily Trending of Julia Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
-    {
-      "title": "JuliaLang / julia",
-      "url": "https://github.com/JuliaLang/julia",
-      "description": "The Julia Programming Language",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": 49352,
-      "forks": 5939,
-      "added_stars": "4 stars today"
-    },
     {
       "title": "JuliaRegistries / General",
       "url": "https://github.com/JuliaRegistries/General",
@@ -21,17 +11,27 @@
       "language": "Julia",
       "languageColor": "#a270ba",
       "stars": 748,
-      "forks": 648,
+      "forks": 649,
       "added_stars": "0 stars today"
     },
     {
-      "title": "SciML / OrdinaryDiffEq.jl",
-      "url": "https://github.com/SciML/OrdinaryDiffEq.jl",
-      "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)",
+      "title": "JuliaLang / julia",
+      "url": "https://github.com/JuliaLang/julia",
+      "description": "The Julia Programming Language",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 707,
-      "forks": 313,
+      "stars": 49359,
+      "forks": 5939,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "JuliaImages / Images.jl",
+      "url": "https://github.com/JuliaImages/Images.jl",
+      "description": "An image library for Julia",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": 550,
+      "forks": 140,
       "added_stars": "0 stars today"
     },
     {
@@ -41,17 +41,17 @@
       "language": "Julia",
       "languageColor": "#a270ba",
       "stars": 854,
-      "forks": 110,
-      "added_stars": "1 star today"
+      "forks": 111,
+      "added_stars": "0 stars today"
     },
     {
-      "title": "JuliaLang / LinearAlgebra.jl",
-      "url": "https://github.com/JuliaLang/LinearAlgebra.jl",
-      "description": "Julia Linear Algebra standard library",
+      "title": "JuliaDocs / Documenter.jl",
+      "url": "https://github.com/JuliaDocs/Documenter.jl",
+      "description": "A documentation generator for Julia.",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": 79,
-      "forks": 92,
+      "stars": 925,
+      "forks": 526,
       "added_stars": "0 stars today"
     }
   ]

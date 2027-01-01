@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "googleapis / googleapis",
@@ -10,9 +10,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8885,
+      "stars": 8886,
       "forks": 2641,
-      "added_stars": "51 stars this month"
+      "added_stars": "49 stars this month"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -35,6 +35,16 @@
       "added_stars": "3 stars this month"
     },
     {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 407,
+      "forks": 1030,
+      "added_stars": "4 stars this month"
+    },
+    {
       "title": "cncf / xds",
       "url": "https://github.com/cncf/xds",
       "description": "xDS API Working Group",
@@ -43,16 +53,6 @@
       "stars": 274,
       "forks": 87,
       "added_stars": "1 star this month"
-    },
-    {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 407,
-      "forks": 1029,
-      "added_stars": "4 stars this month"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -75,16 +75,6 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 864,
-      "forks": 709,
-      "added_stars": "8 stars this month"
-    },
-    {
       "title": "bazel-contrib / rules_python",
       "url": "https://github.com/bazel-contrib/rules_python",
       "description": "Bazel Python Rules",
@@ -93,6 +83,16 @@
       "stars": 695,
       "forks": 755,
       "added_stars": "3 stars this month"
+    },
+    {
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 864,
+      "forks": 709,
+      "added_stars": "8 stars this month"
     }
   ]
 }

@@ -2,33 +2,33 @@
 # 📈 GitHub Trending Collection
 _Daily snapshots of GitHub trending repositories since 2015_
 
-![](https://img.shields.io/badge/⭐_days_archived-3544-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
+![](https://img.shields.io/badge/⭐_days_archived-3545-brightgreen?style=flat-square) ![](https://img.shields.io/badge/🌐_languages-6-blue?style=flat-square) ![](https://img.shields.io/badge/🔄_auto--updated-daily-purple?style=flat-square) ![](https://img.shields.io/badge/📅_since-2015-red?style=flat-square)
 
 ---
 
-## 🔥 Today's Trending — 2026-12-31
-_Top 3 per language · [view full day →](./2026/2026-12-31.md)_
+## 🔥 Today's Trending — 2027-01-01
+_Top 3 per language · [view full day →](./2027/2027-01-01.md)_
 
 | Repository | Lang | Description |
 |---|---|---|
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 🐍 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 🐍 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 🐍 | Autonomous Hacking Agent for Red Team |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 🦀 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 🦀 | Paused. Updates: thisnick.me/updates |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 🐍 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 🐍 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 🦀 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | ⚡ | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | ⚡ | We're rebuilding and open-sourcing the world’s software from scratch. |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ⚡ | Production-grade engineering skills for AI coding agents. |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 🐹 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
+| [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 🦀 | Truly independent web browser |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 🦀 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | ⚡ | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | ⚡ | ⭐️ Companies that don't have a broken hiring process |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⚡ | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 🐹 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🐹 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| [superplanehq/superplane](https://github.com/superplanehq/superplane) | 🐹 | Open source workflow engine for building your software factory. |
-| [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 🍎 | Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription. |
+| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 🐹 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) |
+| [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | 🍎 | Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands). |
 | [altstoreio/AltStore](https://github.com/altstoreio/AltStore) | 🍎 | AltStore is an alternative app store for non-jailbroken iOS devices. |
-| [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 🍎 | 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support. |
-| [cursor/plugins](https://github.com/cursor/plugins) | 🔷 | Cursor plugin specification and official plugins |
+| [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | 🍎 | Free open-source iPhone location teleport (MIT) |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 🔷 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 🔷 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 🔷 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 🔷 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
 
 ---
 
@@ -36,14 +36,14 @@ _Top 3 per language · [view full day →](./2026/2026-12-31.md)_
 
 | Date | 🐍 | 🦀 | ⚡ | 🐹 | 🍎 | 🔷 |
 |---|---|---|---|---|---|---|
+| [2027-01-01](./2027/2027-01-01.md) | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [hatchet](https://github.com/hatchet-dev/hatchet) | [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | [shannon](https://github.com/KeygraphHQ/shannon) |
 | [2026-12-31](./2026/2026-12-31.md) | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [impeccable](https://github.com/pbakaus/impeccable) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | [ragflow](https://github.com/infiniflow/ragflow) | [macshot](https://github.com/sw33tLie/macshot) | [plugins](https://github.com/cursor/plugins) |
 | [2026-12-30](./2026/2026-12-30.md) | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [agent-wechat](https://github.com/thisnick/agent-wechat) | [everything](https://github.com/HeyPuter/everything) | [ragflow](https://github.com/infiniflow/ragflow) | [LiveContainer](https://github.com/LiveContainer/LiveContainer) | [raea](https://github.com/shinyobjectz/raea) |
 | [2026-12-29](./2026/2026-12-29.md) | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [agent-wechat](https://github.com/thisnick/agent-wechat) | [everything](https://github.com/HeyPuter/everything) | [meshery](https://github.com/meshery/meshery) | [LiveContainer](https://github.com/LiveContainer/LiveContainer) | [lusor](https://github.com/lusor-ai/lusor) |
 | [2026-12-28](./2026/2026-12-28.md) | [Horizon](https://github.com/Thysrael/Horizon) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [lara](https://github.com/rooootdev/lara) | [pi-web](https://github.com/agegr/pi-web) |
 | [2026-12-27](./2026/2026-12-27.md) | [Horizon](https://github.com/Thysrael/Horizon) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [congcong-school](https://github.com/wuwangzhang1216/congcong-school) | [claude-code-action](https://github.com/anthropics/claude-code-action) |
 | [2026-12-26](./2026/2026-12-26.md) | [mlflow](https://github.com/mlflow/mlflow) | [monty](https://github.com/pydantic/monty) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
-| [2026-12-25](./2026/2026-12-25.md) | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [anarlog](https://github.com/fastrepl/anarlog) | [demolab](https://github.com/google-gemini/demolab) | [open-code-review](https://github.com/alibaba/open-code-review) | [telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [pi](https://github.com/earendil-works/pi) |
-| ... | [_view full archive →_](./2026/) | | | | | |
+| ... | [_view full archive →_](./2027/) | | | | | |
 
 ---
 
@@ -70,22 +70,22 @@ _Repos appearing on trending for the first time in the last 30 days_
 
 | Repository | Lang | First Seen | Description |
 |---|---|---|---|
+| [storytold/gridcraft](https://github.com/storytold/gridcraft) | 🦀 | 2027-01-01 | GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⚡ | 2027-01-01 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 |
+| [laogou717/dogsc](https://github.com/laogou717/dogsc) | 🍎 | 2027-01-01 | DogSC — Smooth screen capture and lightweight editing for macOS. |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 🔷 | 2027-01-01 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy. |
+| [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) | 🔷 | 2027-01-01 | Kitesurf is an experimental browser engine that runs on Cloudflare Workers. |
 | [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 🦀 | 2026-12-31 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
 | [huanfeng/WindInput](https://github.com/huanfeng/WindInput) | 🦀 | 2026-12-31 | 清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux） |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | ⚡ | 2026-12-31 | A Claude skill that turns vibecoded, AI-looking UI into a designed interface |
 | [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react) | 🔷 | 2026-12-31 | Apple's Liquid Glass effect for React |
 | [MatthewPDingle/GTOpen](https://github.com/MatthewPDingle/GTOpen) | 🐍 | 2026-12-30 | GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI. |
-| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 🦀 | 2026-12-30 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
-| [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) | 🦀 | 2026-12-30 | herdr desktop app |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | ⚡ | 2026-12-30 | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 |
-| [t8y2/motty](https://github.com/t8y2/motty) | 🐹 | 2026-12-30 | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. |
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 🔷 | 2026-12-30 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
 
 ---
 
 ## 🗄 Archive
 
-[2026](./2026/) · [2025](./2025/) · [2024](./2024/) · [2023](./2023/) · [2022](./2022/) · [2021](./2021/) · [2020](./2020/) · [2019](./2019/) · [2018](./2018/) · [2017](./2017/) · [2015](./2015/)
+[2027](./2027/) · [2026](./2026/) · [2025](./2025/) · [2024](./2024/) · [2023](./2023/) · [2022](./2022/) · [2021](./2021/) · [2020](./2020/) · [2019](./2019/) · [2018](./2018/) · [2017](./2017/) · [2015](./2015/)
 
 ## 🚀 JSON API & RSS Feeds
 _This repository provides a free, static JSON API and RSS feeds for GitHub Trending repositories, supporting 700+ languages._

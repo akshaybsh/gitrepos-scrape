@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:48:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
   "items": [
     {
       "title": "NixOS / nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 27470,
-      "forks": 21281,
-      "added_stars": "20 stars today"
+      "stars": 27487,
+      "forks": 21294,
+      "added_stars": "29 stars today"
     },
     {
       "title": "nix-community / home-manager",
@@ -20,9 +20,9 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10678,
-      "forks": 2560,
-      "added_stars": "2 stars today"
+      "stars": 10679,
+      "forks": 2561,
+      "added_stars": "4 stars today"
     },
     {
       "title": "numtide / llm-agents.nix",
@@ -30,9 +30,59 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 2456,
-      "forks": 387,
-      "added_stars": "5 stars today"
+      "stars": 2458,
+      "forks": 388,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "NixOS / nixos-hardware",
+      "url": "https://github.com/NixOS/nixos-hardware",
+      "description": "A collection of NixOS modules covering hardware quirks.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3401,
+      "forks": 1031,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "microvm-nix / microvm.nix",
+      "url": "https://github.com/microvm-nix/microvm.nix",
+      "description": "NixOS MicroVMs",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3199,
+      "forks": 255,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "nix-community / emacs-overlay",
+      "url": "https://github.com/nix-community/emacs-overlay",
+      "description": "Bleeding edge emacs overlay [maintainer=@adisbladis]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 643,
+      "forks": 191,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "nix-community / nixvim",
+      "url": "https://github.com/nix-community/nixvim",
+      "description": "Configure Neovim with Nix! [maintainers=@GaetanLepage, @traxys, @MattSturgeon, @khaneliman]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3018,
+      "forks": 415,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "supabase / postgres",
+      "url": "https://github.com/supabase/postgres",
+      "description": "PostgreSQL with extensions and Supabase stuff",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 1814,
+      "forks": 293,
+      "added_stars": "0 stars today"
     }
   ]
 }

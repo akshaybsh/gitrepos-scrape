@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
     {
       "title": "lowRISC / opentitan",
@@ -10,29 +10,9 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3887,
+      "stars": 3889,
       "forks": 1204,
-      "added_stars": "19 stars this week"
-    },
-    {
-      "title": "pulp-platform / common_cells",
-      "url": "https://github.com/pulp-platform/common_cells",
-      "description": "Common SystemVerilog components",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 831,
-      "forks": 217,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "pulp-platform / axi",
-      "url": "https://github.com/pulp-platform/axi",
-      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 1785,
-      "forks": 394,
-      "added_stars": "5 stars this week"
+      "added_stars": "15 stars this week"
     },
     {
       "title": "lowRISC / ibex",
@@ -40,9 +20,39 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 2243,
+      "stars": 2244,
       "forks": 868,
-      "added_stars": "10 stars this week"
+      "added_stars": "9 stars this week"
+    },
+    {
+      "title": "chipsalliance / adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 87,
+      "forks": 25,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "pulp-platform / common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 832,
+      "forks": 217,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "pulp-platform / axi",
+      "url": "https://github.com/pulp-platform/axi",
+      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 1787,
+      "forks": 394,
+      "added_stars": "6 stars this week"
     },
     {
       "title": "chipsalliance / caliptra-rtl",
@@ -61,28 +71,8 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 4237,
-      "forks": 1051,
-      "added_stars": "26 stars this week"
-    },
-    {
-      "title": "adam-maj / tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 14023,
-      "forks": 1375,
-      "added_stars": "26 stars this week"
-    },
-    {
-      "title": "chipsalliance / i3c-core",
-      "url": "https://github.com/chipsalliance/i3c-core",
-      "description": "",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 65,
-      "forks": 41,
-      "added_stars": "1 star this week"
+      "forks": 1053,
+      "added_stars": "25 stars this week"
     }
   ]
 }

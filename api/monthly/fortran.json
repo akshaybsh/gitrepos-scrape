@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "cp2k / cp2k",
@@ -11,7 +11,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 1269,
-      "forks": 540,
+      "forks": 541,
       "added_stars": "21 stars this month"
     },
     {
@@ -23,6 +23,16 @@
       "stars": 455,
       "forks": 494,
       "added_stars": "4 stars this month"
+    },
+    {
+      "title": "MetOffice / jules",
+      "url": "https://github.com/MetOffice/jules",
+      "description": "The Joint UK Land Environment Simulator",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 32,
+      "forks": 69,
+      "added_stars": "3 stars this month"
     },
     {
       "title": "ESCOMP / CTSM",
@@ -50,9 +60,9 @@
       "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1866,
-      "forks": 431,
-      "added_stars": "71 stars this month"
+      "stars": 1870,
+      "forks": 432,
+      "added_stars": "74 stars this month"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -61,8 +71,28 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 411,
-      "forks": 829,
+      "forks": 831,
       "added_stars": "2 stars this month"
+    },
+    {
+      "title": "fortran-lang / stdlib",
+      "url": "https://github.com/fortran-lang/stdlib",
+      "description": "Fortran Standard Library",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1382,
+      "forks": 261,
+      "added_stars": "15 stars this month"
+    },
+    {
+      "title": "iterorganization / JOREK",
+      "url": "https://github.com/iterorganization/JOREK",
+      "description": "Non-linear extended fluid and hybrid fluid-kinetic code for simulations of transient events in magnetically confined fusion plasmas. Documentation Wiki: https://iterorganization.github.io/JOREK",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 92,
+      "forks": 54,
+      "added_stars": "10 stars this month"
     }
   ]
 }

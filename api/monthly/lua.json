@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "Flowseal / zapret-discord-youtube",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 38519,
-      "forks": 2822,
-      "added_stars": "2,041 stars this month"
+      "stars": 38547,
+      "forks": 2824,
+      "added_stars": "2,022 stars this month"
     },
     {
       "title": "koreader / koreader",
@@ -20,9 +20,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 32190,
-      "forks": 2156,
-      "added_stars": "798 stars this month"
+      "stars": 32212,
+      "forks": 2164,
+      "added_stars": "796 stars this month"
     },
     {
       "title": "iDvel / rime-ice",
@@ -30,9 +30,19 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 21012,
-      "forks": 1234,
-      "added_stars": "670 stars this month"
+      "stars": 21019,
+      "forks": 1237,
+      "added_stars": "663 stars this month"
+    },
+    {
+      "title": "apache / apisix",
+      "url": "https://github.com/apache/apisix",
+      "description": "The Cloud-Native API Gateway and AI Gateway",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 17500,
+      "forks": 3058,
+      "added_stars": "138 stars this month"
     },
     {
       "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
@@ -40,49 +50,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2484,
-      "forks": 729,
-      "added_stars": "536 stars this month"
-    },
-    {
-      "title": "folke / lazy.nvim",
-      "url": "https://github.com/folke/lazy.nvim",
-      "description": "💤 A modern plugin manager for Neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 21946,
-      "forks": 683,
-      "added_stars": "295 stars this month"
-    },
-    {
-      "title": "folke / tokyonight.nvim",
-      "url": "https://github.com/folke/tokyonight.nvim",
-      "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 8370,
-      "forks": 559,
-      "added_stars": "162 stars this month"
-    },
-    {
-      "title": "nvim-treesitter / nvim-treesitter",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "description": "Nvim Treesitter configurations and abstraction layer",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 14738,
-      "forks": 1460,
-      "added_stars": "234 stars this month"
-    },
-    {
-      "title": "neovim / nvim-lspconfig",
-      "url": "https://github.com/neovim/nvim-lspconfig",
-      "description": "Quickstart configs for Nvim LSP",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 14042,
-      "forks": 2529,
-      "added_stars": "62 stars this month"
+      "stars": 2488,
+      "forks": 737,
+      "added_stars": "539 stars this month"
     },
     {
       "title": "folke / snacks.nvim",
@@ -91,8 +61,38 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": 8291,
-      "forks": 550,
-      "added_stars": "71 stars this month"
+      "forks": 551,
+      "added_stars": "68 stars this month"
+    },
+    {
+      "title": "folke / lazy.nvim",
+      "url": "https://github.com/folke/lazy.nvim",
+      "description": "💤 A modern plugin manager for Neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 21953,
+      "forks": 684,
+      "added_stars": "293 stars this month"
+    },
+    {
+      "title": "nvim-treesitter / nvim-treesitter",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter",
+      "description": "Nvim Treesitter configurations and abstraction layer",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 14737,
+      "forks": 1460,
+      "added_stars": "231 stars this month"
+    },
+    {
+      "title": "folke / tokyonight.nvim",
+      "url": "https://github.com/folke/tokyonight.nvim",
+      "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 8370,
+      "forks": 560,
+      "added_stars": "156 stars this month"
     },
     {
       "title": "LazyVim / LazyVim",
@@ -100,19 +100,19 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 28126,
-      "forks": 1839,
-      "added_stars": "247 stars this month"
+      "stars": 28124,
+      "forks": 1837,
+      "added_stars": "253 stars this month"
     },
     {
-      "title": "stevearc / conform.nvim",
-      "url": "https://github.com/stevearc/conform.nvim",
-      "description": "Lightweight yet powerful formatter plugin for Neovim",
+      "title": "neovim / nvim-lspconfig",
+      "url": "https://github.com/neovim/nvim-lspconfig",
+      "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 5519,
-      "forks": 342,
-      "added_stars": "164 stars this month"
+      "stars": 14040,
+      "forks": 2530,
+      "added_stars": "61 stars this month"
     },
     {
       "title": "lewis6991 / gitsigns.nvim",
@@ -120,9 +120,9 @@
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 7334,
-      "forks": 319,
-      "added_stars": "186 stars this month"
+      "stars": 7335,
+      "forks": 320,
+      "added_stars": "176 stars this month"
     },
     {
       "title": "stevearc / oil.nvim",
@@ -130,9 +130,19 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 7120,
-      "forks": 284,
-      "added_stars": "173 stars this month"
+      "stars": 7123,
+      "forks": 287,
+      "added_stars": "170 stars this month"
+    },
+    {
+      "title": "stevearc / conform.nvim",
+      "url": "https://github.com/stevearc/conform.nvim",
+      "description": "Lightweight yet powerful formatter plugin for Neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 5517,
+      "forks": 343,
+      "added_stars": "157 stars this month"
     },
     {
       "title": "id577 / FS25_AdvancedDamageSystem",
@@ -140,19 +150,9 @@
       "description": "Advanced Damage System mod for Farming Simulator 25",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 395,
+      "stars": 397,
       "forks": 40,
-      "added_stars": "62 stars this month"
-    },
-    {
-      "title": "amzxyz / rime-wanxiang",
-      "url": "https://github.com/amzxyz/rime-wanxiang",
-      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 5518,
-      "forks": 192,
-      "added_stars": "321 stars this month"
+      "added_stars": "63 stars this month"
     },
     {
       "title": "rittermod / FS25_RealisticLivestockRM",
@@ -162,27 +162,17 @@
       "languageColor": "#000080",
       "stars": 257,
       "forks": 25,
-      "added_stars": "49 stars this month"
+      "added_stars": "50 stars this month"
     },
     {
-      "title": "apache / apisix",
-      "url": "https://github.com/apache/apisix",
-      "description": "The Cloud-Native API Gateway and AI Gateway",
+      "title": "amzxyz / rime-wanxiang",
+      "url": "https://github.com/amzxyz/rime-wanxiang",
+      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 17499,
-      "forks": 3057,
-      "added_stars": "137 stars this month"
-    },
-    {
-      "title": "obsidian-nvim / obsidian.nvim",
-      "url": "https://github.com/obsidian-nvim/obsidian.nvim",
-      "description": "Obsidian 🤝 Neovim (actively maintained version)",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 2291,
-      "forks": 157,
-      "added_stars": "38 stars this month"
+      "stars": 5529,
+      "forks": 192,
+      "added_stars": "321 stars this month"
     },
     {
       "title": "Kong / kong",
@@ -190,19 +180,19 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 44589,
-      "forks": 5266,
-      "added_stars": "197 stars this month"
+      "stars": 44596,
+      "forks": 5267,
+      "added_stars": "204 stars this month"
     },
     {
-      "title": "nvim-lua / kickstart.nvim",
-      "url": "https://github.com/nvim-lua/kickstart.nvim",
-      "description": "A launch point for your personal nvim configuration",
+      "title": "obsidian-nvim / obsidian.nvim",
+      "url": "https://github.com/obsidian-nvim/obsidian.nvim",
+      "description": "Obsidian 🤝 Neovim (actively maintained version)",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 31791,
-      "forks": 45945,
-      "added_stars": "137 stars this month"
+      "stars": 2292,
+      "forks": 157,
+      "added_stars": "38 stars this month"
     },
     {
       "title": "MeanderingProgrammer / render-markdown.nvim",
@@ -210,9 +200,19 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 5373,
-      "forks": 166,
-      "added_stars": "92 stars this month"
+      "stars": 5372,
+      "forks": 167,
+      "added_stars": "91 stars this month"
+    },
+    {
+      "title": "nvim-lua / kickstart.nvim",
+      "url": "https://github.com/nvim-lua/kickstart.nvim",
+      "description": "A launch point for your personal nvim configuration",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 31792,
+      "forks": 45936,
+      "added_stars": "141 stars this month"
     },
     {
       "title": "nvim-telescope / telescope.nvim",
@@ -221,8 +221,8 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": 20020,
-      "forks": 988,
-      "added_stars": "239 stars this month"
+      "forks": 990,
+      "added_stars": "235 stars this month"
     }
   ]
 }

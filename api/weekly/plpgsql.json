@@ -2,8 +2,18 @@
   "title": "GitHub Plpgsql Languages Daily Trending",
   "description": "Daily Trending of Plpgsql Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
+    {
+      "title": "pgpartman / pg_partman",
+      "url": "https://github.com/pgpartman/pg_partman",
+      "description": "Partition management extension for PostgreSQL",
+      "language": "PLpgSQL",
+      "languageColor": "#336790",
+      "stars": 2872,
+      "forks": 328,
+      "added_stars": "4 stars this week"
+    },
     {
       "title": "TryGhost / node-sqlite3",
       "url": "https://github.com/TryGhost/node-sqlite3",
@@ -13,16 +23,6 @@
       "stars": 6404,
       "forks": 842,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "pgmq / pgmq",
-      "url": "https://github.com/pgmq/pgmq",
-      "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
-      "language": "PLpgSQL",
-      "languageColor": "#336790",
-      "stars": 5467,
-      "forks": 153,
-      "added_stars": "9 stars this week"
     }
   ]
 }

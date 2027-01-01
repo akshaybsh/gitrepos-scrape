@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
     {
       "title": "flashinfer-ai / flashinfer",
@@ -10,9 +10,9 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7202,
-      "forks": 2082,
-      "added_stars": "42 stars this week"
+      "stars": 7209,
+      "forks": 2091,
+      "added_stars": "41 stars this week"
     },
     {
       "title": "karpathy / llm.c",
@@ -20,29 +20,19 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31828,
-      "forks": 3883,
-      "added_stars": "63 stars this week"
+      "stars": 31833,
+      "forks": 3884,
+      "added_stars": "71 stars this week"
     },
     {
-      "title": "NVIDIA / cuvs",
-      "url": "https://github.com/NVIDIA/cuvs",
-      "description": "cuVS - a library for vector search and clustering on the GPU",
+      "title": "NVIDIA / cuopt",
+      "url": "https://github.com/NVIDIA/cuopt",
+      "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 924,
-      "forks": 288,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "deepseek-ai / DeepGEMM",
-      "url": "https://github.com/deepseek-ai/DeepGEMM",
-      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 9305,
-      "forks": 1635,
-      "added_stars": "16 stars this week"
+      "stars": 1229,
+      "forks": 290,
+      "added_stars": "61 stars this week"
     },
     {
       "title": "deepseek-ai / DeepEP",
@@ -52,17 +42,17 @@
       "languageColor": "#3A4E3A",
       "stars": 10563,
       "forks": 1603,
-      "added_stars": "21 stars this week"
+      "added_stars": "17 stars this week"
     },
     {
-      "title": "NVIDIA / cuopt",
-      "url": "https://github.com/NVIDIA/cuopt",
-      "description": "GPU accelerated decision optimization",
+      "title": "NVIDIA / cuvs",
+      "url": "https://github.com/NVIDIA/cuvs",
+      "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1227,
+      "stars": 925,
       "forks": 290,
-      "added_stars": "60 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "NVlabs / instant-ngp",
@@ -72,7 +62,27 @@
       "languageColor": "#3A4E3A",
       "stars": 17650,
       "forks": 2066,
-      "added_stars": "12 stars this week"
+      "added_stars": "11 stars this week"
+    },
+    {
+      "title": "NVIDIA / cuCollections",
+      "url": "https://github.com/NVIDIA/cuCollections",
+      "description": "",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 681,
+      "forks": 126,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "deepseek-ai / DeepGEMM",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 9306,
+      "forks": 1637,
+      "added_stars": "15 stars this week"
     }
   ]
 }

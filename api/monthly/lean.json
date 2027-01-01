@@ -2,17 +2,27 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
+    {
+      "title": "anthropics / formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 2631,
+      "forks": 313,
+      "added_stars": "1,430 stars this month"
+    },
     {
       "title": "leanprover-community / mathlib4",
       "url": "https://github.com/leanprover-community/mathlib4",
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 4962,
-      "forks": 2160,
-      "added_stars": "255 stars this month"
+      "stars": 4970,
+      "forks": 2161,
+      "added_stars": "259 stars this month"
     },
     {
       "title": "leanprover / lean4",
@@ -20,19 +30,9 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 11322,
-      "forks": 1266,
-      "added_stars": "802 stars this month"
-    },
-    {
-      "title": "anthropics / formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 2622,
-      "forks": 313,
-      "added_stars": "1,490 stars this month"
+      "stars": 11341,
+      "forks": 1270,
+      "added_stars": "790 stars this month"
     },
     {
       "title": "google-deepmind / formal-conjectures",
@@ -40,9 +40,9 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1594,
-      "forks": 1007,
-      "added_stars": "162 stars this month"
+      "stars": 1600,
+      "forks": 1014,
+      "added_stars": "158 stars this month"
     },
     {
       "title": "leanprover-community / physlib",
@@ -50,9 +50,19 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1011,
-      "forks": 314,
-      "added_stars": "109 stars this month"
+      "stars": 1012,
+      "forks": 316,
+      "added_stars": "102 stars this month"
+    },
+    {
+      "title": "leanprover / cslib",
+      "url": "https://github.com/leanprover/cslib",
+      "description": "The Lean Computer Science Library (CSLib)",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 938,
+      "forks": 271,
+      "added_stars": "75 stars this month"
     },
     {
       "title": "leanprover-community / mathlib3",
@@ -80,7 +90,7 @@
       "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 240,
+      "stars": 239,
       "forks": 50,
       "added_stars": "6 stars this month"
     },
@@ -92,16 +102,6 @@
       "languageColor": "#3d6ac9",
       "stars": 430,
       "forks": 66,
-      "added_stars": "9 stars this month"
-    },
-    {
-      "title": "leanprover-community / batteries",
-      "url": "https://github.com/leanprover-community/batteries",
-      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 452,
-      "forks": 185,
       "added_stars": "10 stars this month"
     },
     {
@@ -113,6 +113,26 @@
       "stars": 42,
       "forks": 15,
       "added_stars": "1 star this month"
+    },
+    {
+      "title": "leanprover-community / batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 452,
+      "forks": 186,
+      "added_stars": "10 stars this month"
+    },
+    {
+      "title": "leanprover-community / plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 133,
+      "forks": 29,
+      "added_stars": "3 stars this month"
     },
     {
       "title": "leanprover / lean4-cli",
@@ -135,24 +155,14 @@
       "added_stars": "0 stars this month"
     },
     {
-      "title": "leanprover-community / plausible",
-      "url": "https://github.com/leanprover-community/plausible",
-      "description": "",
+      "title": "MathePhysics / 4D_Wilson_Loop_RG",
+      "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG",
+      "description": "Computing correlation functions of physical observables of 4D YM by extending Bałaban's method to the expectation of renormalised Wilson loops.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 132,
-      "forks": 29,
-      "added_stars": "3 stars this month"
-    },
-    {
-      "title": "leanprover / cslib",
-      "url": "https://github.com/leanprover/cslib",
-      "description": "The Lean Computer Science Library (CSLib)",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 938,
-      "forks": 269,
-      "added_stars": "78 stars this month"
+      "stars": 48,
+      "forks": 18,
+      "added_stars": "11 stars this month"
     },
     {
       "title": "cslib-community / cslib-frontier",
@@ -160,9 +170,9 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 121,
+      "stars": 122,
       "forks": 97,
-      "added_stars": "46 stars this month"
+      "added_stars": "45 stars this month"
     }
   ]
 }

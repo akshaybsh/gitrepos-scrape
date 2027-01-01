@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:52:36 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -10,9 +10,9 @@
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 27403,
-      "forks": 12435,
-      "added_stars": "60 stars this month"
+      "stars": 27400,
+      "forks": 12433,
+      "added_stars": "63 stars this month"
     },
     {
       "title": "foundry-rs / forge-std",
@@ -20,7 +20,7 @@
       "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 1067,
+      "stars": 1066,
       "forks": 565,
       "added_stars": "5 stars this month"
     },
@@ -35,6 +35,16 @@
       "added_stars": "6 stars this month"
     },
     {
+      "title": "ethereum / ERCs",
+      "url": "https://github.com/ethereum/ERCs",
+      "description": "The Ethereum Request for Comment repository",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 788,
+      "forks": 1167,
+      "added_stars": "13 stars this month"
+    },
+    {
       "title": "dapphub / ds-test",
       "url": "https://github.com/dapphub/ds-test",
       "description": "Assertions, equality checks and other test helpers",
@@ -43,6 +53,16 @@
       "stars": 241,
       "forks": 79,
       "added_stars": "0 stars this month"
+    },
+    {
+      "title": "bnb-chain / BEPs",
+      "url": "https://github.com/bnb-chain/BEPs",
+      "description": "BNB Evolution Proposals",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 999,
+      "forks": 690,
+      "added_stars": "11 stars this month"
     },
     {
       "title": "Uniswap / v4-core",
@@ -55,24 +75,14 @@
       "added_stars": "10 stars this month"
     },
     {
-      "title": "ethereum / ERCs",
-      "url": "https://github.com/ethereum/ERCs",
-      "description": "The Ethereum Request for Comment repository",
+      "title": "Uniswap / permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 787,
-      "forks": 1164,
-      "added_stars": "13 stars this month"
-    },
-    {
-      "title": "bnb-chain / BEPs",
-      "url": "https://github.com/bnb-chain/BEPs",
-      "description": "BNB Evolution Proposals",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 1000,
-      "forks": 690,
-      "added_stars": "12 stars this month"
+      "stars": 960,
+      "forks": 311,
+      "added_stars": "6 stars this month"
     },
     {
       "title": "Vectorized / solady",
@@ -85,16 +95,6 @@
       "added_stars": "6 stars this month"
     },
     {
-      "title": "transmissions11 / solmate",
-      "url": "https://github.com/transmissions11/solmate",
-      "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 4290,
-      "forks": 701,
-      "added_stars": "5 stars this month"
-    },
-    {
       "title": "base / commerce-payments",
       "url": "https://github.com/base/commerce-payments",
       "description": "Onchain authorization and capture for trust-minimized commerce.",
@@ -105,14 +105,14 @@
       "added_stars": "13 stars this month"
     },
     {
-      "title": "Uniswap / permit2",
-      "url": "https://github.com/Uniswap/permit2",
-      "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "title": "transmissions11 / solmate",
+      "url": "https://github.com/transmissions11/solmate",
+      "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 960,
-      "forks": 312,
-      "added_stars": "6 stars this month"
+      "stars": 4288,
+      "forks": 701,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "OpenZeppelin / openzeppelin-foundry-upgrades",
@@ -133,16 +133,6 @@
       "stars": 915,
       "forks": 681,
       "added_stars": "7 stars this month"
-    },
-    {
-      "title": "aave / aave-v4",
-      "url": "https://github.com/aave/aave-v4",
-      "description": "Aave V4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 235,
-      "forks": 150,
-      "added_stars": "14 stars this month"
     }
   ]
 }

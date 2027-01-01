@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 31 Dec 2026 08:50:22 GMT",
+  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
   "items": [
     {
       "title": "google / or-tools",
@@ -10,9 +10,9 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 16992,
-      "forks": 2818,
-      "added_stars": "2,273 stars this week"
+      "stars": 17066,
+      "forks": 2824,
+      "added_stars": "2,299 stars this week"
     },
     {
       "title": "jrouwe / JoltPhysics",
@@ -20,19 +20,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 13970,
-      "forks": 1272,
-      "added_stars": "478 stars this week"
-    },
-    {
-      "title": "google / filament",
-      "url": "https://github.com/google/filament",
-      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 21540,
-      "forks": 2400,
-      "added_stars": "573 stars this week"
+      "stars": 14018,
+      "forks": 1283,
+      "added_stars": "487 stars this week"
     },
     {
       "title": "TokisanGames / Terrain3D",
@@ -40,29 +30,19 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5836,
-      "forks": 569,
-      "added_stars": "318 stars this week"
+      "stars": 5865,
+      "forks": 574,
+      "added_stars": "339 stars this week"
     },
     {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "title": "google / filament",
+      "url": "https://github.com/google/filament",
+      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 13103,
-      "forks": 1382,
-      "added_stars": "661 stars this week"
-    },
-    {
-      "title": "incoai / splash",
-      "url": "https://github.com/incoai/splash",
-      "description": "A local inference engine for Apple silicon, built around the model.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 5419,
-      "forks": 614,
-      "added_stars": "543 stars this week"
+      "stars": 21560,
+      "forks": 2406,
+      "added_stars": "616 stars this week"
     },
     {
       "title": "78 / xiaozhi-esp32",
@@ -70,9 +50,9 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 35485,
-      "forks": 8752,
-      "added_stars": "481 stars this week"
+      "stars": 35537,
+      "forks": 8764,
+      "added_stars": "510 stars this week"
     },
     {
       "title": "k2-fsa / sherpa-onnx",
@@ -80,19 +60,19 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 17048,
-      "forks": 2114,
-      "added_stars": "207 stars this week"
+      "stars": 17074,
+      "forks": 2123,
+      "added_stars": "213 stars this week"
     },
     {
-      "title": "microsoft / onnxruntime",
-      "url": "https://github.com/microsoft/onnxruntime",
-      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "title": "IPADS-SAI / Mobiinfer-Android",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 378,
-      "forks": 243,
-      "added_stars": "94 stars this week"
+      "stars": 1510,
+      "forks": 164,
+      "added_stars": "407 stars this week"
     },
     {
       "title": "bpx03 / QEngine",
@@ -100,9 +80,39 @@
       "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 522,
-      "forks": 67,
-      "added_stars": "232 stars this week"
+      "stars": 549,
+      "forks": 74,
+      "added_stars": "238 stars this week"
+    },
+    {
+      "title": "OrcaSlicer / OrcaSlicer",
+      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+      "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 17172,
+      "forks": 3832,
+      "added_stars": "140 stars this week"
+    },
+    {
+      "title": "turanszkij / WickedEngine",
+      "url": "https://github.com/turanszkij/WickedEngine",
+      "description": "3D engine with modern graphics",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 7594,
+      "forks": 863,
+      "added_stars": "68 stars this week"
+    },
+    {
+      "title": "microsoft / onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 391,
+      "forks": 249,
+      "added_stars": "91 stars this week"
     },
     {
       "title": "ItsJokerZz / nexHEN",
@@ -110,19 +120,39 @@
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 915,
-      "forks": 85,
-      "added_stars": "255 stars this week"
+      "stars": 929,
+      "forks": 89,
+      "added_stars": "267 stars this week"
     },
     {
-      "title": "elalish / manifold",
-      "url": "https://github.com/elalish/manifold",
-      "description": "Geometry library for topological robustness",
+      "title": "keepvaibin / nebula",
+      "url": "https://github.com/keepvaibin/nebula",
+      "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 2598,
-      "forks": 333,
-      "added_stars": "56 stars this week"
+      "stars": 926,
+      "forks": 60,
+      "added_stars": "151 stars this week"
+    },
+    {
+      "title": "organicmaps / organicmaps",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 16546,
+      "forks": 1838,
+      "added_stars": "122 stars this week"
+    },
+    {
+      "title": "dolphin-emu / dolphin",
+      "url": "https://github.com/dolphin-emu/dolphin",
+      "description": "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 16059,
+      "forks": 3505,
+      "added_stars": "62 stars this week"
     },
     {
       "title": "godotengine / godot",
@@ -130,9 +160,19 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 123281,
-      "forks": 28227,
-      "added_stars": "664 stars this week"
+      "stars": 123368,
+      "forks": 28245,
+      "added_stars": "654 stars this week"
+    },
+    {
+      "title": "microsoft / BitNet",
+      "url": "https://github.com/microsoft/BitNet",
+      "description": "Official inference framework for 1-bit LLMs",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 43249,
+      "forks": 4110,
+      "added_stars": "313 stars this week"
     }
   ]
 }
