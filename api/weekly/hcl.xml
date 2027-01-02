@@ -4,7 +4,7 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:04:05 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:42:41 GMT</pubDate>
   <item>
     <title>semgrep / semgrep-rules</title>
     <link>https://github.com/semgrep/semgrep-rules</link>
@@ -14,11 +14,6 @@
     <title>bridgecrewio / checkov-action</title>
     <link>https://github.com/bridgecrewio/checkov-action</link>
     <description>This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.</description>
-  </item>
-  <item>
-    <title>terraform-aws-modules / terraform-aws-vpc</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
-    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
     <title>piyushsachdeva / Terraform-Full-Course-Aws</title>
@@ -31,14 +26,34 @@
     <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-log-export</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
-    <description>Creates log exports at the project, folder, or organization level</description>
+    <title>bridgecrewio / terragoat</title>
+    <link>https://github.com/bridgecrewio/terragoat</link>
+    <description>TerraGoat is Bridgecrew&#x27;s &quot;Vulnerable by Design&quot; Terraform repository. TerraGoat is a learning and training project that demonstrates how common configuration errors can find their way into production cloud environments.</description>
   </item>
   <item>
     <title>tree-sitter-grammars / tree-sitter-hcl</title>
     <link>https://github.com/tree-sitter-grammars/tree-sitter-hcl</link>
     <description>HCL grammar for tree-sitter</description>
+  </item>
+  <item>
+    <title>sidpalas / devops-directive-terraform-course</title>
+    <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
+    <description>Companion repo for complete Terraform course</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-tfstate-backend</title>
+    <link>https://github.com/cloudposse/terraform-aws-tfstate-backend</link>
+    <description>Terraform module that provision an S3 bucket to store the `terraform.tfstate` file and a DynamoDB table to lock the state file to prevent concurrent modifications and state corruption.</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-ecr</title>
+    <link>https://github.com/cloudposse/terraform-aws-ecr</link>
+    <description>Terraform Module to manage Docker Container Registries on AWS ECR</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-log-export</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
+    <description>Creates log exports at the project, folder, or organization level</description>
   </item>
   <item>
     <title>cloudposse / terraform-aws-elasticache-redis</title>
@@ -51,29 +66,14 @@
     <description>Repository containing langchain terraform modules</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-kms</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-kms</link>
-    <description>Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys</description>
+    <title>GoogleCloudPlatform / terraform-google-cloud-armor</title>
+    <link>https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor</link>
+    <description>Deploy Cloud Armor security policy</description>
   </item>
   <item>
-    <title>sidpalas / devops-directive-terraform-course</title>
-    <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
-    <description>Companion repo for complete Terraform course</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-vm</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-vm</link>
-    <description>Provisions VMs in Google Cloud</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-org-policy</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-org-policy</link>
-    <description>Manages Google Cloud organization policies</description>
-  </item>
-  <item>
-    <title>RaJiska / terraform-aws-fck-nat</title>
-    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
-    <description>Terraform module for fck-nat</description>
+    <title>GoogleCloudPlatform / terraform-google-artifact-registry</title>
+    <link>https://github.com/GoogleCloudPlatform/terraform-google-artifact-registry</link>
+    <description>Create and manage Artifact Registry repositories</description>
   </item>
 </channel>
 </rss>

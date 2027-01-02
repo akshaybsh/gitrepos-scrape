@@ -2,7 +2,7 @@
   "title": "GitHub Bitbake Languages Daily Trending",
   "description": "Daily Trending of Bitbake Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "openbmc / openbmc",
@@ -12,7 +12,17 @@
       "languageColor": "#00bce4",
       "stars": 2653,
       "forks": 1212,
-      "added_stars": "4 stars this week"
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "sbabic / meta-swupdate",
+      "url": "https://github.com/sbabic/meta-swupdate",
+      "description": "Yocto receipes to generate a swupdate rootfilesystem as initrd",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 187,
+      "forks": 131,
+      "added_stars": "1 star this week"
     },
     {
       "title": "priv-kweihmann / meta-sca",
@@ -25,14 +35,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "sbabic / meta-swupdate",
-      "url": "https://github.com/sbabic/meta-swupdate",
-      "description": "Yocto receipes to generate a swupdate rootfilesystem as initrd",
+      "title": "openembedded / openembedded-core",
+      "url": "https://github.com/openembedded/openembedded-core",
+      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 186,
-      "forks": 131,
-      "added_stars": "0 stars this week"
+      "stars": 477,
+      "forks": 597,
+      "added_stars": "1 star this week"
     },
     {
       "title": "openembedded / meta-openembedded",
@@ -40,29 +50,9 @@
       "description": "",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 507,
+      "stars": 508,
       "forks": 869,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "openembedded / openembedded-core",
-      "url": "https://github.com/openembedded/openembedded-core",
-      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 476,
-      "forks": 596,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "rauc / meta-rauc",
-      "url": "https://github.com/rauc/meta-rauc",
-      "description": "Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 231,
-      "forks": 115,
-      "added_stars": "0 stars this week"
     },
     {
       "title": "nxp-imx / meta-imx",
@@ -75,23 +65,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "OE4T / meta-tegra",
-      "url": "https://github.com/OE4T/meta-tegra",
-      "description": "BSP layer for NVIDIA Jetson platforms, based on L4T",
+      "title": "rauc / meta-rauc",
+      "url": "https://github.com/rauc/meta-rauc",
+      "description": "Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 592,
-      "forks": 333,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "meta-qt5 / meta-qt5",
-      "url": "https://github.com/meta-qt5/meta-qt5",
-      "description": "QT5 layer for openembedded",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 276,
-      "forks": 370,
+      "stars": 231,
+      "forks": 115,
       "added_stars": "0 stars this week"
     },
     {
@@ -103,6 +83,16 @@
       "stars": 198,
       "forks": 253,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "OE4T / meta-tegra",
+      "url": "https://github.com/OE4T/meta-tegra",
+      "description": "BSP layer for NVIDIA Jetson platforms, based on L4T",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 592,
+      "forks": 332,
+      "added_stars": "2 stars this week"
     }
   ]
 }

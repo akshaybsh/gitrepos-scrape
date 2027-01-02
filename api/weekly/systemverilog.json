@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "lowRISC / opentitan",
@@ -10,9 +10,9 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3889,
-      "forks": 1204,
-      "added_stars": "15 stars this week"
+      "stars": 3890,
+      "forks": 1205,
+      "added_stars": "13 stars this week"
     },
     {
       "title": "lowRISC / ibex",
@@ -20,9 +20,9 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 2244,
-      "forks": 868,
-      "added_stars": "9 stars this week"
+      "stars": 2248,
+      "forks": 869,
+      "added_stars": "10 stars this week"
     },
     {
       "title": "chipsalliance / adams-bridge",
@@ -31,8 +31,18 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 87,
-      "forks": 25,
+      "forks": 26,
       "added_stars": "5 stars this week"
+    },
+    {
+      "title": "verilator / verilator",
+      "url": "https://github.com/verilator/verilator",
+      "description": "Verilator open-source SystemVerilog simulator and lint system",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 4239,
+      "forks": 1054,
+      "added_stars": "25 stars this week"
     },
     {
       "title": "pulp-platform / common_cells",
@@ -41,38 +51,8 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 832,
-      "forks": 217,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "pulp-platform / axi",
-      "url": "https://github.com/pulp-platform/axi",
-      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 1787,
-      "forks": 394,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "chipsalliance / caliptra-rtl",
-      "url": "https://github.com/chipsalliance/caliptra-rtl",
-      "description": "HW Design Collateral for Caliptra RoT IP",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 174,
-      "forks": 113,
+      "forks": 218,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "verilator / verilator",
-      "url": "https://github.com/verilator/verilator",
-      "description": "Verilator open-source SystemVerilog simulator and lint system",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 4237,
-      "forks": 1053,
-      "added_stars": "25 stars this week"
     }
   ]
 }

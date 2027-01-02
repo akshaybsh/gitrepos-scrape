@@ -4,12 +4,7 @@
   <title>GitHub Lean Languages Daily Trending</title>
   <description>Daily Trending of Lean Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:06:15 GMT</pubDate>
-  <item>
-    <title>anthropics / formal-math</title>
-    <link>https://github.com/anthropics/formal-math</link>
-    <description></description>
-  </item>
+  <pubDate>Sat, 02 Jan 2027 08:45:59 GMT</pubDate>
   <item>
     <title>leanprover-community / mathlib4</title>
     <link>https://github.com/leanprover-community/mathlib4</link>
@@ -24,6 +19,11 @@
     <title>google-deepmind / formal-conjectures</title>
     <link>https://github.com/google-deepmind/formal-conjectures</link>
     <description>A collection of formalized statements of conjectures in Lean.</description>
+  </item>
+  <item>
+    <title>anthropics / formal-math</title>
+    <link>https://github.com/anthropics/formal-math</link>
+    <description></description>
   </item>
   <item>
     <title>leanprover-community / physlib</title>
@@ -46,24 +46,24 @@
     <description>Intuitive, type-safe expression quotations for Lean 4.</description>
   </item>
   <item>
-    <title>leanprover-community / ProofWidgets4</title>
-    <link>https://github.com/leanprover-community/ProofWidgets4</link>
-    <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
-  </item>
-  <item>
     <title>leanprover-community / aesop</title>
     <link>https://github.com/leanprover-community/aesop</link>
     <description>White-box automation for Lean 4</description>
   </item>
   <item>
-    <title>leanprover-community / LeanSearchClient</title>
-    <link>https://github.com/leanprover-community/LeanSearchClient</link>
-    <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
+    <title>leanprover-community / ProofWidgets4</title>
+    <link>https://github.com/leanprover-community/ProofWidgets4</link>
+    <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
   </item>
   <item>
     <title>leanprover-community / batteries</title>
     <link>https://github.com/leanprover-community/batteries</link>
     <description>The &quot;batteries included&quot; extended library for the Lean programming language and theorem prover</description>
+  </item>
+  <item>
+    <title>leanprover-community / LeanSearchClient</title>
+    <link>https://github.com/leanprover-community/LeanSearchClient</link>
+    <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
   </item>
   <item>
     <title>leanprover-community / plausible</title>
@@ -81,14 +81,9 @@
     <description>Tool to analyse the import structure of lean projects.</description>
   </item>
   <item>
-    <title>MathePhysics / 4D_Wilson_Loop_RG</title>
-    <link>https://github.com/MathePhysics/4D_Wilson_Loop_RG</link>
-    <description>Computing correlation functions of physical observables of 4D YM by extending Bałaban&#x27;s method to the expectation of renormalised Wilson loops.</description>
-  </item>
-  <item>
-    <title>cslib-community / cslib-frontier</title>
-    <link>https://github.com/cslib-community/cslib-frontier</link>
-    <description>A frontier formalization of all of theoretical computer science built atop CSLib.</description>
+    <title>syoyo / tinygltf</title>
+    <link>https://github.com/syoyo/tinygltf</link>
+    <description>C11 tiny glTF 2.0/2.1 library</description>
   </item>
 </channel>
 </rss>

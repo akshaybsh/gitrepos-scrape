@@ -2,7 +2,7 @@
   "title": "GitHub Llvm Languages Daily Trending",
   "description": "Daily Trending of Llvm Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "llvm / llvm-project",
@@ -10,9 +10,9 @@
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "languageColor": "#185619",
-      "stars": 42053,
-      "forks": 20548,
-      "added_stars": "482 stars this month"
+      "stars": 42061,
+      "forks": 20569,
+      "added_stars": "477 stars this month"
     },
     {
       "title": "steelbrain / metal2vulkan",
@@ -20,9 +20,9 @@
       "description": "Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan",
       "language": "LLVM",
       "languageColor": "#185619",
-      "stars": 448,
-      "forks": 133,
-      "added_stars": "97 stars this month"
+      "stars": 449,
+      "forks": 136,
+      "added_stars": "96 stars this month"
     },
     {
       "title": "intel / llvm",
@@ -33,6 +33,16 @@
       "stars": 1568,
       "forks": 895,
       "added_stars": "12 stars this month"
+    },
+    {
+      "title": "EnzymeAD / Enzyme",
+      "url": "https://github.com/EnzymeAD/Enzyme",
+      "description": "High-performance automatic differentiation of LLVM and MLIR.",
+      "language": "LLVM",
+      "languageColor": "#185619",
+      "stars": 1755,
+      "forks": 215,
+      "added_stars": "17 stars this month"
     }
   ]
 }

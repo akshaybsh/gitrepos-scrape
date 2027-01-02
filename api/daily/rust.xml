@@ -4,11 +4,16 @@
   <title>GitHub Rust Languages Daily Trending</title>
   <description>Daily Trending of Rust Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:01:53 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:40:30 GMT</pubDate>
   <item>
     <title>physicsdolphin / nv-uefi-unlocker</title>
     <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
     <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
+  </item>
+  <item>
+    <title>AlexsJones / llmfit</title>
+    <link>https://github.com/AlexsJones/llmfit</link>
+    <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
   </item>
   <item>
     <title>LadybirdBrowser / ladybird</title>
@@ -16,24 +21,14 @@
     <description>Truly independent web browser</description>
   </item>
   <item>
-    <title>pbakaus / impeccable</title>
-    <link>https://github.com/pbakaus/impeccable</link>
-    <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+    <title>t8y2 / dbx</title>
+    <link>https://github.com/t8y2/dbx</link>
+    <description>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</description>
   </item>
   <item>
-    <title>longbridge / nsh</title>
-    <link>https://github.com/longbridge/nsh</link>
-    <description>Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.</description>
-  </item>
-  <item>
-    <title>jub0t / Concat</title>
-    <link>https://github.com/jub0t/Concat</link>
-    <description>The open-source CapCut alternative (with MCP).</description>
-  </item>
-  <item>
-    <title>thtbee / nectarlink</title>
-    <link>https://github.com/thtbee/nectarlink</link>
-    <description>Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.</description>
+    <title>s1dashu / quiet-md</title>
+    <link>https://github.com/s1dashu/quiet-md</link>
+    <description>Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.</description>
   </item>
   <item>
     <title>dmtrKovalenko / fframes</title>
@@ -41,14 +36,54 @@
     <description>programmatic video rendering framework that is actually fast</description>
   </item>
   <item>
-    <title>harry0703 / MangoDisk</title>
-    <link>https://github.com/harry0703/MangoDisk</link>
-    <description>Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.</description>
+    <title>jazzenchen / agent-hud-open</title>
+    <link>https://github.com/jazzenchen/agent-hud-open</link>
+    <description>A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.</description>
   </item>
   <item>
-    <title>storytold / gridcraft</title>
-    <link>https://github.com/storytold/gridcraft</link>
-    <description>GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.</description>
+    <title>FortoGraphy / prism-download-manager</title>
+    <link>https://github.com/FortoGraphy/prism-download-manager</link>
+    <description>Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.</description>
+  </item>
+  <item>
+    <title>antithesishq / bombadil</title>
+    <link>https://github.com/antithesishq/bombadil</link>
+    <description>Property-based testing for web and terminal UIs</description>
+  </item>
+  <item>
+    <title>jub0t / Concat</title>
+    <link>https://github.com/jub0t/Concat</link>
+    <description>The open-source CapCut alternative (with MCP).</description>
+  </item>
+  <item>
+    <title>kajisho5 / ffmpeg-skill</title>
+    <link>https://github.com/kajisho5/ffmpeg-skill</link>
+    <description>Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.</description>
+  </item>
+  <item>
+    <title>alphaXiv / OpenResearch</title>
+    <link>https://github.com/alphaXiv/OpenResearch</link>
+    <description>Turn your coding agents into research agents</description>
+  </item>
+  <item>
+    <title>fabio-rovai / open-ontologies</title>
+    <link>https://github.com/fabio-rovai/open-ontologies</link>
+    <description>Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.</description>
+  </item>
+  <item>
+    <title>openai / codex</title>
+    <link>https://github.com/openai/codex</link>
+    <description>Coding agent that runs in your terminal</description>
+  </item>
+  <item>
+    <title>pbakaus / impeccable</title>
+    <link>https://github.com/pbakaus/impeccable</link>
+    <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+  </item>
+  <item>
+    <title>AprilNEA / OpenLogi</title>
+    <link>https://github.com/AprilNEA/OpenLogi</link>
+    <description>⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.</description>
   </item>
 </channel>
 </rss>

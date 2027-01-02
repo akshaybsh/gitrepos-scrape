@@ -2,7 +2,7 @@
   "title": "GitHub Llvm Languages Daily Trending",
   "description": "Daily Trending of Llvm Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
       "title": "llvm / llvm-project",
@@ -10,9 +10,19 @@
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "languageColor": "#185619",
-      "stars": 42053,
-      "forks": 20548,
-      "added_stars": "11 stars today"
+      "stars": 42061,
+      "forks": 20569,
+      "added_stars": "19 stars today"
+    },
+    {
+      "title": "steelbrain / metal2vulkan",
+      "url": "https://github.com/steelbrain/metal2vulkan",
+      "description": "Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan",
+      "language": "LLVM",
+      "languageColor": "#185619",
+      "stars": 449,
+      "forks": 136,
+      "added_stars": "1 star today"
     }
   ]
 }

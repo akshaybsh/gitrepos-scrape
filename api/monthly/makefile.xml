@@ -4,12 +4,7 @@
   <title>GitHub Makefile Languages Daily Trending</title>
   <description>Daily Trending of Makefile Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:06:15 GMT</pubDate>
-  <item>
-    <title>ashishb / android-security-awesome</title>
-    <link>https://github.com/ashishb/android-security-awesome</link>
-    <description>A collection of android security related resources</description>
-  </item>
+  <pubDate>Sat, 02 Jan 2027 08:45:59 GMT</pubDate>
   <item>
     <title>openwrt / packages</title>
     <link>https://github.com/openwrt/packages</link>
@@ -24,6 +19,11 @@
     <title>freebsd / freebsd-ports</title>
     <link>https://github.com/freebsd/freebsd-ports</link>
     <description>FreeBSD ports tree (read-only mirror)</description>
+  </item>
+  <item>
+    <title>ashishb / android-security-awesome</title>
+    <link>https://github.com/ashishb/android-security-awesome</link>
+    <description>A collection of android security related resources</description>
   </item>
   <item>
     <title>geneontology / go-ontology</title>
@@ -41,14 +41,19 @@
     <description>OpenTelemetry protocol (OTLP) specification and Protobuf definitions</description>
   </item>
   <item>
+    <title>SynoCommunity / spksrc</title>
+    <link>https://github.com/SynoCommunity/spksrc</link>
+    <description>Cross compilation framework to create native packages for the Synology&#x27;s NAS</description>
+  </item>
+  <item>
     <title>awesome-selfhosted / awesome-selfhosted-data</title>
     <link>https://github.com/awesome-selfhosted/awesome-selfhosted-data</link>
     <description>machine-readable data for https://awesome-selfhosted.net</description>
   </item>
   <item>
-    <title>SynoCommunity / spksrc</title>
-    <link>https://github.com/SynoCommunity/spksrc</link>
-    <description>Cross compilation framework to create native packages for the Synology&#x27;s NAS</description>
+    <title>dbt-labs / dbt-utils</title>
+    <link>https://github.com/dbt-labs/dbt-utils</link>
+    <description>Utility functions for dbt projects.</description>
   </item>
   <item>
     <title>ROCKNIX / distribution</title>
@@ -61,19 +66,14 @@
     <description>A Video Surveillance OS For Single-board Computers</description>
   </item>
   <item>
-    <title>dbt-labs / dbt-utils</title>
-    <link>https://github.com/dbt-labs/dbt-utils</link>
-    <description>Utility functions for dbt projects.</description>
-  </item>
-  <item>
     <title>duhow / xiaoai-patch</title>
     <link>https://github.com/duhow/xiaoai-patch</link>
     <description>Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A</description>
   </item>
   <item>
-    <title>pfsense / FreeBSD-ports</title>
-    <link>https://github.com/pfsense/FreeBSD-ports</link>
-    <description>FreeBSD ports tree with pfSense changes</description>
+    <title>shaaravraghu / ClipWallet</title>
+    <link>https://github.com/shaaravraghu/ClipWallet</link>
+    <description>Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!</description>
   </item>
   <item>
     <title>cncf / people</title>
@@ -81,9 +81,14 @@
     <description>Stores the data that will populate the various people listings on cncf.io</description>
   </item>
   <item>
-    <title>shaaravraghu / ClipWallet</title>
-    <link>https://github.com/shaaravraghu/ClipWallet</link>
-    <description>Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!</description>
+    <title>PartialVolume / shredos.x86_64</title>
+    <link>https://github.com/PartialVolume/shredos.x86_64</link>
+    <description>Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com</description>
+  </item>
+  <item>
+    <title>qmk / qmk_userspace</title>
+    <link>https://github.com/qmk/qmk_userspace</link>
+    <description>Userspace for the open-source QMK keyboard firmware.</description>
   </item>
   <item>
     <title>sidpalas / devops-directive-docker-course</title>
@@ -94,11 +99,6 @@
     <title>thenullastris / Zenith-Launcher</title>
     <link>https://github.com/thenullastris/Zenith-Launcher</link>
     <description>A Minecraft: Java Edition Launcher for iOS based on PojavLauncher</description>
-  </item>
-  <item>
-    <title>qmk / qmk_userspace</title>
-    <link>https://github.com/qmk/qmk_userspace</link>
-    <description>Userspace for the open-source QMK keyboard firmware.</description>
   </item>
 </channel>
 </rss>

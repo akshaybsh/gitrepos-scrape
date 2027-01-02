@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "bazelbuild / rules_rust",
@@ -12,7 +12,7 @@
       "languageColor": "#76d275",
       "stars": 864,
       "forks": 709,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "tronbyt / apps",
@@ -21,7 +21,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 74,
-      "forks": 191,
+      "forks": 192,
       "added_stars": "0 stars this week"
     },
     {
@@ -35,34 +35,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 407,
-      "forks": 1030,
-      "added_stars": "2 stars this week"
-    },
-    {
       "title": "tilt-dev / tilt-extensions",
       "url": "https://github.com/tilt-dev/tilt-extensions",
       "description": "Extensions for Tilt",
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 245,
-      "forks": 196,
+      "forks": 195,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
+      "title": "immich-app / immich-charts",
+      "url": "https://github.com/immich-app/immich-charts",
+      "description": "Helm chart implementation of Immich",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8886,
-      "forks": 2641,
-      "added_stars": "11 stars this week"
+      "stars": 372,
+      "forks": 110,
+      "added_stars": "1 star this week"
     },
     {
       "title": "bazel-contrib / toolchains_llvm",
@@ -73,6 +63,16 @@
       "stars": 375,
       "forks": 294,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "bazelbuild / apple_support",
+      "url": "https://github.com/bazelbuild/apple_support",
+      "description": "Apple support for Bazel rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 111,
+      "forks": 81,
+      "added_stars": "0 stars this week"
     }
   ]
 }

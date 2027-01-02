@@ -2,47 +2,17 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
-    {
-      "title": "phoenixframework / phoenix",
-      "url": "https://github.com/phoenixframework/phoenix",
-      "description": "Peace of mind from prototype to production",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 23244,
-      "forks": 3154,
-      "added_stars": "3 stars today"
-    },
     {
       "title": "plausible / analytics",
       "url": "https://github.com/plausible/analytics",
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 30283,
-      "forks": 1995,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "livebook-dev / livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 6150,
-      "forks": 558,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "carverauto / serviceradar",
-      "url": "https://github.com/carverauto/serviceradar",
-      "description": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 947,
-      "forks": 8,
-      "added_stars": "1 star today"
+      "stars": 30295,
+      "forks": 1994,
+      "added_stars": "13 stars today"
     },
     {
       "title": "teslamate-org / teslamate",
@@ -50,19 +20,9 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 9481,
-      "forks": 1073,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "elixir-lang / elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 26835,
-      "forks": 3568,
-      "added_stars": "1 star today"
+      "stars": 9487,
+      "forks": 1074,
+      "added_stars": "7 stars today"
     },
     {
       "title": "supabase / realtime",
@@ -70,29 +30,9 @@
       "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 7716,
+      "stars": 7717,
       "forks": 506,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "rrrene / credo",
-      "url": "https://github.com/rrrene/credo",
-      "description": "A static code analysis tool for the Elixir language with a focus on code consistency and teaching.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 5244,
-      "forks": 470,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "firezone / firezone",
-      "url": "https://github.com/firezone/firezone",
-      "description": "Blazing-fast remote access",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": 9241,
-      "forks": 471,
-      "added_stars": "5 stars today"
+      "added_stars": "0 stars today"
     },
     {
       "title": "tuist / tuist",
@@ -100,9 +40,59 @@
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": 5900,
-      "forks": 793,
+      "stars": 5901,
+      "forks": 795,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "blockscout / blockscout",
+      "url": "https://github.com/blockscout/blockscout",
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 4814,
+      "forks": 3249,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "kieraneglin / pinchflat",
+      "url": "https://github.com/kieraneglin/pinchflat",
+      "description": "Your next YouTube media manager",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 5524,
+      "forks": 185,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "livebook-dev / livebook",
+      "url": "https://github.com/livebook-dev/livebook",
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 6157,
+      "forks": 558,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "hypervm-sh / hyper",
+      "url": "https://github.com/hypervm-sh/hyper",
+      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 318,
+      "forks": 24,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "phoenixframework / phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": 23246,
+      "forks": 3156,
+      "added_stars": "2 stars today"
     }
   ]
 }

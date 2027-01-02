@@ -4,16 +4,11 @@
   <title>GitHub Ruby Languages Daily Trending</title>
   <description>Daily Trending of Ruby Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:04:05 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:42:41 GMT</pubDate>
   <item>
-    <title>github-linguist / linguist</title>
-    <link>https://github.com/github-linguist/linguist</link>
-    <description>Language Savant. If your repository&#x27;s language is being reported incorrectly, send us a pull request!</description>
-  </item>
-  <item>
-    <title>rails / rails</title>
-    <link>https://github.com/rails/rails</link>
-    <description>Ruby on Rails</description>
+    <title>Freika / dawarich</title>
+    <link>https://github.com/Freika/dawarich</link>
+    <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
   </item>
   <item>
     <title>mastodon / mastodon</title>
@@ -26,39 +21,19 @@
     <description>The Ruby Programming Language</description>
   </item>
   <item>
+    <title>rails / rails</title>
+    <link>https://github.com/rails/rails</link>
+    <description>Ruby on Rails</description>
+  </item>
+  <item>
+    <title>github-linguist / linguist</title>
+    <link>https://github.com/github-linguist/linguist</link>
+    <description>Language Savant. If your repository&#x27;s language is being reported incorrectly, send us a pull request!</description>
+  </item>
+  <item>
     <title>huginn / huginn</title>
     <link>https://github.com/huginn/huginn</link>
     <description>Create agents that monitor and act on your behalf. Your agents are standing by!</description>
-  </item>
-  <item>
-    <title>Freika / dawarich</title>
-    <link>https://github.com/Freika/dawarich</link>
-    <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
-  </item>
-  <item>
-    <title>fastlane / fastlane</title>
-    <link>https://github.com/fastlane/fastlane</link>
-    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
-  </item>
-  <item>
-    <title>Homebrew / homebrew-core</title>
-    <link>https://github.com/Homebrew/homebrew-core</link>
-    <description>🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere</description>
-  </item>
-  <item>
-    <title>Homebrew / homebrew-cask</title>
-    <link>https://github.com/Homebrew/homebrew-cask</link>
-    <description>🍻 Default casks (upstream binary packages) for the package manager for everywhere</description>
-  </item>
-  <item>
-    <title>rapid7 / metasploit-framework</title>
-    <link>https://github.com/rapid7/metasploit-framework</link>
-    <description>Metasploit Framework</description>
-  </item>
-  <item>
-    <title>spree / spree</title>
-    <link>https://github.com/spree/spree</link>
-    <description>Open Source Platform for DTC, B2B Commerce, Marketplaces &amp; Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.</description>
   </item>
   <item>
     <title>Homebrew / brew</title>
@@ -66,14 +41,19 @@
     <description>🍺 The Package Manager for Everywhere</description>
   </item>
   <item>
+    <title>Homebrew / homebrew-cask</title>
+    <link>https://github.com/Homebrew/homebrew-cask</link>
+    <description>🍻 Default casks (upstream binary packages) for the package manager for everywhere</description>
+  </item>
+  <item>
+    <title>Homebrew / homebrew-core</title>
+    <link>https://github.com/Homebrew/homebrew-core</link>
+    <description>🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere</description>
+  </item>
+  <item>
     <title>community / community</title>
     <link>https://github.com/community/community</link>
     <description>Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!</description>
-  </item>
-  <item>
-    <title>rubocop / rubocop</title>
-    <link>https://github.com/rubocop/rubocop</link>
-    <description>A Ruby static code analyzer and formatter, based on the community Ruby style guide.</description>
   </item>
   <item>
     <title>discourse / discourse</title>
@@ -81,14 +61,14 @@
     <description>A platform for community discussion. Free, open, simple.</description>
   </item>
   <item>
-    <title>GSA-TTS / identity-idp</title>
-    <link>https://github.com/GSA-TTS/identity-idp</link>
-    <description>Login.gov Core App: Identity Provider (IdP)</description>
+    <title>rapid7 / metasploit-framework</title>
+    <link>https://github.com/rapid7/metasploit-framework</link>
+    <description>Metasploit Framework</description>
   </item>
   <item>
-    <title>jekyll / jekyll</title>
-    <link>https://github.com/jekyll/jekyll</link>
-    <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
+    <title>fastlane / fastlane</title>
+    <link>https://github.com/fastlane/fastlane</link>
+    <description>🚀 The easiest way to automate building and releasing your iOS and Android apps</description>
   </item>
   <item>
     <title>fluent / fluentd</title>
@@ -96,14 +76,29 @@
     <description>Fluentd: Unified Logging Layer (project under CNCF)</description>
   </item>
   <item>
-    <title>ruby / rubygems</title>
-    <link>https://github.com/ruby/rubygems</link>
-    <description>Library packaging and distribution for Ruby.</description>
+    <title>spree / spree</title>
+    <link>https://github.com/spree/spree</link>
+    <description>Open Source Platform for DTC, B2B Commerce, Marketplaces &amp; Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.</description>
   </item>
   <item>
-    <title>activeadmin / activeadmin</title>
-    <link>https://github.com/activeadmin/activeadmin</link>
-    <description>The administration framework for Ruby on Rails applications.</description>
+    <title>GSA-TTS / identity-idp</title>
+    <link>https://github.com/GSA-TTS/identity-idp</link>
+    <description>Login.gov Core App: Identity Provider (IdP)</description>
+  </item>
+  <item>
+    <title>Maruno17 / pokemon-essentials</title>
+    <link>https://github.com/Maruno17/pokemon-essentials</link>
+    <description>A heavily modified RPG Maker XP game project that makes the game play like a Pokémon game. Not a full project in itself; this repo is to be added into an existing RMXP game project.</description>
+  </item>
+  <item>
+    <title>rubocop / rubocop</title>
+    <link>https://github.com/rubocop/rubocop</link>
+    <description>A Ruby static code analyzer and formatter, based on the community Ruby style guide.</description>
+  </item>
+  <item>
+    <title>jekyll / jekyll</title>
+    <link>https://github.com/jekyll/jekyll</link>
+    <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
   </item>
   <item>
     <title>chatwoot / chatwoot</title>
@@ -111,14 +106,19 @@
     <description>Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬</description>
   </item>
   <item>
-    <title>shakacode / react_on_rails</title>
-    <link>https://github.com/shakacode/react_on_rails</link>
-    <description>Integration of React + Webpack + Rails including server-side rendering of React, enabling a better developer experience and faster client performance.</description>
+    <title>solidusio / solidus</title>
+    <link>https://github.com/solidusio/solidus</link>
+    <description>🛒 Solidus, the open-source eCommerce framework for industry trailblazers.</description>
   </item>
   <item>
-    <title>sidekiq / sidekiq</title>
-    <link>https://github.com/sidekiq/sidekiq</link>
-    <description>Simple, efficient background processing for Ruby</description>
+    <title>activeadmin / activeadmin</title>
+    <link>https://github.com/activeadmin/activeadmin</link>
+    <description>The administration framework for Ruby on Rails applications.</description>
+  </item>
+  <item>
+    <title>alphagov / govuk_publishing_components</title>
+    <link>https://github.com/alphagov/govuk_publishing_components</link>
+    <description>A gem to document and distribute frontend components for GOV.UK applications</description>
   </item>
 </channel>
 </rss>

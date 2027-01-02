@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "Gamer92000 / echo-dot-assist",
@@ -10,9 +10,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4861,
-      "forks": 432,
-      "added_stars": "1,532 stars this week"
+      "stars": 4978,
+      "forks": 442,
+      "added_stars": "1,356 stars this week"
     },
     {
       "title": "tr4m0ryp / tr4mpass",
@@ -20,19 +20,9 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 2144,
-      "forks": 532,
-      "added_stars": "331 stars this week"
-    },
-    {
-      "title": "ESPARGOS / esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2293,
-      "forks": 355,
-      "added_stars": "258 stars this week"
+      "stars": 2152,
+      "forks": 533,
+      "added_stars": "214 stars this week"
     },
     {
       "title": "opa334 / Dopamine",
@@ -40,59 +30,19 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 7856,
-      "forks": 6667,
-      "added_stars": "159 stars this week"
+      "stars": 7882,
+      "forks": 6674,
+      "added_stars": "184 stars this week"
     },
     {
-      "title": "apache / nuttx",
-      "url": "https://github.com/apache/nuttx",
-      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "title": "ESPARGOS / esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4197,
-      "forks": 1873,
-      "added_stars": "15 stars this week"
-    },
-    {
-      "title": "darktable-org / darktable",
-      "url": "https://github.com/darktable-org/darktable",
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 13906,
-      "forks": 1581,
-      "added_stars": "97 stars this week"
-    },
-    {
-      "title": "libuv / libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 27426,
-      "forks": 4072,
-      "added_stars": "31 stars this week"
-    },
-    {
-      "title": "HandBrake / HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 25706,
-      "forks": 1822,
-      "added_stars": "176 stars this week"
-    },
-    {
-      "title": "drakmor / nanoDNS",
-      "url": "https://github.com/drakmor/nanoDNS",
-      "description": "Playstation 4/5 DNS proxy server",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 965,
-      "forks": 45,
-      "added_stars": "191 stars this week"
+      "stars": 2321,
+      "forks": 362,
+      "added_stars": "249 stars this week"
     },
     {
       "title": "itsPLK / ps5-payload-manager",
@@ -100,9 +50,79 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 1210,
-      "forks": 115,
-      "added_stars": "99 stars this week"
+      "stars": 1225,
+      "forks": 117,
+      "added_stars": "105 stars this week"
+    },
+    {
+      "title": "effekseer / Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 3091,
+      "forks": 536,
+      "added_stars": "215 stars this week"
+    },
+    {
+      "title": "HandBrake / HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description": "HandBrake's development repository",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 25733,
+      "forks": 1822,
+      "added_stars": "181 stars this week"
+    },
+    {
+      "title": "meta / muse-gadget-sdk",
+      "url": "https://github.com/meta/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 3641,
+      "forks": 916,
+      "added_stars": "169 stars this week"
+    },
+    {
+      "title": "libuv / libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 27427,
+      "forks": 4073,
+      "added_stars": "28 stars this week"
+    },
+    {
+      "title": "luka-dev / mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 931,
+      "forks": 131,
+      "added_stars": "149 stars this week"
+    },
+    {
+      "title": "darktable-org / darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "description": "darktable is an open source photography workflow application and raw developer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 13921,
+      "forks": 1585,
+      "added_stars": "89 stars this week"
+    },
+    {
+      "title": "drakmor / nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 983,
+      "forks": 45,
+      "added_stars": "170 stars this week"
     }
   ]
 }

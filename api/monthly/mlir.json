@@ -2,7 +2,7 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "triton-lang / triton",
@@ -10,9 +10,9 @@
       "description": "Development repository for the Triton language and compiler",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": 20851,
-      "forks": 3587,
-      "added_stars": "205 stars this month"
+      "stars": 20855,
+      "forks": 3593,
+      "added_stars": "207 stars this month"
     },
     {
       "title": "facebookexperimental / triton",
@@ -22,7 +22,17 @@
       "languageColor": "#5EC8DB",
       "stars": 217,
       "forks": 100,
-      "added_stars": "6 stars this month"
+      "added_stars": "4 stars this month"
+    },
+    {
+      "title": "google / heir",
+      "url": "https://github.com/google/heir",
+      "description": "The compiler for homomorphic encryption",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": 967,
+      "forks": 184,
+      "added_stars": "12 stars this month"
     },
     {
       "title": "triton-lang / triton-ascend",
@@ -32,17 +42,7 @@
       "languageColor": "#5EC8DB",
       "stars": 246,
       "forks": 365,
-      "added_stars": "22 stars this month"
-    },
-    {
-      "title": "google / heir",
-      "url": "https://github.com/google/heir",
-      "description": "The compiler for homomorphic encryption",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": 966,
-      "forks": 184,
-      "added_stars": "12 stars this month"
+      "added_stars": "21 stars this month"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "alibaba / open-code-review",
@@ -10,19 +10,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 62454,
-      "forks": 4870,
-      "added_stars": "1,872 stars this week"
-    },
-    {
-      "title": "HuskerMinion / techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2585,
-      "forks": 306,
-      "added_stars": "475 stars this week"
+      "stars": 62497,
+      "forks": 4871,
+      "added_stars": "1,385 stars this week"
     },
     {
       "title": "armanlife / arman-vpn-client",
@@ -30,9 +20,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3523,
-      "forks": 200,
-      "added_stars": "1,377 stars this week"
+      "stars": 3706,
+      "forks": 209,
+      "added_stars": "1,325 stars this week"
     },
     {
       "title": "infiniflow / ragflow",
@@ -40,19 +30,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 97498,
-      "forks": 11958,
-      "added_stars": "1,656 stars this week"
-    },
-    {
-      "title": "margbug01 / OpenBar",
-      "url": "https://github.com/margbug01/OpenBar",
-      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1353,
-      "forks": 264,
-      "added_stars": "610 stars this week"
+      "stars": 97553,
+      "forks": 11977,
+      "added_stars": "1,707 stars this week"
     },
     {
       "title": "binwiederhier / ntfy",
@@ -60,39 +40,19 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 36631,
-      "forks": 1875,
-      "added_stars": "195 stars this week"
-    },
-    {
-      "title": "misakano7545 / workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2584,
-      "forks": 627,
-      "added_stars": "304 stars this week"
+      "stars": 36847,
+      "forks": 1889,
+      "added_stars": "349 stars this week"
     },
     {
       "title": "BaaRai / ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61245,
-      "forks": 22108,
-      "added_stars": "9,366 stars this week"
-    },
-    {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12835,
-      "forks": 4750,
-      "added_stars": "177 stars this week"
+      "stars": 62127,
+      "forks": 22454,
+      "added_stars": "9,295 stars this week"
     },
     {
       "title": "vllm-project / semantic-router",
@@ -100,19 +60,79 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 7089,
-      "forks": 1311,
-      "added_stars": "178 stars this week"
+      "stars": 7112,
+      "forks": 1315,
+      "added_stars": "177 stars this week"
     },
     {
-      "title": "89luca89 / distrobox",
-      "url": "https://github.com/89luca89/distrobox",
-      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "title": "margbug01 / OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 13406,
-      "forks": 585,
-      "added_stars": "215 stars this week"
+      "stars": 1399,
+      "forks": 278,
+      "added_stars": "495 stars this week"
+    },
+    {
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12850,
+      "forks": 4772,
+      "added_stars": "181 stars this week"
+    },
+    {
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2617,
+      "forks": 312,
+      "added_stars": "391 stars this week"
+    },
+    {
+      "title": "google / osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12760,
+      "forks": 985,
+      "added_stars": "507 stars this week"
+    },
+    {
+      "title": "misakano7545 / workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2614,
+      "forks": 631,
+      "added_stars": "274 stars this week"
+    },
+    {
+      "title": "Silo-Server / silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1709,
+      "forks": 169,
+      "added_stars": "140 stars this week"
+    },
+    {
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9242,
+      "forks": 626,
+      "added_stars": "538 stars this week"
     },
     {
       "title": "netbirdio / netbird",
@@ -120,19 +140,19 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 32475,
-      "forks": 2005,
-      "added_stars": "413 stars this week"
+      "stars": 32514,
+      "forks": 2013,
+      "added_stars": "421 stars this week"
     },
     {
-      "title": "crowdsecurity / crowdsec",
-      "url": "https://github.com/crowdsecurity/crowdsec",
-      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+      "title": "google-gemini / gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 16479,
-      "forks": 835,
-      "added_stars": "162 stars this week"
+      "stars": 6485,
+      "forks": 485,
+      "added_stars": "661 stars this week"
     },
     {
       "title": "ethereum / go-ethereum",
@@ -141,18 +161,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": 51528,
-      "forks": 22102,
-      "added_stars": "32 stars this week"
-    },
-    {
-      "title": "Silo-Server / silo-server",
-      "url": "https://github.com/Silo-Server/silo-server",
-      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1682,
-      "forks": 168,
-      "added_stars": "113 stars this week"
+      "forks": 22100,
+      "added_stars": "27 stars this week"
     },
     {
       "title": "danielmiessler / Fabric",
@@ -160,49 +170,29 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 45054,
-      "forks": 4480,
-      "added_stars": "70 stars this week"
+      "stars": 45057,
+      "forks": 4485,
+      "added_stars": "69 stars this week"
     },
     {
-      "title": "wailsapp / wails",
-      "url": "https://github.com/wailsapp/wails",
-      "description": "Create beautiful applications using Go",
+      "title": "gin-gonic / gin",
+      "url": "https://github.com/gin-gonic/gin",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 37475,
-      "forks": 2010,
-      "added_stars": "88 stars this week"
+      "stars": 89920,
+      "forks": 8931,
+      "added_stars": "131 stars this week"
     },
     {
-      "title": "gastownhall / gascity",
-      "url": "https://github.com/gastownhall/gascity",
-      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "title": "superplanehq / superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building your software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1759,
-      "forks": 531,
-      "added_stars": "47 stars this week"
-    },
-    {
-      "title": "bex-co / bex",
-      "url": "https://github.com/bex-co/bex",
-      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3074,
-      "forks": 223,
-      "added_stars": "917 stars this week"
-    },
-    {
-      "title": "kubernetes / kubernetes",
-      "url": "https://github.com/kubernetes/kubernetes",
-      "description": "Production-Grade Container Scheduling and Management",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 128102,
-      "forks": 44665,
-      "added_stars": "314 stars this week"
+      "stars": 11420,
+      "forks": 813,
+      "added_stars": "754 stars this week"
     }
   ]
 }

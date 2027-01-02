@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
       "title": "karpathy / llm.c",
@@ -10,9 +10,9 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31833,
-      "forks": 3884,
-      "added_stars": "13 stars today"
+      "stars": 31844,
+      "forks": 3883,
+      "added_stars": "9 stars today"
     },
     {
       "title": "flashinfer-ai / flashinfer",
@@ -20,29 +20,9 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7209,
-      "forks": 2091,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 10563,
-      "forks": 1603,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "NVIDIA / cuopt",
-      "url": "https://github.com/NVIDIA/cuopt",
-      "description": "GPU accelerated decision optimization",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 1229,
-      "forks": 290,
-      "added_stars": "1 star today"
+      "stars": 7217,
+      "forks": 2099,
+      "added_stars": "7 stars today"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -50,28 +30,28 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 9306,
+      "stars": 9309,
       "forks": 1637,
-      "added_stars": "1 star today"
+      "added_stars": "2 stars today"
     },
     {
-      "title": "NVIDIA / nccl-tests",
-      "url": "https://github.com/NVIDIA/nccl-tests",
-      "description": "NCCL Tests",
+      "title": "NVIDIA / cuvs",
+      "url": "https://github.com/NVIDIA/cuvs",
+      "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1728,
-      "forks": 419,
-      "added_stars": "0 stars today"
+      "stars": 926,
+      "forks": 291,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "wjsghk7664 / VoltaXceed",
-      "url": "https://github.com/wjsghk7664/VoltaXceed",
-      "description": "Standalone C++20/CUDA 3-tier (VRAM/RAM/SSD) LLM inference engine dedicated to NVIDIA Volta (sm_70: Tesla V100 & Titan V)",
+      "title": "deepseek-ai / DeepEP",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31,
-      "forks": 8,
+      "stars": 10568,
+      "forks": 1604,
       "added_stars": "4 stars today"
     }
   ]

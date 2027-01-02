@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "OpenZeppelin / openzeppelin-contracts",
@@ -10,9 +10,9 @@
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 27400,
-      "forks": 12433,
-      "added_stars": "63 stars this month"
+      "stars": 27399,
+      "forks": 12432,
+      "added_stars": "64 stars this month"
     },
     {
       "title": "foundry-rs / forge-std",
@@ -21,8 +21,18 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 1066,
-      "forks": 565,
+      "forks": 566,
       "added_stars": "5 stars this month"
+    },
+    {
+      "title": "ethereum / ERCs",
+      "url": "https://github.com/ethereum/ERCs",
+      "description": "The Ethereum Request for Comment repository",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 788,
+      "forks": 1167,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "a16z / erc4626-tests",
@@ -35,16 +45,6 @@
       "added_stars": "6 stars this month"
     },
     {
-      "title": "ethereum / ERCs",
-      "url": "https://github.com/ethereum/ERCs",
-      "description": "The Ethereum Request for Comment repository",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 788,
-      "forks": 1167,
-      "added_stars": "13 stars this month"
-    },
-    {
       "title": "dapphub / ds-test",
       "url": "https://github.com/dapphub/ds-test",
       "description": "Assertions, equality checks and other test helpers",
@@ -55,6 +55,16 @@
       "added_stars": "0 stars this month"
     },
     {
+      "title": "Uniswap / v4-core",
+      "url": "https://github.com/Uniswap/v4-core",
+      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 2563,
+      "forks": 1356,
+      "added_stars": "9 stars this month"
+    },
+    {
       "title": "bnb-chain / BEPs",
       "url": "https://github.com/bnb-chain/BEPs",
       "description": "BNB Evolution Proposals",
@@ -63,16 +73,6 @@
       "stars": 999,
       "forks": 690,
       "added_stars": "11 stars this month"
-    },
-    {
-      "title": "Uniswap / v4-core",
-      "url": "https://github.com/Uniswap/v4-core",
-      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 2563,
-      "forks": 1356,
-      "added_stars": "10 stars this month"
     },
     {
       "title": "Uniswap / permit2",
@@ -95,16 +95,6 @@
       "added_stars": "6 stars this month"
     },
     {
-      "title": "base / commerce-payments",
-      "url": "https://github.com/base/commerce-payments",
-      "description": "Onchain authorization and capture for trust-minimized commerce.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 162,
-      "forks": 63,
-      "added_stars": "13 stars this month"
-    },
-    {
       "title": "transmissions11 / solmate",
       "url": "https://github.com/transmissions11/solmate",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
@@ -112,7 +102,7 @@
       "languageColor": "#AA6746",
       "stars": 4288,
       "forks": 701,
-      "added_stars": "5 stars this month"
+      "added_stars": "6 stars this month"
     },
     {
       "title": "OpenZeppelin / openzeppelin-foundry-upgrades",
@@ -133,6 +123,16 @@
       "stars": 915,
       "forks": 681,
       "added_stars": "7 stars this month"
+    },
+    {
+      "title": "aave / aave-v4",
+      "url": "https://github.com/aave/aave-v4",
+      "description": "Aave V4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 235,
+      "forks": 150,
+      "added_stars": "11 stars this month"
     }
   ]
 }

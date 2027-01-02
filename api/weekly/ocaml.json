@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Daily Trending",
   "description": "Daily Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "janestreet / magic-trace",
@@ -10,9 +10,9 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 6640,
-      "forks": 275,
-      "added_stars": "92 stars this week"
+      "stars": 6655,
+      "forks": 276,
+      "added_stars": "103 stars this week"
     },
     {
       "title": "opengrep / opengrep",
@@ -20,19 +20,9 @@
       "description": "🔎 Static code analysis engine to find security issues in code.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 3583,
+      "stars": 3586,
       "forks": 317,
       "added_stars": "29 stars this week"
-    },
-    {
-      "title": "ocaml / dune",
-      "url": "https://github.com/ocaml/dune",
-      "description": "Fast, portable, and composable build system for OCaml.",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": 1962,
-      "forks": 524,
-      "added_stars": "5 stars this week"
     },
     {
       "title": "ocaml / ocaml",
@@ -42,7 +32,7 @@
       "languageColor": "#ef7a08",
       "stars": 6696,
       "forks": 1344,
-      "added_stars": "14 stars this week"
+      "added_stars": "15 stars this week"
     },
     {
       "title": "MinaProtocol / mina",
@@ -53,16 +43,6 @@
       "stars": 2130,
       "forks": 583,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "rocq-prover / rocq",
-      "url": "https://github.com/rocq-prover/rocq",
-      "description": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": 5735,
-      "forks": 787,
-      "added_stars": "11 stars this week"
     },
     {
       "title": "rescript-lang / rescript",
@@ -82,7 +62,17 @@
       "languageColor": "#ef7a08",
       "stars": 1005,
       "forks": 224,
-      "added_stars": "9 stars this week"
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "rocq-prover / rocq",
+      "url": "https://github.com/rocq-prover/rocq",
+      "description": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": 5738,
+      "forks": 787,
+      "added_stars": "13 stars this week"
     },
     {
       "title": "ocaml / opam",
@@ -92,17 +82,17 @@
       "languageColor": "#ef7a08",
       "stars": 1395,
       "forks": 414,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
     },
     {
-      "title": "savonet / liquidsoap",
-      "url": "https://github.com/savonet/liquidsoap",
-      "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
+      "title": "ocaml / dune",
+      "url": "https://github.com/ocaml/dune",
+      "description": "Fast, portable, and composable build system for OCaml.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 1787,
-      "forks": 166,
-      "added_stars": "5 stars this week"
+      "stars": 1962,
+      "forks": 524,
+      "added_stars": "4 stars this week"
     },
     {
       "title": "meta / infer",
@@ -110,9 +100,39 @@
       "description": "A static analyzer for Java, C, C++, and Objective-C",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": 15806,
+      "stars": 15807,
       "forks": 2109,
       "added_stars": "8 stars this week"
+    },
+    {
+      "title": "savonet / liquidsoap",
+      "url": "https://github.com/savonet/liquidsoap",
+      "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": 1788,
+      "forks": 166,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "stategraph / stategraph",
+      "url": "https://github.com/stategraph/stategraph",
+      "description": "Open source Terraform and OpenTofu pull request automation",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": 1352,
+      "forks": 84,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "AeneasVerif / aeneas",
+      "url": "https://github.com/AeneasVerif/aeneas",
+      "description": "A verification toolchain for Rust programs",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": 1631,
+      "forks": 216,
+      "added_stars": "41 stars this week"
     }
   ]
 }

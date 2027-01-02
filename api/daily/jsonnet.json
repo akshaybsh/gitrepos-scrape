@@ -2,17 +2,27 @@
   "title": "GitHub Jsonnet Languages Daily Trending",
   "description": "Daily Trending of Jsonnet Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
+    {
+      "title": "google / jsonnet",
+      "url": "https://github.com/google/jsonnet",
+      "description": "Jsonnet - The data templating language",
+      "language": "Jsonnet",
+      "languageColor": "#0064bd",
+      "stars": 7615,
+      "forks": 491,
+      "added_stars": "0 stars today"
+    },
     {
       "title": "prometheus-operator / kube-prometheus",
       "url": "https://github.com/prometheus-operator/kube-prometheus",
       "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
       "language": "Jsonnet",
       "languageColor": "#0064bd",
-      "stars": 7768,
-      "forks": 2052,
-      "added_stars": "2 stars today"
+      "stars": 7769,
+      "forks": 2053,
+      "added_stars": "1 star today"
     }
   ]
 }

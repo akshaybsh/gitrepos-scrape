@@ -4,7 +4,7 @@
   <title>GitHub Vim-script Languages Daily Trending</title>
   <description>Daily Trending of Vim-script Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:04:05 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:42:41 GMT</pubDate>
   <item>
     <title>vim / vim</title>
     <link>https://github.com/vim/vim</link>
@@ -16,14 +16,14 @@
     <description>The undo history visualizer for VIM</description>
   </item>
   <item>
+    <title>wsdjeg / SpaceVim</title>
+    <link>https://github.com/wsdjeg/SpaceVim</link>
+    <description>A modular configuration of Vim and Neovim</description>
+  </item>
+  <item>
     <title>neovim / neovim</title>
     <link>https://github.com/neovim/neovim</link>
     <description>Vim-fork focused on extensibility and usability</description>
-  </item>
-  <item>
-    <title>preservim / nerdtree</title>
-    <link>https://github.com/preservim/nerdtree</link>
-    <description>A tree explorer plugin for vim.</description>
   </item>
   <item>
     <title>preservim / tagbar</title>
@@ -31,14 +31,14 @@
     <description>Vim plugin that displays tags in a window, ordered by scope</description>
   </item>
   <item>
+    <title>kristijanhusak / vim-dadbod-ui</title>
+    <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
+    <description>Simple UI for https://github.com/tpope/vim-dadbod</description>
+  </item>
+  <item>
     <title>dense-analysis / ale</title>
     <link>https://github.com/dense-analysis/ale</link>
     <description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
-  </item>
-  <item>
-    <title>vim-airline / vim-airline</title>
-    <link>https://github.com/vim-airline/vim-airline</link>
-    <description>lean &amp; mean status/tabline for vim that&#x27;s light as air</description>
   </item>
   <item>
     <title>junegunn / vim-plug</title>
@@ -46,24 +46,19 @@
     <description>🌺 Minimalist Vim Plugin Manager</description>
   </item>
   <item>
-    <title>github / copilot.vim</title>
-    <link>https://github.com/github/copilot.vim</link>
-    <description>Neovim plugin for GitHub Copilot</description>
+    <title>preservim / nerdtree</title>
+    <link>https://github.com/preservim/nerdtree</link>
+    <description>A tree explorer plugin for vim.</description>
   </item>
   <item>
-    <title>kristijanhusak / vim-dadbod-ui</title>
-    <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
-    <description>Simple UI for https://github.com/tpope/vim-dadbod</description>
+    <title>vim-airline / vim-airline</title>
+    <link>https://github.com/vim-airline/vim-airline</link>
+    <description>lean &amp; mean status/tabline for vim that&#x27;s light as air</description>
   </item>
   <item>
-    <title>tpope / vim-commentary</title>
-    <link>https://github.com/tpope/vim-commentary</link>
-    <description>commentary.vim: comment stuff out</description>
-  </item>
-  <item>
-    <title>tpope / vim-rhubarb</title>
-    <link>https://github.com/tpope/vim-rhubarb</link>
-    <description>rhubarb.vim: GitHub extension for fugitive.vim</description>
+    <title>VundleVim / Vundle.vim</title>
+    <link>https://github.com/VundleVim/Vundle.vim</link>
+    <description>Vundle, the plug-in manager for Vim</description>
   </item>
   <item>
     <title>derekhe / msfs2020-map-enhancement</title>
@@ -71,14 +66,19 @@
     <description>MSFS2020 Map Enhancement</description>
   </item>
   <item>
-    <title>vim-airline / vim-airline-themes</title>
-    <link>https://github.com/vim-airline/vim-airline-themes</link>
-    <description>A collection of themes for vim-airline</description>
+    <title>tpope / vim-commentary</title>
+    <link>https://github.com/tpope/vim-commentary</link>
+    <description>commentary.vim: comment stuff out</description>
   </item>
   <item>
-    <title>VundleVim / Vundle.vim</title>
-    <link>https://github.com/VundleVim/Vundle.vim</link>
-    <description>Vundle, the plug-in manager for Vim</description>
+    <title>github / copilot.vim</title>
+    <link>https://github.com/github/copilot.vim</link>
+    <description>Neovim plugin for GitHub Copilot</description>
+  </item>
+  <item>
+    <title>jbranchaud / til</title>
+    <link>https://github.com/jbranchaud/til</link>
+    <description>📝 Today I Learned</description>
   </item>
   <item>
     <title>preservim / nerdcommenter</title>
@@ -89,11 +89,6 @@
     <title>vim-test / vim-test</title>
     <link>https://github.com/vim-test/vim-test</link>
     <description>Run your tests at the speed of thought</description>
-  </item>
-  <item>
-    <title>godlygeek / tabular</title>
-    <link>https://github.com/godlygeek/tabular</link>
-    <description>Vim script for text filtering and alignment</description>
   </item>
 </channel>
 </rss>

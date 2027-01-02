@@ -2,8 +2,18 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
+    {
+      "title": "koreader / koreader",
+      "url": "https://github.com/koreader/koreader",
+      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 32231,
+      "forks": 2170,
+      "added_stars": "199 stars this week"
+    },
     {
       "title": "apache / apisix",
       "url": "https://github.com/apache/apisix",
@@ -11,28 +21,8 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": 17500,
-      "forks": 3058,
-      "added_stars": "32 stars this week"
-    },
-    {
-      "title": "koreader / koreader",
-      "url": "https://github.com/koreader/koreader",
-      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 32212,
-      "forks": 2164,
-      "added_stars": "192 stars this week"
-    },
-    {
-      "title": "Kong / kong",
-      "url": "https://github.com/Kong/kong",
-      "description": "🦍 The API and AI Gateway",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 44596,
-      "forks": 5267,
-      "added_stars": "65 stars this week"
+      "forks": 3059,
+      "added_stars": "31 stars this week"
     },
     {
       "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
@@ -40,9 +30,19 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2488,
-      "forks": 737,
-      "added_stars": "71 stars this week"
+      "stars": 2500,
+      "forks": 748,
+      "added_stars": "69 stars this week"
+    },
+    {
+      "title": "Kong / kong",
+      "url": "https://github.com/Kong/kong",
+      "description": "🦍 The API and AI Gateway",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 44602,
+      "forks": 5269,
+      "added_stars": "68 stars this week"
     },
     {
       "title": "id577 / FS25_AdvancedDamageSystem",
@@ -50,9 +50,9 @@
       "description": "Advanced Damage System mod for Farming Simulator 25",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 397,
-      "forks": 40,
-      "added_stars": "18 stars this week"
+      "stars": 400,
+      "forks": 42,
+      "added_stars": "19 stars this week"
     },
     {
       "title": "folke / snacks.nvim",
@@ -60,8 +60,8 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 8291,
-      "forks": 551,
+      "stars": 8292,
+      "forks": 552,
       "added_stars": "6 stars this week"
     },
     {
@@ -70,19 +70,9 @@
       "description": "🔥 A cross-platform build utility based on Lua",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 12428,
-      "forks": 981,
-      "added_stars": "44 stars this week"
-    },
-    {
-      "title": "Flowseal / zapret-discord-youtube",
-      "url": "https://github.com/Flowseal/zapret-discord-youtube",
-      "description": "",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 38547,
-      "forks": 2824,
-      "added_stars": "348 stars this week"
+      "stars": 12434,
+      "forks": 982,
+      "added_stars": "43 stars this week"
     },
     {
       "title": "folke / lazy.nvim",
@@ -90,38 +80,48 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 21953,
-      "forks": 684,
-      "added_stars": "59 stars this week"
+      "stars": 21956,
+      "forks": 683,
+      "added_stars": "56 stars this week"
     },
     {
-      "title": "nvim-treesitter / nvim-treesitter",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "description": "Nvim Treesitter configurations and abstraction layer",
+      "title": "Flowseal / zapret-discord-youtube",
+      "url": "https://github.com/Flowseal/zapret-discord-youtube",
+      "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 14737,
-      "forks": 1460,
-      "added_stars": "34 stars this week"
+      "stars": 38576,
+      "forks": 2828,
+      "added_stars": "357 stars this week"
     },
     {
-      "title": "rittermod / FS25_RealisticLivestockRM",
-      "url": "https://github.com/rittermod/FS25_RealisticLivestockRM",
-      "description": "FS25_RealisticLivestock - Ritter version",
+      "title": "RLS-Modding / rls_career_overhaul",
+      "url": "https://github.com/RLS-Modding/rls_career_overhaul",
+      "description": "A Career Overhaul mod for BeamNG.drive! Enhances various aspects of the game, including freeroam events, police interactions, the economy, deliveries, insurance, garage space, and dealerships. Dive into a more immersive and challenging career mode enriched with new features and improvements.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 257,
-      "forks": 25,
-      "added_stars": "5 stars this week"
+      "stars": 322,
+      "forks": 41,
+      "added_stars": "11 stars this week"
     },
     {
-      "title": "tarantool / tarantool",
-      "url": "https://github.com/tarantool/tarantool",
-      "description": "Get your data in RAM. Get compute close to data. Enjoy the performance.",
+      "title": "AndyHazz / bookshelf.koplugin",
+      "url": "https://github.com/AndyHazz/bookshelf.koplugin",
+      "description": "A nice looking home screen for KOReader. Lets you pick a book from your shelf and read it, with some customisation around the book preview info that's shown.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 3694,
-      "forks": 453,
+      "stars": 1389,
+      "forks": 68,
+      "added_stars": "25 stars this week"
+    },
+    {
+      "title": "MunifTanjim / nui.nvim",
+      "url": "https://github.com/MunifTanjim/nui.nvim",
+      "description": "UI Component Library for Neovim.",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 2140,
+      "forks": 86,
       "added_stars": "2 stars this week"
     },
     {
@@ -133,26 +133,6 @@
       "stars": 1593,
       "forks": 50,
       "added_stars": "2 stars this week"
-    },
-    {
-      "title": "MunifTanjim / nui.nvim",
-      "url": "https://github.com/MunifTanjim/nui.nvim",
-      "description": "UI Component Library for Neovim.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 2140,
-      "forks": 86,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "MagicDuck / grug-far.nvim",
-      "url": "https://github.com/MagicDuck/grug-far.nvim",
-      "description": "Find And Replace plugin for neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 2042,
-      "forks": 61,
-      "added_stars": "4 stars this week"
     },
     {
       "title": "dchinmay2 / clangd_extensions.nvim",
@@ -172,7 +152,7 @@
       "languageColor": "#000080",
       "stars": 1137,
       "forks": 46,
-      "added_stars": "3 stars this week"
+      "added_stars": "2 stars this week"
     },
     {
       "title": "kevinhwang91 / nvim-ufo",
@@ -185,14 +165,24 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "nvim-treesitter / nvim-treesitter-textobjects",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
-      "description": "",
+      "title": "LazyVim / LazyVim",
+      "url": "https://github.com/LazyVim/LazyVim",
+      "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2833,
-      "forks": 274,
-      "added_stars": "2 stars this week"
+      "stars": 28126,
+      "forks": 1837,
+      "added_stars": "69 stars this week"
+    },
+    {
+      "title": "MagicDuck / grug-far.nvim",
+      "url": "https://github.com/MagicDuck/grug-far.nvim",
+      "description": "Find And Replace plugin for neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 2043,
+      "forks": 61,
+      "added_stars": "5 stars this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "jesdga95 / basalt",
@@ -10,9 +10,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 11503,
-      "forks": 2027,
-      "added_stars": "8,937 stars this month"
+      "stars": 11724,
+      "forks": 2084,
+      "added_stars": "9,088 stars this month"
     },
     {
       "title": "bitcoin / bitcoin",
@@ -20,9 +20,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 92604,
-      "forks": 39623,
-      "added_stars": "2,040 stars this month"
+      "stars": 92610,
+      "forks": 39621,
+      "added_stars": "2,046 stars this month"
     },
     {
       "title": "jrouwe / JoltPhysics",
@@ -30,9 +30,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 14018,
-      "forks": 1283,
-      "added_stars": "1,474 stars this month"
+      "stars": 14083,
+      "forks": 1295,
+      "added_stars": "1,477 stars this month"
     },
     {
       "title": "Niko1221 / Strata",
@@ -40,9 +40,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 72578,
-      "forks": 8161,
-      "added_stars": "23,439 stars this month"
+      "stars": 73055,
+      "forks": 8230,
+      "added_stars": "23,463 stars this month"
     },
     {
       "title": "incoai / splash",
@@ -50,9 +50,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5562,
-      "forks": 624,
-      "added_stars": "2,447 stars this month"
+      "stars": 5650,
+      "forks": 630,
+      "added_stars": "2,520 stars this month"
     },
     {
       "title": "google / or-tools",
@@ -60,9 +60,9 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 17066,
-      "forks": 2824,
-      "added_stars": "2,581 stars this month"
+      "stars": 17098,
+      "forks": 2826,
+      "added_stars": "2,640 stars this month"
     },
     {
       "title": "ClickHouse / ClickHouse",
@@ -70,19 +70,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 51862,
-      "forks": 9574,
+      "stars": 51880,
+      "forks": 9576,
       "added_stars": "807 stars this month"
-    },
-    {
-      "title": "ggml-org / whisper.cpp",
-      "url": "https://github.com/ggml-org/whisper.cpp",
-      "description": "Port of OpenAI's Whisper model in C/C++",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 56643,
-      "forks": 6487,
-      "added_stars": "1,168 stars this month"
     },
     {
       "title": "official-stockfish / Stockfish",
@@ -90,29 +80,19 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 18128,
-      "forks": 3337,
-      "added_stars": "589 stars this month"
+      "stars": 18154,
+      "forks": 3339,
+      "added_stars": "606 stars this month"
     },
     {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "title": "ggml-org / whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 13118,
-      "forks": 1385,
-      "added_stars": "2,622 stars this month"
-    },
-    {
-      "title": "ggml-org / llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 141481,
-      "forks": 28251,
-      "added_stars": "5,327 stars this month"
+      "stars": 56679,
+      "forks": 6494,
+      "added_stars": "1,133 stars this month"
     },
     {
       "title": "0xShug0 / audio.cpp",
@@ -120,9 +100,19 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5263,
-      "forks": 724,
+      "stars": 5294,
+      "forks": 729,
       "added_stars": "746 stars this month"
+    },
+    {
+      "title": "ggml-org / llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 141616,
+      "forks": 28301,
+      "added_stars": "5,285 stars this month"
     },
     {
       "title": "SunshineStream / Sunshine",
@@ -130,9 +120,9 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 45762,
-      "forks": 2663,
-      "added_stars": "1,758 stars this month"
+      "stars": 45799,
+      "forks": 2667,
+      "added_stars": "1,750 stars this month"
     },
     {
       "title": "zeux / meshoptimizer",
@@ -140,19 +130,9 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 9821,
-      "forks": 851,
-      "added_stars": "836 stars this month"
-    },
-    {
-      "title": "telegramdesktop / tdesktop",
-      "url": "https://github.com/telegramdesktop/tdesktop",
-      "description": "Telegram Desktop messaging app",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 34101,
-      "forks": 8053,
-      "added_stars": "471 stars this month"
+      "stars": 9844,
+      "forks": 855,
+      "added_stars": "839 stars this month"
     },
     {
       "title": "godotengine / godot",
@@ -160,19 +140,29 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 123368,
-      "forks": 28245,
-      "added_stars": "2,536 stars this month"
+      "stars": 123447,
+      "forks": 28272,
+      "added_stars": "2,573 stars this month"
     },
     {
-      "title": "kunkundi / crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
+      "title": "telegramdesktop / tdesktop",
+      "url": "https://github.com/telegramdesktop/tdesktop",
+      "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 15186,
-      "forks": 1654,
-      "added_stars": "5,679 stars this month"
+      "stars": 34116,
+      "forks": 8065,
+      "added_stars": "467 stars this month"
+    },
+    {
+      "title": "k2-fsa / sherpa-onnx",
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 17097,
+      "forks": 2128,
+      "added_stars": "755 stars this month"
     },
     {
       "title": "hrydgard / ppsspp",
@@ -180,9 +170,19 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 15445,
-      "forks": 2925,
-      "added_stars": "454 stars this month"
+      "stars": 15459,
+      "forks": 2927,
+      "added_stars": "460 stars this month"
+    },
+    {
+      "title": "qbittorrent / qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 43403,
+      "forks": 5161,
+      "added_stars": "1,347 stars this month"
     },
     {
       "title": "TokisanGames / Terrain3D",
@@ -190,19 +190,9 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5865,
-      "forks": 574,
-      "added_stars": "933 stars this month"
-    },
-    {
-      "title": "throneproj / Throne",
-      "url": "https://github.com/throneproj/Throne",
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 9497,
-      "forks": 711,
-      "added_stars": "1,308 stars this month"
+      "stars": 5898,
+      "forks": 581,
+      "added_stars": "922 stars this month"
     }
   ]
 }

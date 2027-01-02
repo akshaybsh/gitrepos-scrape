@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
     {
       "title": "semgrep / semgrep-rules",
@@ -11,8 +11,8 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 1354,
-      "forks": 668,
-      "added_stars": "11 stars this week"
+      "forks": 670,
+      "added_stars": "12 stars this week"
     },
     {
       "title": "bridgecrewio / checkov-action",
@@ -25,23 +25,13 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "terraform-aws-modules / terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 3292,
-      "forks": 4622,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "piyushsachdeva / Terraform-Full-Course-Aws",
       "url": "https://github.com/piyushsachdeva/Terraform-Full-Course-Aws",
       "description": "",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 630,
-      "forks": 972,
+      "stars": 631,
+      "forks": 971,
       "added_stars": "7 stars this week"
     },
     {
@@ -55,13 +45,13 @@
       "added_stars": "3 stars this week"
     },
     {
-      "title": "terraform-google-modules / terraform-google-log-export",
-      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
-      "description": "Creates log exports at the project, folder, or organization level",
+      "title": "bridgecrewio / terragoat",
+      "url": "https://github.com/bridgecrewio/terragoat",
+      "description": "TerraGoat is Bridgecrew's \"Vulnerable by Design\" Terraform repository. TerraGoat is a learning and training project that demonstrates how common configuration errors can find their way into production cloud environments.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 108,
-      "forks": 92,
+      "stars": 1331,
+      "forks": 6036,
       "added_stars": "1 star this week"
     },
     {
@@ -73,6 +63,46 @@
       "stars": 146,
       "forks": 33,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "sidpalas / devops-directive-terraform-course",
+      "url": "https://github.com/sidpalas/devops-directive-terraform-course",
+      "description": "Companion repo for complete Terraform course",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1515,
+      "forks": 2503,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-tfstate-backend",
+      "url": "https://github.com/cloudposse/terraform-aws-tfstate-backend",
+      "description": "Terraform module that provision an S3 bucket to store the `terraform.tfstate` file and a DynamoDB table to lock the state file to prevent concurrent modifications and state corruption.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 446,
+      "forks": 187,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecr",
+      "url": "https://github.com/cloudposse/terraform-aws-ecr",
+      "description": "Terraform Module to manage Docker Container Registries on AWS ECR",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 188,
+      "forks": 130,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-log-export",
+      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
+      "description": "Creates log exports at the project, folder, or organization level",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 108,
+      "forks": 92,
+      "added_stars": "1 star this week"
     },
     {
       "title": "cloudposse / terraform-aws-elasticache-redis",
@@ -95,53 +125,23 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "terraform-google-modules / terraform-google-kms",
-      "url": "https://github.com/terraform-google-modules/terraform-google-kms",
-      "description": "Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys",
+      "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
+      "description": "Deploy Cloud Armor security policy",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 64,
-      "forks": 111,
+      "stars": 56,
+      "forks": 47,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "sidpalas / devops-directive-terraform-course",
-      "url": "https://github.com/sidpalas/devops-directive-terraform-course",
-      "description": "Companion repo for complete Terraform course",
+      "title": "GoogleCloudPlatform / terraform-google-artifact-registry",
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-artifact-registry",
+      "description": "Create and manage Artifact Registry repositories",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1516,
-      "forks": 2504,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-vm",
-      "url": "https://github.com/terraform-google-modules/terraform-google-vm",
-      "description": "Provisions VMs in Google Cloud",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 272,
-      "forks": 411,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-org-policy",
-      "url": "https://github.com/terraform-google-modules/terraform-google-org-policy",
-      "description": "Manages Google Cloud organization policies",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 104,
-      "forks": 84,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "RaJiska / terraform-aws-fck-nat",
-      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
-      "description": "Terraform module for fck-nat",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 177,
-      "forks": 82,
+      "stars": 25,
+      "forks": 26,
       "added_stars": "0 stars this week"
     }
   ]

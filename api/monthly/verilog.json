@@ -2,7 +2,7 @@
   "title": "GitHub Verilog Languages Daily Trending",
   "description": "Daily Trending of Verilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "The-OpenROAD-Project / OpenROAD",
@@ -10,8 +10,8 @@
       "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 3456,
-      "forks": 1153,
+      "stars": 3459,
+      "forks": 1155,
       "added_stars": "122 stars this month"
     },
     {
@@ -20,9 +20,9 @@
       "description": "Icarus Verilog",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 3834,
-      "forks": 706,
-      "added_stars": "71 stars this month"
+      "stars": 3836,
+      "forks": 708,
+      "added_stars": "70 stars this month"
     },
     {
       "title": "The-OpenROAD-Project / OpenROAD-flow-scripts",
@@ -32,7 +32,17 @@
       "languageColor": "#b2b7f8",
       "stars": 872,
       "forks": 584,
-      "added_stars": "46 stars this month"
+      "added_stars": "45 stars this month"
+    },
+    {
+      "title": "The-OpenROAD-Project / OpenSTA",
+      "url": "https://github.com/The-OpenROAD-Project/OpenSTA",
+      "description": "OpenSTA engine",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": 674,
+      "forks": 311,
+      "added_stars": "20 stars this month"
     },
     {
       "title": "YosysHQ / picorv32",
@@ -40,19 +50,9 @@
       "description": "PicoRV32 - A Size-Optimized RISC-V CPU",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 4395,
+      "stars": 4396,
       "forks": 1052,
       "added_stars": "5 stars this month"
-    },
-    {
-      "title": "nvdla / hw",
-      "url": "https://github.com/nvdla/hw",
-      "description": "RTL, Cmodel, and testbench for NVDLA",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": 2388,
-      "forks": 686,
-      "added_stars": "173 stars this month"
     },
     {
       "title": "FeSens / openTPU",
@@ -60,9 +60,9 @@
       "description": "An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": 1122,
-      "forks": 126,
-      "added_stars": "88 stars this month"
+      "stars": 1124,
+      "forks": 127,
+      "added_stars": "82 stars this month"
     }
   ]
 }

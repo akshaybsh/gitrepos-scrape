@@ -4,7 +4,7 @@
   <title>GitHub Lua Languages Daily Trending</title>
   <description>Daily Trending of Lua Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:06:15 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:45:59 GMT</pubDate>
   <item>
     <title>Flowseal / zapret-discord-youtube</title>
     <link>https://github.com/Flowseal/zapret-discord-youtube</link>
@@ -19,6 +19,11 @@
     <title>iDvel / rime-ice</title>
     <link>https://github.com/iDvel/rime-ice</link>
     <description>Rime 配置：雾凇拼音 | 长期维护的简体词库</description>
+  </item>
+  <item>
+    <title>nvim-treesitter / nvim-treesitter</title>
+    <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
+    <description>Nvim Treesitter configurations and abstraction layer</description>
   </item>
   <item>
     <title>apache / apisix</title>
@@ -41,11 +46,6 @@
     <description>💤 A modern plugin manager for Neovim</description>
   </item>
   <item>
-    <title>nvim-treesitter / nvim-treesitter</title>
-    <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
-    <description>Nvim Treesitter configurations and abstraction layer</description>
-  </item>
-  <item>
     <title>folke / tokyonight.nvim</title>
     <link>https://github.com/folke/tokyonight.nvim</link>
     <description>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.</description>
@@ -61,14 +61,14 @@
     <description>Quickstart configs for Nvim LSP</description>
   </item>
   <item>
+    <title>id577 / FS25_AdvancedDamageSystem</title>
+    <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
+    <description>Advanced Damage System mod for Farming Simulator 25</description>
+  </item>
+  <item>
     <title>lewis6991 / gitsigns.nvim</title>
     <link>https://github.com/lewis6991/gitsigns.nvim</link>
     <description>Git integration for buffers</description>
-  </item>
-  <item>
-    <title>stevearc / oil.nvim</title>
-    <link>https://github.com/stevearc/oil.nvim</link>
-    <description>Neovim file explorer: edit your filesystem like a buffer</description>
   </item>
   <item>
     <title>stevearc / conform.nvim</title>
@@ -76,14 +76,19 @@
     <description>Lightweight yet powerful formatter plugin for Neovim</description>
   </item>
   <item>
-    <title>id577 / FS25_AdvancedDamageSystem</title>
-    <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
-    <description>Advanced Damage System mod for Farming Simulator 25</description>
+    <title>stevearc / oil.nvim</title>
+    <link>https://github.com/stevearc/oil.nvim</link>
+    <description>Neovim file explorer: edit your filesystem like a buffer</description>
   </item>
   <item>
     <title>rittermod / FS25_RealisticLivestockRM</title>
     <link>https://github.com/rittermod/FS25_RealisticLivestockRM</link>
     <description>FS25_RealisticLivestock - Ritter version</description>
+  </item>
+  <item>
+    <title>Automaat / lightroom-mcp</title>
+    <link>https://github.com/Automaat/lightroom-mcp</link>
+    <description>MCP server for Adobe Lightroom Classic</description>
   </item>
   <item>
     <title>amzxyz / rime-wanxiang</title>
@@ -106,14 +111,14 @@
     <description>Improve viewing Markdown in Neovim</description>
   </item>
   <item>
-    <title>nvim-lua / kickstart.nvim</title>
-    <link>https://github.com/nvim-lua/kickstart.nvim</link>
-    <description>A launch point for your personal nvim configuration</description>
+    <title>olimorris / codecompanion.nvim</title>
+    <link>https://github.com/olimorris/codecompanion.nvim</link>
+    <description>✨ AI Coding, Vim Style</description>
   </item>
   <item>
-    <title>nvim-telescope / telescope.nvim</title>
-    <link>https://github.com/nvim-telescope/telescope.nvim</link>
-    <description>Find, Filter, Preview, Pick. All lua, all the time.</description>
+    <title>folke / trouble.nvim</title>
+    <link>https://github.com/folke/trouble.nvim</link>
+    <description>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.</description>
   </item>
 </channel>
 </rss>

@@ -4,11 +4,16 @@
   <title>GitHub Solidity Languages Daily Trending</title>
   <description>Daily Trending of Solidity Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:04:05 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:42:41 GMT</pubDate>
   <item>
     <title>OpenZeppelin / openzeppelin-contracts</title>
     <link>https://github.com/OpenZeppelin/openzeppelin-contracts</link>
     <description>OpenZeppelin Contracts is a library for secure smart contract development.</description>
+  </item>
+  <item>
+    <title>ethereum / ERCs</title>
+    <link>https://github.com/ethereum/ERCs</link>
+    <description>The Ethereum Request for Comment repository</description>
   </item>
   <item>
     <title>matter-labs / era-contracts</title>
@@ -36,11 +41,6 @@
     <description>Modern, opinionated, and gas optimized building blocks for smart contract development.</description>
   </item>
   <item>
-    <title>ethereum / ERCs</title>
-    <link>https://github.com/ethereum/ERCs</link>
-    <description>The Ethereum Request for Comment repository</description>
-  </item>
-  <item>
     <title>Arachnid / solidity-stringutils</title>
     <link>https://github.com/Arachnid/solidity-stringutils</link>
     <description>Basic string utilities for Solidity</description>
@@ -51,24 +51,9 @@
     <description>ERC4626 Property Tests</description>
   </item>
   <item>
-    <title>Vectorized / solady</title>
-    <link>https://github.com/Vectorized/solady</link>
-    <description>Optimized Solidity snippets.</description>
-  </item>
-  <item>
-    <title>Uniswap / permit2</title>
-    <link>https://github.com/Uniswap/permit2</link>
-    <description>🔑🔑🔑 next generation token approvals mechanism</description>
-  </item>
-  <item>
     <title>OpenZeppelin / openzeppelin-foundry-upgrades</title>
     <link>https://github.com/OpenZeppelin/openzeppelin-foundry-upgrades</link>
     <description>Foundry library for deploying and managing upgradeable contracts</description>
-  </item>
-  <item>
-    <title>bnb-chain / BEPs</title>
-    <link>https://github.com/bnb-chain/BEPs</link>
-    <description>BNB Evolution Proposals</description>
   </item>
   <item>
     <title>Uniswap / v4-core</title>
@@ -76,9 +61,19 @@
     <description>🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4</description>
   </item>
   <item>
-    <title>PaulRBerg / prb-math</title>
-    <link>https://github.com/PaulRBerg/prb-math</link>
-    <description>Solidity library for advanced fixed-point math</description>
+    <title>Uniswap / permit2</title>
+    <link>https://github.com/Uniswap/permit2</link>
+    <description>🔑🔑🔑 next generation token approvals mechanism</description>
+  </item>
+  <item>
+    <title>Vectorized / solady</title>
+    <link>https://github.com/Vectorized/solady</link>
+    <description>Optimized Solidity snippets.</description>
+  </item>
+  <item>
+    <title>bnb-chain / BEPs</title>
+    <link>https://github.com/bnb-chain/BEPs</link>
+    <description>BNB Evolution Proposals</description>
   </item>
   <item>
     <title>Uniswap / v4-periphery</title>
@@ -89,11 +84,6 @@
     <title>GNSPS / solidity-bytes-utils</title>
     <link>https://github.com/GNSPS/solidity-bytes-utils</link>
     <description>Utility Solidity library composed of basic operations for tightly packed bytes arrays</description>
-  </item>
-  <item>
-    <title>OffchainLabs / nitro-contracts</title>
-    <link>https://github.com/OffchainLabs/nitro-contracts</link>
-    <description>The core Arbitrum Nitro contracts deployed to the parent chain to host the rollup</description>
   </item>
 </channel>
 </rss>

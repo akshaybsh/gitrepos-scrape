@@ -2,7 +2,7 @@
   "title": "GitHub R Languages Daily Trending",
   "description": "Daily Trending of R Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
       "title": "rdpeng / ProgrammingAssignment2",
@@ -11,7 +11,7 @@
       "language": "R",
       "languageColor": "#198CE7",
       "stars": 903,
-      "forks": 142995,
+      "forks": 142991,
       "added_stars": "5 stars this month"
     },
     {
@@ -20,9 +20,19 @@
       "description": "An interactive graphing library for R",
       "language": "R",
       "languageColor": "#198CE7",
-      "stars": 2682,
+      "stars": 2681,
       "forks": 642,
       "added_stars": "2 stars this month"
+    },
+    {
+      "title": "tidyverse / ggplot2",
+      "url": "https://github.com/tidyverse/ggplot2",
+      "description": "An implementation of the Grammar of Graphics in R",
+      "language": "R",
+      "languageColor": "#198CE7",
+      "stars": 7040,
+      "forks": 2130,
+      "added_stars": "24 stars this month"
     },
     {
       "title": "paul-buerkner / brms",
@@ -33,16 +43,6 @@
       "stars": 1450,
       "forks": 233,
       "added_stars": "10 stars this month"
-    },
-    {
-      "title": "tidyverse / ggplot2",
-      "url": "https://github.com/tidyverse/ggplot2",
-      "description": "An implementation of the Grammar of Graphics in R",
-      "language": "R",
-      "languageColor": "#198CE7",
-      "stars": 7040,
-      "forks": 2130,
-      "added_stars": "23 stars this month"
     }
   ]
 }

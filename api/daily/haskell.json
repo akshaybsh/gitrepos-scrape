@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
       "title": "hadolint / hadolint",
@@ -10,9 +10,9 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 12634,
-      "forks": 535,
-      "added_stars": "4 stars today"
+      "stars": 12642,
+      "forks": 537,
+      "added_stars": "9 stars today"
     },
     {
       "title": "jgm / pandoc",
@@ -20,9 +20,9 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47467,
+      "stars": 47470,
       "forks": 4104,
-      "added_stars": "14 stars today"
+      "added_stars": "13 stars today"
     },
     {
       "title": "koalaman / shellcheck",
@@ -30,9 +30,9 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 40687,
-      "forks": 2017,
-      "added_stars": "22 stars today"
+      "stars": 40707,
+      "forks": 2019,
+      "added_stars": "15 stars today"
     },
     {
       "title": "cardano-scaling / hydra",
@@ -40,18 +40,18 @@
       "description": "Implementation of the Hydra Head protocol",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 339,
+      "stars": 338,
       "forks": 117,
       "added_stars": "0 stars today"
     },
     {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
+      "title": "simplex-chat / simplex-chat",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 27813,
-      "forks": 1249,
+      "stars": 19987,
+      "forks": 1293,
       "added_stars": "6 stars today"
     },
     {
@@ -60,8 +60,48 @@
       "description": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 322,
+      "stars": 323,
       "forks": 26,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "monoscope-tech / monoscope",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 2337,
+      "forks": 97,
+      "added_stars": "8 stars today"
+    },
+    {
+      "title": "hledgerorg / hledger",
+      "url": "https://github.com/hledgerorg/hledger",
+      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 4891,
+      "forks": 436,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "PostgREST / postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 27814,
+      "forks": 1249,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "haskell / haskell-language-server",
+      "url": "https://github.com/haskell/haskell-language-server",
+      "description": "Official Haskell IDE support via the language server protocol (LSP)",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 2970,
+      "forks": 484,
       "added_stars": "0 stars today"
     }
   ]

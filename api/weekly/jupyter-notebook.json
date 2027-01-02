@@ -2,17 +2,37 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
+    {
+      "title": "microsoft / ML-For-Beginners",
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 93175,
+      "forks": 23182,
+      "added_stars": "180 stars this week"
+    },
     {
       "title": "GoogleCloudPlatform / python-docs-samples",
       "url": "https://github.com/GoogleCloudPlatform/python-docs-samples",
       "description": "Code samples used on cloud.google.com",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 8179,
-      "forks": 6744,
-      "added_stars": "2 stars this week"
+      "stars": 8180,
+      "forks": 6743,
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "NVIDIA-NeMo / Nemotron",
+      "url": "https://github.com/NVIDIA-NeMo/Nemotron",
+      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 2951,
+      "forks": 613,
+      "added_stars": "162 stars this week"
     },
     {
       "title": "shap / shap",
@@ -20,19 +40,9 @@
       "description": "A game theoretic approach to explain the output of any machine learning model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 25970,
-      "forks": 3888,
-      "added_stars": "26 stars this week"
-    },
-    {
-      "title": "NirDiamant / RAG_Techniques",
-      "url": "https://github.com/NirDiamant/RAG_Techniques",
-      "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 30955,
-      "forks": 3766,
-      "added_stars": "119 stars this week"
+      "stars": 25973,
+      "forks": 3892,
+      "added_stars": "29 stars this week"
     },
     {
       "title": "GoogleCloudPlatform / generative-ai",
@@ -40,9 +50,19 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18192,
+      "stars": 18194,
       "forks": 4576,
-      "added_stars": "34 stars this week"
+      "added_stars": "27 stars this week"
+    },
+    {
+      "title": "NirDiamant / RAG_Techniques",
+      "url": "https://github.com/NirDiamant/RAG_Techniques",
+      "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 30969,
+      "forks": 3766,
+      "added_stars": "101 stars this week"
     },
     {
       "title": "jpmorganchase / python-training",
@@ -50,8 +70,8 @@
       "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 14837,
-      "forks": 2354,
+      "stars": 14858,
+      "forks": 2357,
       "added_stars": "206 stars this week"
     },
     {
@@ -60,19 +80,9 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 8427,
-      "forks": 8079,
-      "added_stars": "79 stars this week"
-    },
-    {
-      "title": "microsoft / ML-For-Beginners",
-      "url": "https://github.com/microsoft/ML-For-Beginners",
-      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 93155,
-      "forks": 23178,
-      "added_stars": "199 stars this week"
+      "stars": 8428,
+      "forks": 8087,
+      "added_stars": "76 stars this week"
     },
     {
       "title": "rasbt / LLMs-from-scratch",
@@ -80,19 +90,9 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 110870,
-      "forks": 17159,
-      "added_stars": "422 stars this week"
-    },
-    {
-      "title": "hugo2046 / QuantsPlaybook",
-      "url": "https://github.com/hugo2046/QuantsPlaybook",
-      "description": "量化研究-券商金工研报复现",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 7171,
-      "forks": 1579,
-      "added_stars": "122 stars this week"
+      "stars": 110934,
+      "forks": 17177,
+      "added_stars": "445 stars this week"
     },
     {
       "title": "karpathy / nn-zero-to-hero",
@@ -100,39 +100,19 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 26929,
-      "forks": 3890,
-      "added_stars": "231 stars this week"
+      "stars": 26945,
+      "forks": 3889,
+      "added_stars": "228 stars this week"
     },
     {
-      "title": "DataExpert-io / data-engineer-handbook",
-      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
-      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "title": "hugo2046 / QuantsPlaybook",
+      "url": "https://github.com/hugo2046/QuantsPlaybook",
+      "description": "量化研究-券商金工研报复现",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 45716,
-      "forks": 9534,
-      "added_stars": "114 stars this week"
-    },
-    {
-      "title": "microsoft / generative-ai-for-beginners",
-      "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "description": "21 Lessons, Get Started Building with Generative AI",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 126338,
-      "forks": 68326,
-      "added_stars": "459 stars this week"
-    },
-    {
-      "title": "NVIDIA-NeMo / Nemotron",
-      "url": "https://github.com/NVIDIA-NeMo/Nemotron",
-      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 2935,
-      "forks": 609,
-      "added_stars": "163 stars this week"
+      "stars": 7177,
+      "forks": 1579,
+      "added_stars": "110 stars this week"
     },
     {
       "title": "karpathy / micrograd",
@@ -140,9 +120,19 @@
       "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 19647,
-      "forks": 3135,
-      "added_stars": "136 stars this week"
+      "stars": 19655,
+      "forks": 3136,
+      "added_stars": "132 stars this week"
+    },
+    {
+      "title": "microsoft / generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "description": "21 Lessons, Get Started Building with Generative AI",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 126383,
+      "forks": 68347,
+      "added_stars": "442 stars this week"
     },
     {
       "title": "google-gemini / cookbook",
@@ -150,49 +140,39 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18362,
-      "forks": 2892,
-      "added_stars": "60 stars this week"
+      "stars": 18370,
+      "forks": 2893,
+      "added_stars": "58 stars this week"
     },
     {
-      "title": "NirDiamant / GenAI_Agents",
-      "url": "https://github.com/NirDiamant/GenAI_Agents",
-      "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+      "title": "ed-donner / undercover",
+      "url": "https://github.com/ed-donner/undercover",
+      "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 25462,
-      "forks": 4242,
-      "added_stars": "81 stars this week"
+      "stars": 221,
+      "forks": 605,
+      "added_stars": "23 stars this week"
     },
     {
-      "title": "mrdbourke / pytorch-deep-learning",
-      "url": "https://github.com/mrdbourke/pytorch-deep-learning",
-      "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+      "title": "higgsfield-ai / higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 19634,
-      "forks": 5280,
-      "added_stars": "42 stars this week"
+      "stars": 6508,
+      "forks": 1304,
+      "added_stars": "26 stars this week"
     },
     {
-      "title": "ed-donner / agents",
-      "url": "https://github.com/ed-donner/agents",
-      "description": "Repo for the Complete Agentic AI Engineering Course",
+      "title": "DataExpert-io / data-engineer-handbook",
+      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
+      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 6882,
-      "forks": 5975,
-      "added_stars": "49 stars this week"
-    },
-    {
-      "title": "PyPortfolio / PyPortfolioOpt",
-      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
-      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": 6305,
-      "forks": 1224,
-      "added_stars": "45 stars this week"
+      "stars": 45715,
+      "forks": 9536,
+      "added_stars": "103 stars this week"
     },
     {
       "title": "apache / hamilton",
@@ -202,17 +182,47 @@
       "languageColor": "#DA5B0B",
       "stars": 2660,
       "forks": 277,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "DataTalksClub / data-engineering-zoomcamp",
-      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
-      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "title": "mrdbourke / pytorch-deep-learning",
+      "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+      "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 47704,
-      "forks": 9195,
-      "added_stars": "122 stars this week"
+      "stars": 19639,
+      "forks": 5282,
+      "added_stars": "40 stars this week"
+    },
+    {
+      "title": "ed-donner / agents",
+      "url": "https://github.com/ed-donner/agents",
+      "description": "Repo for the Complete Agentic AI Engineering Course",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 6888,
+      "forks": 5981,
+      "added_stars": "47 stars this week"
+    },
+    {
+      "title": "NirDiamant / GenAI_Agents",
+      "url": "https://github.com/NirDiamant/GenAI_Agents",
+      "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 25463,
+      "forks": 4243,
+      "added_stars": "82 stars this week"
+    },
+    {
+      "title": "PyPortfolio / PyPortfolioOpt",
+      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": 6307,
+      "forks": 1223,
+      "added_stars": "46 stars this week"
     }
   ]
 }

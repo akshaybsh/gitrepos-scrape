@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
       "title": "physicsdolphin / nv-uefi-unlocker",
@@ -10,9 +10,19 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8203,
-      "forks": 575,
-      "added_stars": "1,774 stars today"
+      "stars": 10124,
+      "forks": 669,
+      "added_stars": "1,564 stars today"
+    },
+    {
+      "title": "AlexsJones / llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 42602,
+      "forks": 2816,
+      "added_stars": "45 stars today"
     },
     {
       "title": "LadybirdBrowser / ladybird",
@@ -20,49 +30,29 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 73369,
-      "forks": 3550,
-      "added_stars": "303 stars today"
+      "stars": 73729,
+      "forks": 3566,
+      "added_stars": "161 stars today"
     },
     {
-      "title": "pbakaus / impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "t8y2 / dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 134814,
-      "forks": 8267,
-      "added_stars": "937 stars today"
+      "stars": 35703,
+      "forks": 3207,
+      "added_stars": "104 stars today"
     },
     {
-      "title": "longbridge / nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "title": "s1dashu / quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 6204,
-      "forks": 541,
-      "added_stars": "95 stars today"
-    },
-    {
-      "title": "jub0t / Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 31230,
-      "forks": 3805,
-      "added_stars": "427 stars today"
-    },
-    {
-      "title": "thtbee / nectarlink",
-      "url": "https://github.com/thtbee/nectarlink",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 11622,
-      "forks": 892,
-      "added_stars": "130 stars today"
+      "stars": 5475,
+      "forks": 454,
+      "added_stars": "191 stars today"
     },
     {
       "title": "dmtrKovalenko / fframes",
@@ -70,29 +60,109 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8817,
-      "forks": 366,
-      "added_stars": "220 stars today"
+      "stars": 9040,
+      "forks": 378,
+      "added_stars": "212 stars today"
     },
     {
-      "title": "harry0703 / MangoDisk",
-      "url": "https://github.com/harry0703/MangoDisk",
-      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "title": "jazzenchen / agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8358,
-      "forks": 550,
-      "added_stars": "148 stars today"
+      "stars": 2700,
+      "forks": 262,
+      "added_stars": "166 stars today"
     },
     {
-      "title": "storytold / gridcraft",
-      "url": "https://github.com/storytold/gridcraft",
-      "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "title": "FortoGraphy / prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8543,
-      "forks": 3904,
-      "added_stars": "31 stars today"
+      "stars": 8909,
+      "forks": 468,
+      "added_stars": "215 stars today"
+    },
+    {
+      "title": "antithesishq / bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "description": "Property-based testing for web and terminal UIs",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5037,
+      "forks": 173,
+      "added_stars": "68 stars today"
+    },
+    {
+      "title": "jub0t / Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 31503,
+      "forks": 3831,
+      "added_stars": "271 stars today"
+    },
+    {
+      "title": "kajisho5 / ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 20161,
+      "forks": 1633,
+      "added_stars": "411 stars today"
+    },
+    {
+      "title": "alphaXiv / OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9967,
+      "forks": 733,
+      "added_stars": "96 stars today"
+    },
+    {
+      "title": "fabio-rovai / open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3720,
+      "forks": 423,
+      "added_stars": "43 stars today"
+    },
+    {
+      "title": "openai / codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 141043,
+      "forks": 22359,
+      "added_stars": "143 stars today"
+    },
+    {
+      "title": "pbakaus / impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 135241,
+      "forks": 8306,
+      "added_stars": "440 stars today"
+    },
+    {
+      "title": "AprilNEA / OpenLogi",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 28300,
+      "forks": 1180,
+      "added_stars": "83 stars today"
     }
   ]
 }

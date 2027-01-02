@@ -2,18 +2,8 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
-    {
-      "title": "cp2k / cp2k",
-      "url": "https://github.com/cp2k/cp2k",
-      "description": "Quantum chemistry and solid state physics software package",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1269,
-      "forks": 541,
-      "added_stars": "21 stars this month"
-    },
     {
       "title": "E3SM-Project / E3SM",
       "url": "https://github.com/E3SM-Project/E3SM",
@@ -22,7 +12,17 @@
       "languageColor": "#4d41b1",
       "stars": 455,
       "forks": 494,
-      "added_stars": "4 stars this month"
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "cp2k / cp2k",
+      "url": "https://github.com/cp2k/cp2k",
+      "description": "Quantum chemistry and solid state physics software package",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1270,
+      "forks": 541,
+      "added_stars": "22 stars this month"
     },
     {
       "title": "MetOffice / jules",
@@ -45,6 +45,16 @@
       "added_stars": "4 stars this month"
     },
     {
+      "title": "MetOffice / lfric_core",
+      "url": "https://github.com/MetOffice/lfric_core",
+      "description": "LFRic Infrastructure",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 30,
+      "forks": 87,
+      "added_stars": "2 stars this month"
+    },
+    {
       "title": "wrf-model / WRF",
       "url": "https://github.com/wrf-model/WRF",
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
@@ -52,7 +62,7 @@
       "languageColor": "#4d41b1",
       "stars": 1840,
       "forks": 922,
-      "added_stars": "26 stars this month"
+      "added_stars": "23 stars this month"
     },
     {
       "title": "ElmerCSC / elmerfem",
@@ -60,9 +70,19 @@
       "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1870,
+      "stars": 1874,
       "forks": 432,
-      "added_stars": "74 stars this month"
+      "added_stars": "73 stars this month"
+    },
+    {
+      "title": "MetOffice / lfric_apps",
+      "url": "https://github.com/MetOffice/lfric_apps",
+      "description": "LFRic Applications",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 33,
+      "forks": 138,
+      "added_stars": "0 stars this month"
     },
     {
       "title": "JuliaPackaging / Yggdrasil",
@@ -70,9 +90,9 @@
       "description": "Collection of builder repositories for BinaryBuilder.jl",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 411,
+      "stars": 412,
       "forks": 831,
-      "added_stars": "2 stars this month"
+      "added_stars": "3 stars this month"
     },
     {
       "title": "fortran-lang / stdlib",
@@ -81,18 +101,8 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 1382,
-      "forks": 261,
+      "forks": 260,
       "added_stars": "15 stars this month"
-    },
-    {
-      "title": "iterorganization / JOREK",
-      "url": "https://github.com/iterorganization/JOREK",
-      "description": "Non-linear extended fluid and hybrid fluid-kinetic code for simulations of transient events in magnetically confined fusion plasmas. Documentation Wiki: https://iterorganization.github.io/JOREK",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 92,
-      "forks": 54,
-      "added_stars": "10 stars this month"
     }
   ]
 }

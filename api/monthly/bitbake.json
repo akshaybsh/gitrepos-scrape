@@ -2,17 +2,17 @@
   "title": "GitHub Bitbake Languages Daily Trending",
   "description": "Daily Trending of Bitbake Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:06:15 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:45:59 GMT",
   "items": [
     {
-      "title": "openembedded / meta-openembedded",
-      "url": "https://github.com/openembedded/meta-openembedded",
-      "description": "",
+      "title": "openembedded / openembedded-core",
+      "url": "https://github.com/openembedded/openembedded-core",
+      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 507,
-      "forks": 869,
-      "added_stars": "1 star this month"
+      "stars": 477,
+      "forks": 597,
+      "added_stars": "6 stars this month"
     },
     {
       "title": "space-grade-linux / meta-sgl",
@@ -25,34 +25,24 @@
       "added_stars": "52 stars this month"
     },
     {
+      "title": "openembedded / meta-openembedded",
+      "url": "https://github.com/openembedded/meta-openembedded",
+      "description": "",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 508,
+      "forks": 869,
+      "added_stars": "2 stars this month"
+    },
+    {
       "title": "qualcomm-linux / meta-qcom",
       "url": "https://github.com/qualcomm-linux/meta-qcom",
       "description": "OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 184,
+      "stars": 185,
       "forks": 424,
-      "added_stars": "4 stars this month"
-    },
-    {
-      "title": "openembedded / openembedded-core",
-      "url": "https://github.com/openembedded/openembedded-core",
-      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 476,
-      "forks": 596,
-      "added_stars": "5 stars this month"
-    },
-    {
-      "title": "openbmc / openbmc",
-      "url": "https://github.com/openbmc/openbmc",
-      "description": "OpenBMC Distribution",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 2653,
-      "forks": 1212,
-      "added_stars": "24 stars this month"
+      "added_stars": "6 stars this month"
     },
     {
       "title": "kraj / meta-clang",
@@ -63,6 +53,16 @@
       "stars": 198,
       "forks": 253,
       "added_stars": "0 stars this month"
+    },
+    {
+      "title": "openbmc / openbmc",
+      "url": "https://github.com/openbmc/openbmc",
+      "description": "OpenBMC Distribution",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 2653,
+      "forks": 1212,
+      "added_stars": "23 stars this month"
     },
     {
       "title": "ros / meta-ros",

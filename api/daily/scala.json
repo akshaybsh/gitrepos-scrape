@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
       "title": "apache / spark",
@@ -10,9 +10,9 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 44880,
-      "forks": 29595,
-      "added_stars": "4 stars today"
+      "stars": 44886,
+      "forks": 29598,
+      "added_stars": "7 stars today"
     },
     {
       "title": "lichess-org / lila",
@@ -20,29 +20,89 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 19250,
+      "stars": 19255,
       "forks": 2894,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "delta-io / delta",
+      "url": "https://github.com/delta-io/delta",
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 9117,
+      "forks": 2257,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "sscarduzio / elasticsearch-readonlyrest-plugin",
+      "url": "https://github.com/sscarduzio/elasticsearch-readonlyrest-plugin",
+      "description": "Free Elasticsearch security plugin and Kibana security plugin: super-easy Kibana multi-tenancy, Encryption, Authentication, Authorization, Auditing",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 956,
+      "forks": 161,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "zio / zio-quill",
+      "url": "https://github.com/zio/zio-quill",
+      "description": "Compile-time Language Integrated Queries for Scala",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 2168,
+      "forks": 356,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "sbt / sbt",
+      "url": "https://github.com/sbt/sbt",
+      "description": "sbt, the interactive build tool",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 4959,
+      "forks": 1054,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "apache / pekko",
+      "url": "https://github.com/apache/pekko",
+      "description": "Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 1689,
+      "forks": 228,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "zio / zio",
+      "url": "https://github.com/zio/zio",
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 4453,
+      "forks": 1608,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "NotProtonNot / NotProton",
+      "url": "https://github.com/NotProtonNot/NotProton",
+      "description": "Steam Play for macOS",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 3143,
+      "forks": 181,
       "added_stars": "8 stars today"
     },
     {
-      "title": "OpenXiangShan / XiangShan",
-      "url": "https://github.com/OpenXiangShan/XiangShan",
-      "description": "Open-source high-performance RISC-V processor",
+      "title": "joernio / joern",
+      "url": "https://github.com/joernio/joern",
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 7505,
-      "forks": 1024,
+      "stars": 3743,
+      "forks": 489,
       "added_stars": "2 stars today"
-    },
-    {
-      "title": "com-lihaoyi / Ammonite",
-      "url": "https://github.com/com-lihaoyi/Ammonite",
-      "description": "Scala Scripting",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 2627,
-      "forks": 362,
-      "added_stars": "0 stars today"
     },
     {
       "title": "twosigma / flint",
@@ -50,19 +110,9 @@
       "description": "A Time Series Library for Apache Spark",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 1296,
-      "forks": 220,
-      "added_stars": "13 stars today"
-    },
-    {
-      "title": "apache / datafusion-comet",
-      "url": "https://github.com/apache/datafusion-comet",
-      "description": "Apache DataFusion Comet Spark Accelerator",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 1335,
-      "forks": 442,
-      "added_stars": "0 stars today"
+      "stars": 1308,
+      "forks": 221,
+      "added_stars": "4 stars today"
     },
     {
       "title": "apache / carbondata",
@@ -75,6 +125,36 @@
       "added_stars": "0 stars today"
     },
     {
+      "title": "scala / scala3",
+      "url": "https://github.com/scala/scala3",
+      "description": "The Scala 3 compiler, also known as Dotty.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 6353,
+      "forks": 1209,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "chipsalliance / rocket-chip",
+      "url": "https://github.com/chipsalliance/rocket-chip",
+      "description": "Rocket Chip Generator",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 3935,
+      "forks": 1330,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "OpenXiangShan / XiangShan",
+      "url": "https://github.com/OpenXiangShan/XiangShan",
+      "description": "Open-source high-performance RISC-V processor",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 7508,
+      "forks": 1024,
+      "added_stars": "1 star today"
+    },
+    {
       "title": "apache / gluten",
       "url": "https://github.com/apache/gluten",
       "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
@@ -82,16 +162,6 @@
       "languageColor": "#c22d40",
       "stars": 1649,
       "forks": 707,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "delta-io / delta",
-      "url": "https://github.com/delta-io/delta",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 9117,
-      "forks": 2256,
       "added_stars": "0 stars today"
     },
     {
@@ -105,34 +175,14 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "wvlet / wvlet",
-      "url": "https://github.com/wvlet/wvlet",
-      "description": "Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.",
+      "title": "apache / datafusion-comet",
+      "url": "https://github.com/apache/datafusion-comet",
+      "description": "Apache DataFusion Comet Spark Accelerator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 166,
-      "forks": 14,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "NotProtonNot / NotProton",
-      "url": "https://github.com/NotProtonNot/NotProton",
-      "description": "Steam Play for macOS",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 3139,
-      "forks": 181,
-      "added_stars": "11 stars today"
-    },
-    {
-      "title": "llm4s / llm4s",
-      "url": "https://github.com/llm4s/llm4s",
-      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 302,
-      "forks": 206,
-      "added_stars": "0 stars today"
+      "stars": 1336,
+      "forks": 442,
+      "added_stars": "1 star today"
     },
     {
       "title": "apache / kyuubi",
@@ -141,77 +191,17 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": 2388,
-      "forks": 1065,
+      "forks": 1066,
       "added_stars": "0 stars today"
     },
     {
-      "title": "scala / scala3",
-      "url": "https://github.com/scala/scala3",
-      "description": "The Scala 3 compiler, also known as Dotty.",
+      "title": "wvlet / wvlet",
+      "url": "https://github.com/wvlet/wvlet",
+      "description": "Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 6353,
-      "forks": 1209,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "joernio / joern",
-      "url": "https://github.com/joernio/joern",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 3743,
-      "forks": 489,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "zio / zio",
-      "url": "https://github.com/zio/zio",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 4455,
-      "forks": 1608,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "sbt / sbt",
-      "url": "https://github.com/sbt/sbt",
-      "description": "sbt, the interactive build tool",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 4960,
-      "forks": 1054,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "raymondchins / Bridgeplay",
-      "url": "https://github.com/raymondchins/Bridgeplay",
-      "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 1254,
-      "forks": 175,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "apache / pekko",
-      "url": "https://github.com/apache/pekko",
-      "description": "Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 1689,
-      "forks": 228,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "chipsalliance / rocket-chip",
-      "url": "https://github.com/chipsalliance/rocket-chip",
-      "description": "Rocket Chip Generator",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 3935,
-      "forks": 1330,
+      "stars": 166,
+      "forks": 14,
       "added_stars": "0 stars today"
     }
   ]

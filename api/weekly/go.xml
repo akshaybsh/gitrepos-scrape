@@ -4,16 +4,11 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:04:05 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:42:41 GMT</pubDate>
   <item>
     <title>alibaba / open-code-review</title>
     <link>https://github.com/alibaba/open-code-review</link>
     <description>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-  </item>
-  <item>
-    <title>HuskerMinion / techo5</title>
-    <link>https://github.com/HuskerMinion/techo5</link>
-    <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
   </item>
   <item>
     <title>armanlife / arman-vpn-client</title>
@@ -26,29 +21,14 @@
     <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
   </item>
   <item>
-    <title>margbug01 / OpenBar</title>
-    <link>https://github.com/margbug01/OpenBar</link>
-    <description>OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.</description>
-  </item>
-  <item>
     <title>binwiederhier / ntfy</title>
     <link>https://github.com/binwiederhier/ntfy</link>
     <description>Send push notifications to your phone or desktop using PUT/POST</description>
   </item>
   <item>
-    <title>misakano7545 / workbuddy2api-panel</title>
-    <link>https://github.com/misakano7545/workbuddy2api-panel</link>
-    <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
-  </item>
-  <item>
     <title>BaaRai / ARTEX</title>
     <link>https://github.com/BaaRai/ARTEX</link>
-    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-  </item>
-  <item>
-    <title>meshery / meshery</title>
-    <link>https://github.com/meshery/meshery</link>
-    <description>Meshery, the cloud native manager</description>
+    <description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.</description>
   </item>
   <item>
     <title>vllm-project / semantic-router</title>
@@ -56,24 +36,29 @@
     <description>An open, programmable decision layer for models and compute.</description>
   </item>
   <item>
-    <title>89luca89 / distrobox</title>
-    <link>https://github.com/89luca89/distrobox</link>
-    <description>Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox</description>
+    <title>margbug01 / OpenBar</title>
+    <link>https://github.com/margbug01/OpenBar</link>
+    <description>OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.</description>
   </item>
   <item>
-    <title>netbirdio / netbird</title>
-    <link>https://github.com/netbirdio/netbird</link>
-    <description>NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®</description>
+    <title>meshery / meshery</title>
+    <link>https://github.com/meshery/meshery</link>
+    <description>Meshery, the cloud native manager</description>
   </item>
   <item>
-    <title>crowdsecurity / crowdsec</title>
-    <link>https://github.com/crowdsecurity/crowdsec</link>
-    <description>Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.</description>
+    <title>HuskerMinion / techo5</title>
+    <link>https://github.com/HuskerMinion/techo5</link>
+    <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
   </item>
   <item>
-    <title>ethereum / go-ethereum</title>
-    <link>https://github.com/ethereum/go-ethereum</link>
-    <description>Go implementation of the Ethereum protocol</description>
+    <title>google / osv-scanner</title>
+    <link>https://github.com/google/osv-scanner</link>
+    <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
+  </item>
+  <item>
+    <title>misakano7545 / workbuddy2api-panel</title>
+    <link>https://github.com/misakano7545/workbuddy2api-panel</link>
+    <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
   </item>
   <item>
     <title>Silo-Server / silo-server</title>
@@ -81,29 +66,39 @@
     <description>Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.</description>
   </item>
   <item>
+    <title>hatchet-dev / hatchet</title>
+    <link>https://github.com/hatchet-dev/hatchet</link>
+    <description>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
+  </item>
+  <item>
+    <title>netbirdio / netbird</title>
+    <link>https://github.com/netbirdio/netbird</link>
+    <description>NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®</description>
+  </item>
+  <item>
+    <title>google-gemini / gemini-api-cli</title>
+    <link>https://github.com/google-gemini/gemini-api-cli</link>
+    <description>An (experimental) CLI for the Gemini API</description>
+  </item>
+  <item>
+    <title>ethereum / go-ethereum</title>
+    <link>https://github.com/ethereum/go-ethereum</link>
+    <description>Go implementation of the Ethereum protocol</description>
+  </item>
+  <item>
     <title>danielmiessler / Fabric</title>
     <link>https://github.com/danielmiessler/Fabric</link>
     <description>Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.</description>
   </item>
   <item>
-    <title>wailsapp / wails</title>
-    <link>https://github.com/wailsapp/wails</link>
-    <description>Create beautiful applications using Go</description>
+    <title>gin-gonic / gin</title>
+    <link>https://github.com/gin-gonic/gin</link>
+    <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
   </item>
   <item>
-    <title>gastownhall / gascity</title>
-    <link>https://github.com/gastownhall/gascity</link>
-    <description>Orchestration-builder SDK for multi-agent coding workflows</description>
-  </item>
-  <item>
-    <title>bex-co / bex</title>
-    <link>https://github.com/bex-co/bex</link>
-    <description>The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.</description>
-  </item>
-  <item>
-    <title>kubernetes / kubernetes</title>
-    <link>https://github.com/kubernetes/kubernetes</link>
-    <description>Production-Grade Container Scheduling and Management</description>
+    <title>superplanehq / superplane</title>
+    <link>https://github.com/superplanehq/superplane</link>
+    <description>Open source workflow engine for building your software factory.</description>
   </item>
 </channel>
 </rss>

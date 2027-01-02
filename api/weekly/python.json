@@ -2,37 +2,27 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:04:05 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:42:41 GMT",
   "items": [
+    {
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 16873,
+      "forks": 1362,
+      "added_stars": "9,273 stars this week"
+    },
     {
       "title": "Thysrael / Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 25074,
-      "forks": 3215,
-      "added_stars": "8,402 stars this week"
-    },
-    {
-      "title": "0x0funky / agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 16267,
-      "forks": 1320,
-      "added_stars": "8,531 stars this week"
-    },
-    {
-      "title": "kalil0321 / reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 17626,
-      "forks": 1630,
-      "added_stars": "7,424 stars this week"
+      "stars": 25366,
+      "forks": 3246,
+      "added_stars": "7,767 stars this week"
     },
     {
       "title": "opendatalab / MinerU",
@@ -40,19 +30,19 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 90810,
-      "forks": 7291,
-      "added_stars": "4,706 stars this week"
+      "stars": 91120,
+      "forks": 7314,
+      "added_stars": "5,320 stars this week"
     },
     {
-      "title": "Panniantong / Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "title": "kalil0321 / reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 131904,
-      "forks": 11841,
-      "added_stars": "8,475 stars this week"
+      "stars": 18634,
+      "forks": 1707,
+      "added_stars": "7,012 stars this week"
     },
     {
       "title": "BitterSecurity / Decepticon",
@@ -60,9 +50,19 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 33422,
-      "forks": 5915,
-      "added_stars": "9,499 stars this week"
+      "stars": 34580,
+      "forks": 6109,
+      "added_stars": "9,949 stars this week"
+    },
+    {
+      "title": "Panniantong / Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 132376,
+      "forks": 11887,
+      "added_stars": "8,655 stars this week"
     },
     {
       "title": "nextlevelbuilder / ui-ux-pro-max-skill",
@@ -70,9 +70,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 177564,
-      "forks": 18326,
-      "added_stars": "8,164 stars this week"
+      "stars": 178185,
+      "forks": 18390,
+      "added_stars": "6,816 stars this week"
     },
     {
       "title": "sergebulaev / linkedin-skills",
@@ -80,49 +80,9 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9840,
-      "forks": 1243,
-      "added_stars": "2,947 stars this week"
-    },
-    {
-      "title": "NVIDIA / NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 15307,
-      "forks": 1403,
-      "added_stars": "3,393 stars this week"
-    },
-    {
-      "title": "bytedance / deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88449,
-      "forks": 12673,
-      "added_stars": "1,368 stars this week"
-    },
-    {
-      "title": "DenisSergeevitch / ex-ussr-kinship-research",
-      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 3993,
-      "forks": 414,
-      "added_stars": "589 stars this week"
-    },
-    {
-      "title": "mlflow / mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 30928,
-      "forks": 6882,
-      "added_stars": "902 stars this week"
+      "stars": 10012,
+      "forks": 1249,
+      "added_stars": "3,072 stars this week"
     },
     {
       "title": "OpenBMB / VoxCPM",
@@ -130,19 +90,19 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 47165,
-      "forks": 5327,
-      "added_stars": "2,554 stars this week"
+      "stars": 47325,
+      "forks": 5341,
+      "added_stars": "2,621 stars this week"
     },
     {
-      "title": "hacksider / Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "title": "bytedance / deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 103681,
-      "forks": 15002,
-      "added_stars": "2,134 stars this week"
+      "stars": 88686,
+      "forks": 12718,
+      "added_stars": "1,784 stars this week"
     },
     {
       "title": "NVIDIA / warp",
@@ -150,29 +110,9 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9023,
-      "forks": 890,
-      "added_stars": "1,529 stars this week"
-    },
-    {
-      "title": "HKUDS / Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 45104,
-      "forks": 7022,
-      "added_stars": "1,809 stars this week"
-    },
-    {
-      "title": "google / GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 11828,
-      "forks": 1088,
-      "added_stars": "2,480 stars this week"
+      "stars": 9112,
+      "forks": 905,
+      "added_stars": "1,550 stars this week"
     },
     {
       "title": "goldmansachs / gs-quant",
@@ -180,9 +120,39 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15558,
-      "forks": 2211,
-      "added_stars": "670 stars this week"
+      "stars": 15628,
+      "forks": 2221,
+      "added_stars": "693 stars this week"
+    },
+    {
+      "title": "DenisSergeevitch / ex-ussr-kinship-research",
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 4012,
+      "forks": 419,
+      "added_stars": "537 stars this week"
+    },
+    {
+      "title": "hacksider / Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 103701,
+      "forks": 15006,
+      "added_stars": "1,491 stars this week"
+    },
+    {
+      "title": "HKUDS / Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 45189,
+      "forks": 7039,
+      "added_stars": "1,500 stars this week"
     },
     {
       "title": "HuskerMinion / techo5-dot",
@@ -190,19 +160,49 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 810,
-      "forks": 81,
-      "added_stars": "194 stars this week"
+      "stars": 843,
+      "forks": 83,
+      "added_stars": "190 stars this week"
     },
     {
-      "title": "future-agi / future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "title": "openai / whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8527,
-      "forks": 845,
-      "added_stars": "4,219 stars this week"
+      "stars": 117327,
+      "forks": 14302,
+      "added_stars": "1,738 stars this week"
+    },
+    {
+      "title": "Jakeschincariol / youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 13011,
+      "forks": 3326,
+      "added_stars": "1,350 stars this week"
+    },
+    {
+      "title": "huggingface / speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 14919,
+      "forks": 1821,
+      "added_stars": "562 stars this week"
+    },
+    {
+      "title": "google / langextract",
+      "url": "https://github.com/google/langextract",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 40202,
+      "forks": 2867,
+      "added_stars": "422 stars this week"
     }
   ]
 }

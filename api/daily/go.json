@@ -2,77 +2,17 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 01 Jan 2027 09:01:53 GMT",
+  "pubDate": "Sat, 02 Jan 2027 08:40:30 GMT",
   "items": [
     {
-      "title": "hatchet-dev / hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8866,
-      "forks": 604,
-      "added_stars": "35 stars today"
-    },
-    {
-      "title": "BaaRai / ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 61244,
-      "forks": 22108,
-      "added_stars": "1,420 stars today"
-    },
-    {
-      "title": "jiwoochris / artex-global",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7078,
-      "forks": 4964,
-      "added_stars": "34 stars today"
-    },
-    {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12835,
-      "forks": 4750,
-      "added_stars": "30 stars today"
-    },
-    {
-      "title": "runkids / skillshare",
-      "url": "https://github.com/runkids/skillshare",
-      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3958,
-      "forks": 303,
-      "added_stars": "25 stars today"
-    },
-    {
-      "title": "google-gemini / gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6367,
-      "forks": 471,
-      "added_stars": "228 stars today"
-    },
-    {
-      "title": "infiniflow / ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 97498,
-      "forks": 11958,
-      "added_stars": "421 stars today"
+      "stars": 7137,
+      "forks": 646,
+      "added_stars": "124 stars today"
     },
     {
       "title": "google / osv-scanner",
@@ -80,29 +20,179 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12351,
-      "forks": 965,
-      "added_stars": "358 stars today"
+      "stars": 12760,
+      "forks": 985,
+      "added_stars": "144 stars today"
     },
     {
-      "title": "t8y2 / motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6542,
-      "forks": 603,
-      "added_stars": "271 stars today"
+      "stars": 9242,
+      "forks": 626,
+      "added_stars": "309 stars today"
     },
     {
-      "title": "pingcap / tidb",
-      "url": "https://github.com/pingcap/tidb",
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40910,
-      "forks": 6377,
-      "added_stars": "3 stars today"
+      "stars": 62126,
+      "forks": 22454,
+      "added_stars": "869 stars today"
+    },
+    {
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78724,
+      "forks": 15159,
+      "added_stars": "37 stars today"
+    },
+    {
+      "title": "google-gemini / gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6484,
+      "forks": 485,
+      "added_stars": "141 stars today"
+    },
+    {
+      "title": "superplanehq / superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building your software factory.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11420,
+      "forks": 813,
+      "added_stars": "91 stars today"
+    },
+    {
+      "title": "GetStream / Agents",
+      "url": "https://github.com/GetStream/Agents",
+      "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8329,
+      "forks": 722,
+      "added_stars": "24 stars today"
+    },
+    {
+      "title": "SagerNet / sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41564,
+      "forks": 5171,
+      "added_stars": "48 stars today"
+    },
+    {
+      "title": "Tencent / WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40758,
+      "forks": 5888,
+      "added_stars": "278 stars today"
+    },
+    {
+      "title": "TecharoHQ / anubis",
+      "url": "https://github.com/TecharoHQ/anubis",
+      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 25453,
+      "forks": 886,
+      "added_stars": "31 stars today"
+    },
+    {
+      "title": "evcc-io / evcc",
+      "url": "https://github.com/evcc-io/evcc",
+      "description": "smart charging ☀️🚘",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7813,
+      "forks": 1710,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "runkids / skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3969,
+      "forks": 307,
+      "added_stars": "14 stars today"
+    },
+    {
+      "title": "shadow1ng / fscan",
+      "url": "https://github.com/shadow1ng/fscan",
+      "description": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14998,
+      "forks": 1989,
+      "added_stars": "21 stars today"
+    },
+    {
+      "title": "XTLS / Xray-core",
+      "url": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 43847,
+      "forks": 6354,
+      "added_stars": "23 stars today"
+    },
+    {
+      "title": "prometheus / prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68635,
+      "forks": 11265,
+      "added_stars": "43 stars today"
+    },
+    {
+      "title": "googleapis / mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 17415,
+      "forks": 1886,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "rcourtman / Pulse",
+      "url": "https://github.com/rcourtman/Pulse",
+      "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7442,
+      "forks": 306,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "egoist / mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9214,
+      "forks": 712,
+      "added_stars": "24 stars today"
     },
     {
       "title": "binwiederhier / ntfy",
@@ -110,99 +200,9 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 36631,
-      "forks": 1875,
-      "added_stars": "42 stars today"
-    },
-    {
-      "title": "RuoJi6 / ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4708,
-      "forks": 2711,
-      "added_stars": "76 stars today"
-    },
-    {
-      "title": "Silo-Server / silo-server",
-      "url": "https://github.com/Silo-Server/silo-server",
-      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1682,
-      "forks": 168,
-      "added_stars": "15 stars today"
-    },
-    {
-      "title": "multica-ai / multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 62626,
-      "forks": 8213,
-      "added_stars": "165 stars today"
-    },
-    {
-      "title": "AlexxIT / go2rtc",
-      "url": "https://github.com/AlexxIT/go2rtc",
-      "description": "Ultimate camera streaming application and universal low-latency media gateway",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 15086,
-      "forks": 1653,
-      "added_stars": "19 stars today"
-    },
-    {
-      "title": "kubernetes-sigs / gateway-api",
-      "url": "https://github.com/kubernetes-sigs/gateway-api",
-      "description": "Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3104,
-      "forks": 847,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "gogs / gogs",
-      "url": "https://github.com/gogs/gogs",
-      "description": "The painless way to host your own Git service",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 48104,
-      "forks": 5084,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "loft-sh / vcluster",
-      "url": "https://github.com/loft-sh/vcluster",
-      "description": "vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 11508,
-      "forks": 661,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "henrygd / beszel",
-      "url": "https://github.com/henrygd/beszel",
-      "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 28631,
-      "forks": 1306,
-      "added_stars": "50 stars today"
-    },
-    {
-      "title": "go-gost / gost",
-      "url": "https://github.com/go-gost/gost",
-      "description": "GO Simple Tunnel - a simple tunnel written in golang",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8150,
-      "forks": 883,
-      "added_stars": "9 stars today"
+      "stars": 36847,
+      "forks": 1889,
+      "added_stars": "203 stars today"
     }
   ]
 }

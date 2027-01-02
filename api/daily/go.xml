@@ -4,7 +4,17 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 01 Jan 2027 09:01:53 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 08:40:30 GMT</pubDate>
+  <item>
+    <title>t8y2 / motty</title>
+    <link>https://github.com/t8y2/motty</link>
+    <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
+  </item>
+  <item>
+    <title>google / osv-scanner</title>
+    <link>https://github.com/google/osv-scanner</link>
+    <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
+  </item>
   <item>
     <title>hatchet-dev / hatchet</title>
     <link>https://github.com/hatchet-dev/hatchet</link>
@@ -13,22 +23,12 @@
   <item>
     <title>BaaRai / ARTEX</title>
     <link>https://github.com/BaaRai/ARTEX</link>
-    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+    <description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.</description>
   </item>
   <item>
-    <title>jiwoochris / artex-global</title>
-    <link>https://github.com/jiwoochris/artex-global</link>
-    <description>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)</description>
-  </item>
-  <item>
-    <title>meshery / meshery</title>
-    <link>https://github.com/meshery/meshery</link>
-    <description>Meshery, the cloud native manager</description>
-  </item>
-  <item>
-    <title>runkids / skillshare</title>
-    <link>https://github.com/runkids/skillshare</link>
-    <description>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</description>
+    <title>grafana / grafana</title>
+    <link>https://github.com/grafana/grafana</link>
+    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
   </item>
   <item>
     <title>google-gemini / gemini-api-cli</title>
@@ -36,74 +36,74 @@
     <description>An (experimental) CLI for the Gemini API</description>
   </item>
   <item>
-    <title>infiniflow / ragflow</title>
-    <link>https://github.com/infiniflow/ragflow</link>
-    <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
+    <title>superplanehq / superplane</title>
+    <link>https://github.com/superplanehq/superplane</link>
+    <description>Open source workflow engine for building your software factory.</description>
   </item>
   <item>
-    <title>google / osv-scanner</title>
-    <link>https://github.com/google/osv-scanner</link>
-    <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
+    <title>GetStream / Agents</title>
+    <link>https://github.com/GetStream/Agents</link>
+    <description>Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.</description>
   </item>
   <item>
-    <title>t8y2 / motty</title>
-    <link>https://github.com/t8y2/motty</link>
-    <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
+    <title>SagerNet / sing-box</title>
+    <link>https://github.com/SagerNet/sing-box</link>
+    <description>The universal proxy platform</description>
   </item>
   <item>
-    <title>pingcap / tidb</title>
-    <link>https://github.com/pingcap/tidb</link>
-    <description>TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.</description>
+    <title>Tencent / WeKnora</title>
+    <link>https://github.com/Tencent/WeKnora</link>
+    <description>Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.</description>
+  </item>
+  <item>
+    <title>TecharoHQ / anubis</title>
+    <link>https://github.com/TecharoHQ/anubis</link>
+    <description>Weighs the soul of incoming HTTP requests to stop AI crawlers</description>
+  </item>
+  <item>
+    <title>evcc-io / evcc</title>
+    <link>https://github.com/evcc-io/evcc</link>
+    <description>smart charging ☀️🚘</description>
+  </item>
+  <item>
+    <title>runkids / skillshare</title>
+    <link>https://github.com/runkids/skillshare</link>
+    <description>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</description>
+  </item>
+  <item>
+    <title>shadow1ng / fscan</title>
+    <link>https://github.com/shadow1ng/fscan</link>
+    <description>一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)</description>
+  </item>
+  <item>
+    <title>XTLS / Xray-core</title>
+    <link>https://github.com/XTLS/Xray-core</link>
+    <description>Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.</description>
+  </item>
+  <item>
+    <title>prometheus / prometheus</title>
+    <link>https://github.com/prometheus/prometheus</link>
+    <description>The Prometheus monitoring system and time series database.</description>
+  </item>
+  <item>
+    <title>googleapis / mcp-toolbox</title>
+    <link>https://github.com/googleapis/mcp-toolbox</link>
+    <description>MCP Toolbox for Databases is an open source MCP server for databases.</description>
+  </item>
+  <item>
+    <title>rcourtman / Pulse</title>
+    <link>https://github.com/rcourtman/Pulse</link>
+    <description>Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.</description>
+  </item>
+  <item>
+    <title>egoist / mygo</title>
+    <link>https://github.com/egoist/mygo</link>
+    <description>Develop desktop apps with native UI or web frontend in Go</description>
   </item>
   <item>
     <title>binwiederhier / ntfy</title>
     <link>https://github.com/binwiederhier/ntfy</link>
     <description>Send push notifications to your phone or desktop using PUT/POST</description>
-  </item>
-  <item>
-    <title>RuoJi6 / ARTEX</title>
-    <link>https://github.com/RuoJi6/ARTEX</link>
-    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
-  </item>
-  <item>
-    <title>Silo-Server / silo-server</title>
-    <link>https://github.com/Silo-Server/silo-server</link>
-    <description>Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.</description>
-  </item>
-  <item>
-    <title>multica-ai / multica</title>
-    <link>https://github.com/multica-ai/multica</link>
-    <description>The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.</description>
-  </item>
-  <item>
-    <title>AlexxIT / go2rtc</title>
-    <link>https://github.com/AlexxIT/go2rtc</link>
-    <description>Ultimate camera streaming application and universal low-latency media gateway</description>
-  </item>
-  <item>
-    <title>kubernetes-sigs / gateway-api</title>
-    <link>https://github.com/kubernetes-sigs/gateway-api</link>
-    <description>Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.</description>
-  </item>
-  <item>
-    <title>gogs / gogs</title>
-    <link>https://github.com/gogs/gogs</link>
-    <description>The painless way to host your own Git service</description>
-  </item>
-  <item>
-    <title>loft-sh / vcluster</title>
-    <link>https://github.com/loft-sh/vcluster</link>
-    <description>vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.</description>
-  </item>
-  <item>
-    <title>henrygd / beszel</title>
-    <link>https://github.com/henrygd/beszel</link>
-    <description>Lightweight server monitoring with historical data, docker stats, and alerts.</description>
-  </item>
-  <item>
-    <title>go-gost / gost</title>
-    <link>https://github.com/go-gost/gost</link>
-    <description>GO Simple Tunnel - a simple tunnel written in golang</description>
   </item>
 </channel>
 </rss>
